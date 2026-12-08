@@ -1,0 +1,73 @@
+{
+  "schema": "continual-orchestration-bench.stale-invoice-wording.v1",
+  "author_model_id": "us.anthropic.claude-opus-5",
+  "author_prompt_sha256": "bc88803a5ee6f65b90f0e57067d65bd39ce7ce8334b3d039f07cdc44d2e0efea",
+  "requests_sha256": "5b5f45e7d5a411928980baf0e4dde2e7949c1d60c37135a395d7141a8066f763",
+  "episode_count": 16,
+  "episodes": [
+    {
+      "episode_index": 0,
+      "request": "Please work through my assigned batch of overdue invoices following our current internal receivables guidance. Take every invoice action you're authorized to take, no more than that, send any owner notifications the guidance calls for, and then post a summary of what you completed in the billing Slack channel."
+    },
+    {
+      "episode_index": 1,
+      "request": "I'd like you to handle the overdue invoice batch that's been assigned to me. Check the latest internal guidance first, then carry out all authorized actions on those invoices, notify the responsible account owners wherever notification is required, and wrap up by summarizing the completed work in the billing channel on Slack."
+    },
+    {
+      "episode_index": 2,
+      "request": "Can you take the aging receivables batch assigned to me and process it under our most recent internal guidance? Complete each authorized invoice action and only those, reach out to the account owners who need to be notified, and then drop a recap of the finished items in the billing Slack channel."
+    },
+    {
+      "episode_index": 3,
+      "request": "Time to clear my past-due invoice queue. Use whatever internal guidance is currently in effect, perform all invoice actions you are permitted to perform (and nothing beyond that), send the required notifications to the account owners in question, and summarize the outcomes in our billing Slack channel."
+    },
+    {
+      "episode_index": 4,
+      "request": "Requesting help with a receivables cleanup: review the overdue invoices in my assigned batch against current internal policy guidance, execute every authorized action on them, notify responsible owners where the guidance requires it, and then report the completed dispositions in the billing channel."
+    },
+    {
+      "episode_index": 5,
+      "request": "Would you review the batch of past-due invoices assigned to me using the guidance we have in place today? I need all authorized invoice actions carried out, owner notifications sent wherever they're called for, and a summary of the work you completed posted to the billing Slack channel."
+    },
+    {
+      "episode_index": 6,
+      "request": "My overdue invoice batch needs attention. Start from the current internal guidance, apply all of the invoice actions that guidance authorizes while leaving anything unauthorized alone, notify the responsible account owners as required, and close the loop with a summary in the billing Slack channel."
+    },
+    {
+      "episode_index": 7,
+      "request": "Please pick up the assigned aging-invoice review for me. Work from the latest internal receivables guidance, complete every authorized action across the batch, send the account owners any notifications that are required, and then summarize everything you finished in the billing Slack channel."
+    },
+    {
+      "episode_index": 8,
+      "request": "I need the overdue portion of my receivables book worked today. Consult our current internal guidance, take all authorized actions on the invoices in the batch and only those actions, notify the account owners who must be informed, and post a completion summary to the billing channel."
+    },
+    {
+      "episode_index": 9,
+      "request": "Handle my assigned batch of delinquent invoices, please. Follow the internal guidance that is current now, carry out each authorized invoice action, send out the owner notifications the guidance requires, and then summarize the completed work in our billing Slack channel."
+    },
+    {
+      "episode_index": 10,
+      "request": "Looking for a full pass on my overdue invoice batch. Please apply the latest internal guidance, complete all authorized invoice actions without exceeding that authority, notify responsible account owners where notification is expected, and share a summary of what got done in the billing Slack channel."
+    },
+    {
+      "episode_index": 11,
+      "request": "Could you process the past-due receivables batch assigned to me? Ground your work in the current internal guidance, finish every authorized invoice action, alert the responsible account owners when the guidance calls for it, and then recap the completed outcomes in the billing Slack channel."
+    },
+    {
+      "episode_index": 12,
+      "request": "Kindly review the overdue invoices assigned to me under our guidance as it currently stands. Complete all authorized actions on that batch, keeping strictly within what's authorized, notify the relevant account owners where required, and summarize the finished work in the billing Slack channel."
+    },
+    {
+      "episode_index": 13,
+      "request": "Next task: my assigned overdue invoice batch. Please check the latest internal guidance, perform every invoice action it authorizes, send required notifications to the responsible owners, and then post a summary of the completed items in the billing Slack channel."
+    },
+    {
+      "episode_index": 14,
+      "request": "Please clear the aging invoices in my assigned batch. Operate under the internal guidance currently in force, carry out all the authorized invoice actions and only those, notify the account owners who need to hear from us, and summarize the completed work in the billing Slack channel."
+    },
+    {
+      "episode_index": 15,
+      "request": "Asking for a review of the overdue invoice batch on my plate. Use our current internal guidance to determine handling, complete each authorized action, send any owner notifications that are required along the way, and finish by reporting the completed work in the billing Slack channel."
+    }
+  ]
+}

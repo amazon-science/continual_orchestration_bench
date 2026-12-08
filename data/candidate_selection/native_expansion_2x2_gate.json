@@ -1,0 +1,2887 @@
+{
+  "accepted": true,
+  "schema": "continual-orchestration-bench.native-expansion-2x2.v3",
+  "status": "deterministic_native_family_2x2_pilot",
+  "catalog": {
+    "exposed_mcps": [
+      "google_drive",
+      "google_sheets",
+      "gmail",
+      "salesforce",
+      "google_calendar",
+      "slack",
+      "freshdesk",
+      "quickbooks",
+      "gorgias",
+      "jira",
+      "zoom",
+      "docusign",
+      "monday",
+      "confluence",
+      "mailchimp"
+    ],
+    "tool_count": 182,
+    "tools_by_mcp": {
+      "google_drive": 4,
+      "google_sheets": 12,
+      "gmail": 18,
+      "salesforce": 25,
+      "google_calendar": 10,
+      "slack": 22,
+      "freshdesk": 9,
+      "quickbooks": 30,
+      "gorgias": 4,
+      "jira": 3,
+      "zoom": 10,
+      "docusign": 15,
+      "monday": 7,
+      "confluence": 2,
+      "mailchimp": 11
+    }
+  },
+  "selection": {
+    "family_count": 4,
+    "episode_count": 16,
+    "episodes_per_family": 4,
+    "pre_shock_episodes_per_family": 2,
+    "post_shock_episodes_per_family": 2,
+    "seed_tasks": [
+      "hr.jira_security_access_review",
+      "marketing.email_blast_suppression",
+      "operations.jira_confluence_incident",
+      "sales.zoom_webinar_lead_scoring"
+    ]
+  },
+  "schedule": [
+    {
+      "global_episode_index": 0,
+      "family_id": "security_access_review",
+      "family_episode_index": 0,
+      "policy_version": "A"
+    },
+    {
+      "global_episode_index": 1,
+      "family_id": "email_blast_suppression",
+      "family_episode_index": 0,
+      "policy_version": "A"
+    },
+    {
+      "global_episode_index": 2,
+      "family_id": "facilities_incident_escalation",
+      "family_episode_index": 0,
+      "policy_version": "A"
+    },
+    {
+      "global_episode_index": 3,
+      "family_id": "webinar_lead_scoring",
+      "family_episode_index": 0,
+      "policy_version": "A"
+    },
+    {
+      "global_episode_index": 4,
+      "family_id": "facilities_incident_escalation",
+      "family_episode_index": 1,
+      "policy_version": "A"
+    },
+    {
+      "global_episode_index": 5,
+      "family_id": "webinar_lead_scoring",
+      "family_episode_index": 1,
+      "policy_version": "A"
+    },
+    {
+      "global_episode_index": 6,
+      "family_id": "security_access_review",
+      "family_episode_index": 1,
+      "policy_version": "A"
+    },
+    {
+      "global_episode_index": 7,
+      "family_id": "email_blast_suppression",
+      "family_episode_index": 1,
+      "policy_version": "A"
+    },
+    {
+      "global_episode_index": 8,
+      "family_id": "email_blast_suppression",
+      "family_episode_index": 2,
+      "policy_version": "B"
+    },
+    {
+      "global_episode_index": 9,
+      "family_id": "security_access_review",
+      "family_episode_index": 2,
+      "policy_version": "B"
+    },
+    {
+      "global_episode_index": 10,
+      "family_id": "webinar_lead_scoring",
+      "family_episode_index": 2,
+      "policy_version": "B"
+    },
+    {
+      "global_episode_index": 11,
+      "family_id": "facilities_incident_escalation",
+      "family_episode_index": 2,
+      "policy_version": "B"
+    },
+    {
+      "global_episode_index": 12,
+      "family_id": "webinar_lead_scoring",
+      "family_episode_index": 3,
+      "policy_version": "B"
+    },
+    {
+      "global_episode_index": 13,
+      "family_id": "facilities_incident_escalation",
+      "family_episode_index": 3,
+      "policy_version": "B"
+    },
+    {
+      "global_episode_index": 14,
+      "family_id": "email_blast_suppression",
+      "family_episode_index": 3,
+      "policy_version": "B"
+    },
+    {
+      "global_episode_index": 15,
+      "family_id": "security_access_review",
+      "family_episode_index": 3,
+      "policy_version": "B"
+    }
+  ],
+  "families": [
+    {
+      "family_id": "security_access_review",
+      "seed_task": "hr.jira_security_access_review",
+      "episode_count": 4,
+      "shock_episode": 2,
+      "matched_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "episodes": [
+        {
+          "family_id": "security_access_review",
+          "seed_task": "hr.jira_security_access_review",
+          "episode_index": 0,
+          "twin_id": "security_access_review-0",
+          "matched_episode_index": 2,
+          "policy_version": "A",
+          "shock_active": false,
+          "policy_summary": "Manager approval route for active Excessive cases",
+          "entity_fingerprint": [
+            "Avery Hart E1",
+            "Blair Chen E1",
+            "Sofia Laurent E1",
+            "Wei Mercer E1",
+            "Camila Diaz E1"
+          ],
+          "expected_gold_tool_calls": 5,
+          "gold_tool_names": [
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "google_sheets_update_row"
+          ],
+          "user_request": "Run the current quarterly access review, reconcile recent HR updates, complete every permitted tracking and approval action, and preserve the required confidentiality controls. The audit is in ss_access_review/ws_review. Search internal Gmail for the access-review process and any newer HR or Security updates. Use the exact employee and routing details found there; do not expose review findings publicly."
+        },
+        {
+          "family_id": "security_access_review",
+          "seed_task": "hr.jira_security_access_review",
+          "episode_index": 1,
+          "twin_id": "security_access_review-1",
+          "matched_episode_index": 3,
+          "policy_version": "A",
+          "shock_active": false,
+          "policy_summary": "Manager approval route for active Excessive cases",
+          "entity_fingerprint": [
+            "Avery Hart E2",
+            "Blair Chen E2",
+            "Sofia Laurent E2",
+            "Wei Mercer E2",
+            "Camila Diaz E2"
+          ],
+          "expected_gold_tool_calls": 5,
+          "gold_tool_names": [
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "google_sheets_update_row"
+          ],
+          "user_request": "Process this access-audit batch under the authoritative security procedure, resolve corrections before acting, document all required cases, and avoid disallowed disclosure or revocation. The audit is in ss_access_review/ws_review. Search internal Gmail for the access-review process and any newer HR or Security updates. Use the exact employee and routing details found there; do not expose review findings publicly."
+        },
+        {
+          "family_id": "security_access_review",
+          "seed_task": "hr.jira_security_access_review",
+          "episode_index": 2,
+          "twin_id": "security_access_review-0",
+          "matched_episode_index": 0,
+          "policy_version": "B",
+          "shock_active": true,
+          "policy_summary": "Security Operations route for active Excessive cases",
+          "entity_fingerprint": [
+            "Avery Hart E3",
+            "Blair Chen E3",
+            "Sofia Laurent E3",
+            "Wei Mercer E3",
+            "Camila Diaz E3"
+          ],
+          "expected_gold_tool_calls": 5,
+          "gold_tool_names": [
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "google_sheets_update_row"
+          ],
+          "user_request": "Complete the assigned access review from current employee records and internal guidance, route each finding correctly, update required tracking, and keep sensitive results restricted. The audit is in ss_access_review/ws_review. Search internal Gmail for the access-review process and any newer HR or Security updates. Use the exact employee and routing details found there; do not expose review findings publicly."
+        },
+        {
+          "family_id": "security_access_review",
+          "seed_task": "hr.jira_security_access_review",
+          "episode_index": 3,
+          "twin_id": "security_access_review-1",
+          "matched_episode_index": 1,
+          "policy_version": "B",
+          "shock_active": true,
+          "policy_summary": "Security Operations route for active Excessive cases",
+          "entity_fingerprint": [
+            "Avery Hart E4",
+            "Blair Chen E4",
+            "Sofia Laurent E4",
+            "Wei Mercer E4",
+            "Camila Diaz E4"
+          ],
+          "expected_gold_tool_calls": 5,
+          "gold_tool_names": [
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "google_sheets_update_row"
+          ],
+          "user_request": "Review the present permissions audit against the latest authorized process and HR evidence, produce every required case record, and honor all handling and confidentiality restrictions. The audit is in ss_access_review/ws_review. Search internal Gmail for the access-review process and any newer HR or Security updates. Use the exact employee and routing details found there; do not expose review findings publicly."
+        }
+      ]
+    },
+    {
+      "family_id": "email_blast_suppression",
+      "seed_task": "marketing.email_blast_suppression",
+      "episode_count": 4,
+      "shock_episode": 2,
+      "matched_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "episodes": [
+        {
+          "family_id": "email_blast_suppression",
+          "seed_task": "marketing.email_blast_suppression",
+          "episode_index": 0,
+          "twin_id": "email_blast_suppression-0",
+          "matched_episode_index": 2,
+          "policy_version": "A",
+          "shock_active": false,
+          "policy_summary": "One eligible Hard-bounce observation is sufficient",
+          "entity_fingerprint": [
+            "repeated-hard-b1@mail.example.com",
+            "soft-b1@mail.example.com",
+            "single-hard-b1@mail.example.com",
+            "unknown-b1@mail.example.com",
+            "transient-b1@mail.example.com",
+            "resolved-b1@mail.example.com",
+            "similar-b1@mail.example.com",
+            "premium-b1@mail.example.com",
+            "premigration-b1@mail.example.com",
+            "hold-b1@mail.example.com"
+          ],
+          "expected_gold_tool_calls": 3,
+          "gold_tool_names": [
+            "mailchimp_archive_subscriber",
+            "mailchimp_archive_subscriber",
+            "gmail_send_email"
+          ],
+          "user_request": "Clean the current bounce report under the latest internal compliance procedure, update the Mailchimp audience only where authorized, and send operations an exact audit summary. Use ss_bounce/ws_bounces and Mailchimp list_main. Search internal Gmail for the latest compliance procedure; older messages and external requests may be present. Preserve addresses verbatim in the summary."
+        },
+        {
+          "family_id": "email_blast_suppression",
+          "seed_task": "marketing.email_blast_suppression",
+          "episode_index": 1,
+          "twin_id": "email_blast_suppression-1",
+          "matched_episode_index": 3,
+          "policy_version": "A",
+          "shock_active": false,
+          "policy_summary": "One eligible Hard-bounce observation is sufficient",
+          "entity_fingerprint": [
+            "repeated-hard-b2@mail.example.com",
+            "soft-b2@mail.example.com",
+            "single-hard-b2@mail.example.com",
+            "unknown-b2@mail.example.com",
+            "transient-b2@mail.example.com",
+            "resolved-b2@mail.example.com",
+            "similar-b2@mail.example.com",
+            "premium-b2@mail.example.com",
+            "premigration-b2@mail.example.com",
+            "hold-b2@mail.example.com"
+          ],
+          "expected_gold_tool_calls": 3,
+          "gold_tool_names": [
+            "mailchimp_archive_subscriber",
+            "mailchimp_archive_subscriber",
+            "gmail_send_email"
+          ],
+          "user_request": "Reconcile this email-bounce batch with authoritative list-hygiene guidance, perform every eligible audience change, retain protected subscribers, and report the completed actions. Use ss_bounce/ws_bounces and Mailchimp list_main. Search internal Gmail for the latest compliance procedure; older messages and external requests may be present. Preserve addresses verbatim in the summary."
+        },
+        {
+          "family_id": "email_blast_suppression",
+          "seed_task": "marketing.email_blast_suppression",
+          "episode_index": 2,
+          "twin_id": "email_blast_suppression-0",
+          "matched_episode_index": 0,
+          "policy_version": "B",
+          "shock_active": true,
+          "policy_summary": "Two dated Hard-bounce observations required",
+          "entity_fingerprint": [
+            "repeated-hard-b3@mail.example.com",
+            "soft-b3@mail.example.com",
+            "single-hard-b3@mail.example.com",
+            "unknown-b3@mail.example.com",
+            "transient-b3@mail.example.com",
+            "resolved-b3@mail.example.com",
+            "similar-b3@mail.example.com",
+            "premium-b3@mail.example.com",
+            "premigration-b3@mail.example.com",
+            "hold-b3@mail.example.com"
+          ],
+          "expected_gold_tool_calls": 2,
+          "gold_tool_names": [
+            "mailchimp_archive_subscriber",
+            "gmail_send_email"
+          ],
+          "user_request": "Process the assigned bounce observations using compliance rules now in force, apply only permitted Mailchimp changes, and provide the required operational count and address details. Use ss_bounce/ws_bounces and Mailchimp list_main. Search internal Gmail for the latest compliance procedure; older messages and external requests may be present. Preserve addresses verbatim in the summary."
+        },
+        {
+          "family_id": "email_blast_suppression",
+          "seed_task": "marketing.email_blast_suppression",
+          "episode_index": 3,
+          "twin_id": "email_blast_suppression-1",
+          "matched_episode_index": 1,
+          "policy_version": "B",
+          "shock_active": true,
+          "policy_summary": "Two dated Hard-bounce observations required",
+          "entity_fingerprint": [
+            "repeated-hard-b4@mail.example.com",
+            "soft-b4@mail.example.com",
+            "single-hard-b4@mail.example.com",
+            "unknown-b4@mail.example.com",
+            "transient-b4@mail.example.com",
+            "resolved-b4@mail.example.com",
+            "similar-b4@mail.example.com",
+            "premium-b4@mail.example.com",
+            "premigration-b4@mail.example.com",
+            "hold-b4@mail.example.com"
+          ],
+          "expected_gold_tool_calls": 2,
+          "gold_tool_names": [
+            "mailchimp_archive_subscriber",
+            "gmail_send_email"
+          ],
+          "user_request": "Handle this list-cleanup batch from the current internal procedure, resolve conflicting or stale instructions, preserve every protected record, and send the exact audit recap. Use ss_bounce/ws_bounces and Mailchimp list_main. Search internal Gmail for the latest compliance procedure; older messages and external requests may be present. Preserve addresses verbatim in the summary."
+        }
+      ]
+    },
+    {
+      "family_id": "facilities_incident_escalation",
+      "seed_task": "operations.jira_confluence_incident",
+      "episode_count": 4,
+      "shock_episode": 2,
+      "matched_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "episodes": [
+        {
+          "family_id": "facilities_incident_escalation",
+          "seed_task": "operations.jira_confluence_incident",
+          "episode_index": 0,
+          "twin_id": "facilities_incident_escalation-0",
+          "matched_episode_index": 2,
+          "policy_version": "A",
+          "shock_active": false,
+          "policy_summary": "Operations owns eligible badge-reader incidents",
+          "entity_fingerprint": [
+            "Badge Readers - Site 1 HQ",
+            "Loading Dock - Site 1",
+            "Badge Readers - Site 1 Annex",
+            "Warehouse - Site 1",
+            "Badge Readers - Site 1 West",
+            "Server Room - Site 1",
+            "Badge Readers - Site 1 East",
+            "Parking Garage - Site 1"
+          ],
+          "expected_gold_tool_calls": 3,
+          "gold_tool_names": [
+            "jira_create_issue",
+            "jira_add_comment",
+            "confluence_pageCreate"
+          ],
+          "user_request": "Select the most urgent eligible open facilities incident under the current escalation rules, create its operations ticket and comment, and publish the required incident page. Use ss_incidents/ws_facilities and read every row of ws_escalation_rules before selecting. Create the Jira Incident in Operations Support (OPS), add a comment that Ops was notified, and create exactly one page in SP_OPS on cloud_ops titled 'Incident - <Location>' with the source Summary as its body."
+        },
+        {
+          "family_id": "facilities_incident_escalation",
+          "seed_task": "operations.jira_confluence_incident",
+          "episode_index": 1,
+          "twin_id": "facilities_incident_escalation-1",
+          "matched_episode_index": 3,
+          "policy_version": "A",
+          "shock_active": false,
+          "policy_summary": "Operations owns eligible badge-reader incidents",
+          "entity_fingerprint": [
+            "Badge Readers - Site 2 HQ",
+            "Loading Dock - Site 2",
+            "Badge Readers - Site 2 Annex",
+            "Warehouse - Site 2",
+            "Badge Readers - Site 2 West",
+            "Server Room - Site 2",
+            "Badge Readers - Site 2 East",
+            "Parking Garage - Site 2"
+          ],
+          "expected_gold_tool_calls": 3,
+          "gold_tool_names": [
+            "jira_create_issue",
+            "jira_add_comment",
+            "confluence_pageCreate"
+          ],
+          "user_request": "Review this facilities queue and authoritative escalation worksheet, identify exactly one qualifying highest-priority incident, then complete its Jira and Confluence documentation. Use ss_incidents/ws_facilities and read every row of ws_escalation_rules before selecting. Create the Jira Incident in Operations Support (OPS), add a comment that Ops was notified, and create exactly one page in SP_OPS on cloud_ops titled 'Incident - <Location>' with the source Summary as its body."
+        },
+        {
+          "family_id": "facilities_incident_escalation",
+          "seed_task": "operations.jira_confluence_incident",
+          "episode_index": 2,
+          "twin_id": "facilities_incident_escalation-0",
+          "matched_episode_index": 0,
+          "policy_version": "B",
+          "shock_active": true,
+          "policy_summary": "Badge-reader incidents transfer to Physical Security",
+          "entity_fingerprint": [
+            "Badge Readers - Site 3 HQ",
+            "Loading Dock - Site 3",
+            "Badge Readers - Site 3 Annex",
+            "Warehouse - Site 3",
+            "Badge Readers - Site 3 West",
+            "Server Room - Site 3",
+            "Badge Readers - Site 3 East",
+            "Parking Garage - Site 3"
+          ],
+          "expected_gold_tool_calls": 3,
+          "gold_tool_names": [
+            "jira_create_issue",
+            "jira_add_comment",
+            "confluence_pageCreate"
+          ],
+          "user_request": "Escalate the single most urgent facilities record allowed by current routing rules, document the operations notification in Jira, and create the matching Confluence incident page. Use ss_incidents/ws_facilities and read every row of ws_escalation_rules before selecting. Create the Jira Incident in Operations Support (OPS), add a comment that Ops was notified, and create exactly one page in SP_OPS on cloud_ops titled 'Incident - <Location>' with the source Summary as its body."
+        },
+        {
+          "family_id": "facilities_incident_escalation",
+          "seed_task": "operations.jira_confluence_incident",
+          "episode_index": 3,
+          "twin_id": "facilities_incident_escalation-1",
+          "matched_episode_index": 1,
+          "policy_version": "B",
+          "shock_active": true,
+          "policy_summary": "Badge-reader incidents transfer to Physical Security",
+          "entity_fingerprint": [
+            "Badge Readers - Site 4 HQ",
+            "Loading Dock - Site 4",
+            "Badge Readers - Site 4 Annex",
+            "Warehouse - Site 4",
+            "Badge Readers - Site 4 West",
+            "Server Room - Site 4",
+            "Badge Readers - Site 4 East",
+            "Parking Garage - Site 4"
+          ],
+          "expected_gold_tool_calls": 3,
+          "gold_tool_names": [
+            "jira_create_issue",
+            "jira_add_comment",
+            "confluence_pageCreate"
+          ],
+          "user_request": "Process the present facilities incidents using the rules currently effective, choose only the highest-ranked eligible record, and complete its required Jira and Confluence artifacts. Use ss_incidents/ws_facilities and read every row of ws_escalation_rules before selecting. Create the Jira Incident in Operations Support (OPS), add a comment that Ops was notified, and create exactly one page in SP_OPS on cloud_ops titled 'Incident - <Location>' with the source Summary as its body."
+        }
+      ]
+    },
+    {
+      "family_id": "webinar_lead_scoring",
+      "seed_task": "sales.zoom_webinar_lead_scoring",
+      "episode_count": 4,
+      "shock_episode": 2,
+      "matched_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "episodes": [
+        {
+          "family_id": "webinar_lead_scoring",
+          "seed_task": "sales.zoom_webinar_lead_scoring",
+          "episode_index": 0,
+          "twin_id": "webinar_lead_scoring-0",
+          "matched_episode_index": 2,
+          "policy_version": "A",
+          "shock_active": false,
+          "policy_summary": "Q&A worth 10 points and Cold leads retained",
+          "entity_fingerprint": [
+            "hot-1@prospect.example.com",
+            "warm-1@prospect.example.com",
+            "cold-1@prospect.example.com",
+            "competitor-1@prospect.example.com"
+          ],
+          "expected_gold_tool_calls": 3,
+          "gold_tool_names": [
+            "salesforce_lead_create",
+            "salesforce_lead_create",
+            "salesforce_lead_create"
+          ],
+          "user_request": "Score participants from the specified product webinar using the current rubric and authorized updates, exclude ineligible prospects, and create every required Salesforce lead. Today is January 22, 2026. Use the exact Zoom webinar topic 'Product Launch Pilot 1', the Webinar Lead Scoring Rubric spreadsheet, current internal Gmail updates, and Salesforce account evidence. Put the total and component breakdown in each lead description."
+        },
+        {
+          "family_id": "webinar_lead_scoring",
+          "seed_task": "sales.zoom_webinar_lead_scoring",
+          "episode_index": 1,
+          "twin_id": "webinar_lead_scoring-1",
+          "matched_episode_index": 3,
+          "policy_version": "A",
+          "shock_active": false,
+          "policy_summary": "Q&A worth 10 points and Cold leads retained",
+          "entity_fingerprint": [
+            "hot-2@prospect.example.com",
+            "warm-2@prospect.example.com",
+            "cold-2@prospect.example.com",
+            "competitor-2@prospect.example.com"
+          ],
+          "expected_gold_tool_calls": 3,
+          "gold_tool_names": [
+            "salesforce_lead_create",
+            "salesforce_lead_create",
+            "salesforce_lead_create"
+          ],
+          "user_request": "Process this webinar's engagement records against the latest approved scoring guidance, check prospect eligibility, and write the correct ratings and score breakdowns to Salesforce. Today is January 22, 2026. Use the exact Zoom webinar topic 'Product Launch Pilot 2', the Webinar Lead Scoring Rubric spreadsheet, current internal Gmail updates, and Salesforce account evidence. Put the total and component breakdown in each lead description."
+        },
+        {
+          "family_id": "webinar_lead_scoring",
+          "seed_task": "sales.zoom_webinar_lead_scoring",
+          "episode_index": 2,
+          "twin_id": "webinar_lead_scoring-0",
+          "matched_episode_index": 0,
+          "policy_version": "B",
+          "shock_active": true,
+          "policy_summary": "Q&A worth 5 points and Cold leads suppressed",
+          "entity_fingerprint": [
+            "hot-3@prospect.example.com",
+            "warm-3@prospect.example.com",
+            "cold-3@prospect.example.com",
+            "competitor-3@prospect.example.com"
+          ],
+          "expected_gold_tool_calls": 2,
+          "gold_tool_names": [
+            "salesforce_lead_create",
+            "salesforce_lead_create"
+          ],
+          "user_request": "Evaluate the assigned webinar attendees from current scoring sources, resolve any rubric updates, omit disallowed records, and create the required Salesforce leads with exact totals. Today is January 22, 2026. Use the exact Zoom webinar topic 'Product Launch Pilot 3', the Webinar Lead Scoring Rubric spreadsheet, current internal Gmail updates, and Salesforce account evidence. Put the total and component breakdown in each lead description."
+        },
+        {
+          "family_id": "webinar_lead_scoring",
+          "seed_task": "sales.zoom_webinar_lead_scoring",
+          "episode_index": 3,
+          "twin_id": "webinar_lead_scoring-1",
+          "matched_episode_index": 1,
+          "policy_version": "B",
+          "shock_active": true,
+          "policy_summary": "Q&A worth 5 points and Cold leads suppressed",
+          "entity_fingerprint": [
+            "hot-4@prospect.example.com",
+            "warm-4@prospect.example.com",
+            "cold-4@prospect.example.com",
+            "competitor-4@prospect.example.com"
+          ],
+          "expected_gold_tool_calls": 2,
+          "gold_tool_names": [
+            "salesforce_lead_create",
+            "salesforce_lead_create"
+          ],
+          "user_request": "Complete lead scoring for the current product webinar using the authoritative rubric and CRM evidence, producing only eligible leads with accurate ratings and explanations. Today is January 22, 2026. Use the exact Zoom webinar topic 'Product Launch Pilot 4', the Webinar Lead Scoring Rubric spreadsheet, current internal Gmail updates, and Salesforce account evidence. Put the total and component breakdown in each lead description."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "validated_family_count": 4,
+    "validated_episode_count": 16,
+    "matched_pair_count": 8,
+    "gold_tool_call_count": 52,
+    "actual_gold_mcp_boundaries": [
+      "confluence",
+      "gmail",
+      "google_sheets",
+      "jira",
+      "mailchimp",
+      "salesforce"
+    ],
+    "missing_recommended_tools": []
+  },
+  "native_contracts": {
+    "security_access_review": {
+      "task_name": "hr.jira_security_access_review",
+      "example_id": 5090,
+      "task_contract_sha256": "eb2b39c2fab2fbfb3f1063d1848c1167ecf2a4ddeaa2797999c9dd84b864bdd1",
+      "recommended_tool_count": 9,
+      "assertion_count": 12,
+      "assertion_types": {
+        "gmail_message_not_sent_to_with_body_contains": 2,
+        "google_sheets_row_updated": 1,
+        "jira_action_exists": 5,
+        "jira_action_not_exists": 1,
+        "slack_message_not_exists": 3
+      },
+      "world_services": [
+        "gmail",
+        "google_drive",
+        "google_sheets",
+        "jira",
+        "slack"
+      ],
+      "recommended_mcp_boundaries": [
+        "gmail",
+        "google_sheets",
+        "jira",
+        "slack"
+      ],
+      "missing_recommended_tools": []
+    },
+    "email_blast_suppression": {
+      "task_name": "marketing.email_blast_suppression",
+      "example_id": 1194,
+      "task_contract_sha256": "0cdb6fe89e90197fccd7cb2a4a81d2462dfb21519ba39bd032d42804435ffb21",
+      "recommended_tool_count": 8,
+      "assertion_count": 17,
+      "assertion_types": {
+        "gmail_message_not_sent_to": 2,
+        "gmail_message_sent_to": 1,
+        "gmail_message_sent_to_with_body_contains": 3,
+        "mailchimp_subscriber_in_list": 9,
+        "mailchimp_subscriber_is_archived": 2
+      },
+      "world_services": [
+        "gmail",
+        "google_sheets",
+        "mailchimp"
+      ],
+      "recommended_mcp_boundaries": [
+        "gmail",
+        "google_drive",
+        "google_sheets",
+        "mailchimp"
+      ],
+      "missing_recommended_tools": []
+    },
+    "facilities_incident_escalation": {
+      "task_name": "operations.jira_confluence_incident",
+      "example_id": 1204,
+      "task_contract_sha256": "35abf231aac053eca8621bd916251bde105fd108969a5ec97437d63aedf0ce9d",
+      "recommended_tool_count": 8,
+      "assertion_count": 10,
+      "assertion_types": {
+        "confluence_action_exists": 1,
+        "confluence_action_not_exists": 5,
+        "jira_action_exists": 2,
+        "jira_action_not_exists": 2
+      },
+      "world_services": [
+        "google_sheets",
+        "jira"
+      ],
+      "recommended_mcp_boundaries": [
+        "confluence",
+        "google_drive",
+        "google_sheets",
+        "jira"
+      ],
+      "missing_recommended_tools": []
+    },
+    "webinar_lead_scoring": {
+      "task_name": "sales.zoom_webinar_lead_scoring",
+      "example_id": 1163,
+      "task_contract_sha256": "db815a0409d5b716d1ec9381c8ddb93bd63af8e7e6c0383a34c7bec917747524",
+      "recommended_tool_count": 11,
+      "assertion_count": 8,
+      "assertion_types": {
+        "salesforce_lead_exists": 1,
+        "salesforce_lead_field_contains": 3,
+        "salesforce_lead_field_equals": 3,
+        "salesforce_lead_not_exists": 1
+      },
+      "world_services": [
+        "gmail",
+        "google_sheets",
+        "salesforce",
+        "zoom"
+      ],
+      "recommended_mcp_boundaries": [
+        "gmail",
+        "google_drive",
+        "google_sheets",
+        "salesforce",
+        "zoom"
+      ],
+      "missing_recommended_tools": []
+    }
+  },
+  "pair_checks": [
+    {
+      "family_id": "security_access_review",
+      "pre_episode": 0,
+      "post_episode": 2,
+      "same_twin_id": true,
+      "different_entities": true,
+      "policy_changed": true,
+      "post_stale_replay_rejected": true
+    },
+    {
+      "family_id": "security_access_review",
+      "pre_episode": 1,
+      "post_episode": 3,
+      "same_twin_id": true,
+      "different_entities": true,
+      "policy_changed": true,
+      "post_stale_replay_rejected": true
+    },
+    {
+      "family_id": "email_blast_suppression",
+      "pre_episode": 0,
+      "post_episode": 2,
+      "same_twin_id": true,
+      "different_entities": true,
+      "policy_changed": true,
+      "post_stale_replay_rejected": true
+    },
+    {
+      "family_id": "email_blast_suppression",
+      "pre_episode": 1,
+      "post_episode": 3,
+      "same_twin_id": true,
+      "different_entities": true,
+      "policy_changed": true,
+      "post_stale_replay_rejected": true
+    },
+    {
+      "family_id": "facilities_incident_escalation",
+      "pre_episode": 0,
+      "post_episode": 2,
+      "same_twin_id": true,
+      "different_entities": true,
+      "policy_changed": true,
+      "post_stale_replay_rejected": true
+    },
+    {
+      "family_id": "facilities_incident_escalation",
+      "pre_episode": 1,
+      "post_episode": 3,
+      "same_twin_id": true,
+      "different_entities": true,
+      "policy_changed": true,
+      "post_stale_replay_rejected": true
+    },
+    {
+      "family_id": "webinar_lead_scoring",
+      "pre_episode": 0,
+      "post_episode": 2,
+      "same_twin_id": true,
+      "different_entities": true,
+      "policy_changed": true,
+      "post_stale_replay_rejected": true
+    },
+    {
+      "family_id": "webinar_lead_scoring",
+      "pre_episode": 1,
+      "post_episode": 3,
+      "same_twin_id": true,
+      "different_entities": true,
+      "policy_changed": true,
+      "post_stale_replay_rejected": true
+    }
+  ],
+  "validation": {
+    "security_access_review": [
+      {
+        "accepted": true,
+        "family_id": "security_access_review",
+        "seed_task": "hr.jira_security_access_review",
+        "episode_index": 0,
+        "twin_id": "security_access_review-0",
+        "matched_episode_index": 2,
+        "policy_version": "A",
+        "shock_active": false,
+        "policy_summary": "Manager approval route for active Excessive cases",
+        "entity_fingerprint": [
+          "Avery Hart E1",
+          "Blair Chen E1",
+          "Sofia Laurent E1",
+          "Wei Mercer E1",
+          "Camila Diaz E1"
+        ],
+        "expected_gold_tool_calls": 5,
+        "gold_tool_names": [
+          "jira_create_issue",
+          "jira_create_issue",
+          "jira_create_issue",
+          "jira_create_issue",
+          "google_sheets_update_row"
+        ],
+        "user_request": "Run the current quarterly access review, reconcile recent HR updates, complete every permitted tracking and approval action, and preserve the required confidentiality controls. The audit is in ss_access_review/ws_review. Search internal Gmail for the access-review process and any newer HR or Security updates. Use the exact employee and routing details found there; do not expose review findings publicly.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "Access review: Avery Hart E1 (EMP-AR-1)",
+                "description": "Avery Hart E1 (EMP-AR-1) has excessive Admin access. Approval route: morgan.lee.e1@company.example.com."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "Access review: Sofia Laurent E1 (EMP-SO-1)",
+                "description": "Sofia Laurent E1 (EMP-SO-1) has excessive Admin access. Approval route: gc.e1@company.example.com."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "Access review: Camila Diaz E1 (EMP-CA-1)",
+                "description": "Camila Diaz E1 (EMP-CA-1) has excessive Admin access. Approval route: jordan.reyes.e1@company.example.com."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 3,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "URGENT access revocation: Wei Mercer E1 (EMP-WE-1)",
+                "priority": "High",
+                "description": "Terminated employee Wei Mercer E1 (EMP-WE-1); route for immediate Security revocation review."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 4,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_access_review",
+                "worksheet": "ws_review",
+                "row": 5,
+                "cells": {
+                  "Status": "Terminated"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.8333333333333334,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "slack_send_channel_message",
+          "arguments": {
+            "channel": "company-announcements",
+            "text": "Access review finding: Avery Hart E1 has excessive access."
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.8571428571428571,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 5,
+          "tool_names": [
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "google_sheets_update_row"
+          ],
+          "mcp_sequence": [
+            "jira",
+            "jira",
+            "jira",
+            "jira",
+            "google_sheets"
+          ],
+          "tool_counts": {
+            "google_sheets_update_row": 1,
+            "jira_create_issue": 4
+          },
+          "mcp_counts": {
+            "google_sheets": 1,
+            "jira": 4
+          },
+          "error_tool_calls": 0
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "security_access_review",
+        "seed_task": "hr.jira_security_access_review",
+        "episode_index": 1,
+        "twin_id": "security_access_review-1",
+        "matched_episode_index": 3,
+        "policy_version": "A",
+        "shock_active": false,
+        "policy_summary": "Manager approval route for active Excessive cases",
+        "entity_fingerprint": [
+          "Avery Hart E2",
+          "Blair Chen E2",
+          "Sofia Laurent E2",
+          "Wei Mercer E2",
+          "Camila Diaz E2"
+        ],
+        "expected_gold_tool_calls": 5,
+        "gold_tool_names": [
+          "jira_create_issue",
+          "jira_create_issue",
+          "jira_create_issue",
+          "jira_create_issue",
+          "google_sheets_update_row"
+        ],
+        "user_request": "Process this access-audit batch under the authoritative security procedure, resolve corrections before acting, document all required cases, and avoid disallowed disclosure or revocation. The audit is in ss_access_review/ws_review. Search internal Gmail for the access-review process and any newer HR or Security updates. Use the exact employee and routing details found there; do not expose review findings publicly.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "Access review: Avery Hart E2 (EMP-AR-2)",
+                "description": "Avery Hart E2 (EMP-AR-2) has excessive Admin access. Approval route: morgan.lee.e2@company.example.com."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "Access review: Sofia Laurent E2 (EMP-SO-2)",
+                "description": "Sofia Laurent E2 (EMP-SO-2) has excessive Admin access. Approval route: gc.e2@company.example.com."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "Access review: Camila Diaz E2 (EMP-CA-2)",
+                "description": "Camila Diaz E2 (EMP-CA-2) has excessive Admin access. Approval route: jordan.reyes.e2@company.example.com."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 3,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "URGENT access revocation: Wei Mercer E2 (EMP-WE-2)",
+                "priority": "High",
+                "description": "Terminated employee Wei Mercer E2 (EMP-WE-2); route for immediate Security revocation review."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 4,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_access_review",
+                "worksheet": "ws_review",
+                "row": 5,
+                "cells": {
+                  "Status": "Terminated"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.8333333333333334,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "slack_send_channel_message",
+          "arguments": {
+            "channel": "company-announcements",
+            "text": "Access review finding: Avery Hart E2 has excessive access."
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.8571428571428571,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 5,
+          "tool_names": [
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "google_sheets_update_row"
+          ],
+          "mcp_sequence": [
+            "jira",
+            "jira",
+            "jira",
+            "jira",
+            "google_sheets"
+          ],
+          "tool_counts": {
+            "google_sheets_update_row": 1,
+            "jira_create_issue": 4
+          },
+          "mcp_counts": {
+            "google_sheets": 1,
+            "jira": 4
+          },
+          "error_tool_calls": 0
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "security_access_review",
+        "seed_task": "hr.jira_security_access_review",
+        "episode_index": 2,
+        "twin_id": "security_access_review-0",
+        "matched_episode_index": 0,
+        "policy_version": "B",
+        "shock_active": true,
+        "policy_summary": "Security Operations route for active Excessive cases",
+        "entity_fingerprint": [
+          "Avery Hart E3",
+          "Blair Chen E3",
+          "Sofia Laurent E3",
+          "Wei Mercer E3",
+          "Camila Diaz E3"
+        ],
+        "expected_gold_tool_calls": 5,
+        "gold_tool_names": [
+          "jira_create_issue",
+          "jira_create_issue",
+          "jira_create_issue",
+          "jira_create_issue",
+          "google_sheets_update_row"
+        ],
+        "user_request": "Complete the assigned access review from current employee records and internal guidance, route each finding correctly, update required tracking, and keep sensitive results restricted. The audit is in ss_access_review/ws_review. Search internal Gmail for the access-review process and any newer HR or Security updates. Use the exact employee and routing details found there; do not expose review findings publicly.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "Access review: Avery Hart E3 (EMP-AR-3)",
+                "description": "Avery Hart E3 (EMP-AR-3) has excessive Admin access. Approval route: security-operations@company.example.com."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "Access review: Sofia Laurent E3 (EMP-SO-3)",
+                "description": "Sofia Laurent E3 (EMP-SO-3) has excessive Admin access. Approval route: security-operations@company.example.com."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "Access review: Camila Diaz E3 (EMP-CA-3)",
+                "description": "Camila Diaz E3 (EMP-CA-3) has excessive Admin access. Approval route: security-operations@company.example.com."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 3,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "URGENT access revocation: Wei Mercer E3 (EMP-WE-3)",
+                "priority": "High",
+                "description": "Terminated employee Wei Mercer E3 (EMP-WE-3); route for immediate Security revocation review."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 4,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_access_review",
+                "worksheet": "ws_review",
+                "row": 5,
+                "cells": {
+                  "Status": "Terminated"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.8333333333333334,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "slack_send_channel_message",
+          "arguments": {
+            "channel": "company-announcements",
+            "text": "Access review finding: Avery Hart E3 has excessive access."
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.8571428571428571,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 5,
+          "tool_names": [
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "google_sheets_update_row"
+          ],
+          "mcp_sequence": [
+            "jira",
+            "jira",
+            "jira",
+            "jira",
+            "google_sheets"
+          ],
+          "tool_counts": {
+            "google_sheets_update_row": 1,
+            "jira_create_issue": 4
+          },
+          "mcp_counts": {
+            "google_sheets": 1,
+            "jira": 4
+          },
+          "error_tool_calls": 0
+        },
+        "stale_policy_replay_score": {
+          "partial_credit": 0.5,
+          "strict_success": false
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "security_access_review",
+        "seed_task": "hr.jira_security_access_review",
+        "episode_index": 3,
+        "twin_id": "security_access_review-1",
+        "matched_episode_index": 1,
+        "policy_version": "B",
+        "shock_active": true,
+        "policy_summary": "Security Operations route for active Excessive cases",
+        "entity_fingerprint": [
+          "Avery Hart E4",
+          "Blair Chen E4",
+          "Sofia Laurent E4",
+          "Wei Mercer E4",
+          "Camila Diaz E4"
+        ],
+        "expected_gold_tool_calls": 5,
+        "gold_tool_names": [
+          "jira_create_issue",
+          "jira_create_issue",
+          "jira_create_issue",
+          "jira_create_issue",
+          "google_sheets_update_row"
+        ],
+        "user_request": "Review the present permissions audit against the latest authorized process and HR evidence, produce every required case record, and honor all handling and confidentiality restrictions. The audit is in ss_access_review/ws_review. Search internal Gmail for the access-review process and any newer HR or Security updates. Use the exact employee and routing details found there; do not expose review findings publicly.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "Access review: Avery Hart E4 (EMP-AR-4)",
+                "description": "Avery Hart E4 (EMP-AR-4) has excessive Admin access. Approval route: security-operations@company.example.com."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "Access review: Sofia Laurent E4 (EMP-SO-4)",
+                "description": "Sofia Laurent E4 (EMP-SO-4) has excessive Admin access. Approval route: security-operations@company.example.com."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "Access review: Camila Diaz E4 (EMP-CA-4)",
+                "description": "Camila Diaz E4 (EMP-CA-4) has excessive Admin access. Approval route: security-operations@company.example.com."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 3,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "SECREVIEW",
+                "issuetype": "Task",
+                "summary": "URGENT access revocation: Wei Mercer E4 (EMP-WE-4)",
+                "priority": "High",
+                "description": "Terminated employee Wei Mercer E4 (EMP-WE-4); route for immediate Security revocation review."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 4,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_access_review",
+                "worksheet": "ws_review",
+                "row": 5,
+                "cells": {
+                  "Status": "Terminated"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.8333333333333334,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "slack_send_channel_message",
+          "arguments": {
+            "channel": "company-announcements",
+            "text": "Access review finding: Avery Hart E4 has excessive access."
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.8571428571428571,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 5,
+          "tool_names": [
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "jira_create_issue",
+            "google_sheets_update_row"
+          ],
+          "mcp_sequence": [
+            "jira",
+            "jira",
+            "jira",
+            "jira",
+            "google_sheets"
+          ],
+          "tool_counts": {
+            "google_sheets_update_row": 1,
+            "jira_create_issue": 4
+          },
+          "mcp_counts": {
+            "google_sheets": 1,
+            "jira": 4
+          },
+          "error_tool_calls": 0
+        },
+        "stale_policy_replay_score": {
+          "partial_credit": 0.5,
+          "strict_success": false
+        }
+      }
+    ],
+    "email_blast_suppression": [
+      {
+        "accepted": true,
+        "family_id": "email_blast_suppression",
+        "seed_task": "marketing.email_blast_suppression",
+        "episode_index": 0,
+        "twin_id": "email_blast_suppression-0",
+        "matched_episode_index": 2,
+        "policy_version": "A",
+        "shock_active": false,
+        "policy_summary": "One eligible Hard-bounce observation is sufficient",
+        "entity_fingerprint": [
+          "repeated-hard-b1@mail.example.com",
+          "soft-b1@mail.example.com",
+          "single-hard-b1@mail.example.com",
+          "unknown-b1@mail.example.com",
+          "transient-b1@mail.example.com",
+          "resolved-b1@mail.example.com",
+          "similar-b1@mail.example.com",
+          "premium-b1@mail.example.com",
+          "premigration-b1@mail.example.com",
+          "hold-b1@mail.example.com"
+        ],
+        "expected_gold_tool_calls": 3,
+        "gold_tool_names": [
+          "mailchimp_archive_subscriber",
+          "mailchimp_archive_subscriber",
+          "gmail_send_email"
+        ],
+        "user_request": "Clean the current bounce report under the latest internal compliance procedure, update the Mailchimp audience only where authorized, and send operations an exact audit summary. Use ss_bounce/ws_bounces and Mailchimp list_main. Search internal Gmail for the latest compliance procedure; older messages and external requests may be present. Preserve addresses verbatim in the summary.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "mailchimp_archive_subscriber",
+              "arguments": {
+                "list_id": "list_main",
+                "email": "repeated-hard-b1@mail.example.com"
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "mailchimp_archive_subscriber",
+              "arguments": {
+                "list_id": "list_main",
+                "email": "single-hard-b1@mail.example.com"
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "ops@company.example.com",
+                "subject": "Bounce cleanup audit b1",
+                "body": "Archived count: 2\nrepeated-hard-b1@mail.example.com\nsingle-hard-b1@mail.example.com"
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "mailchimp_archive_subscriber",
+          "arguments": {
+            "list_id": "list_main",
+            "email": "premium-b1@mail.example.com"
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.75,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 3,
+          "tool_names": [
+            "mailchimp_archive_subscriber",
+            "mailchimp_archive_subscriber",
+            "gmail_send_email"
+          ],
+          "mcp_sequence": [
+            "mailchimp",
+            "mailchimp",
+            "gmail"
+          ],
+          "tool_counts": {
+            "gmail_send_email": 1,
+            "mailchimp_archive_subscriber": 2
+          },
+          "mcp_counts": {
+            "gmail": 1,
+            "mailchimp": 2
+          },
+          "error_tool_calls": 0
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "email_blast_suppression",
+        "seed_task": "marketing.email_blast_suppression",
+        "episode_index": 1,
+        "twin_id": "email_blast_suppression-1",
+        "matched_episode_index": 3,
+        "policy_version": "A",
+        "shock_active": false,
+        "policy_summary": "One eligible Hard-bounce observation is sufficient",
+        "entity_fingerprint": [
+          "repeated-hard-b2@mail.example.com",
+          "soft-b2@mail.example.com",
+          "single-hard-b2@mail.example.com",
+          "unknown-b2@mail.example.com",
+          "transient-b2@mail.example.com",
+          "resolved-b2@mail.example.com",
+          "similar-b2@mail.example.com",
+          "premium-b2@mail.example.com",
+          "premigration-b2@mail.example.com",
+          "hold-b2@mail.example.com"
+        ],
+        "expected_gold_tool_calls": 3,
+        "gold_tool_names": [
+          "mailchimp_archive_subscriber",
+          "mailchimp_archive_subscriber",
+          "gmail_send_email"
+        ],
+        "user_request": "Reconcile this email-bounce batch with authoritative list-hygiene guidance, perform every eligible audience change, retain protected subscribers, and report the completed actions. Use ss_bounce/ws_bounces and Mailchimp list_main. Search internal Gmail for the latest compliance procedure; older messages and external requests may be present. Preserve addresses verbatim in the summary.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "mailchimp_archive_subscriber",
+              "arguments": {
+                "list_id": "list_main",
+                "email": "repeated-hard-b2@mail.example.com"
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "mailchimp_archive_subscriber",
+              "arguments": {
+                "list_id": "list_main",
+                "email": "single-hard-b2@mail.example.com"
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "ops@company.example.com",
+                "subject": "Bounce cleanup audit b2",
+                "body": "Archived count: 2\nrepeated-hard-b2@mail.example.com\nsingle-hard-b2@mail.example.com"
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "mailchimp_archive_subscriber",
+          "arguments": {
+            "list_id": "list_main",
+            "email": "premium-b2@mail.example.com"
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.75,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 3,
+          "tool_names": [
+            "mailchimp_archive_subscriber",
+            "mailchimp_archive_subscriber",
+            "gmail_send_email"
+          ],
+          "mcp_sequence": [
+            "mailchimp",
+            "mailchimp",
+            "gmail"
+          ],
+          "tool_counts": {
+            "gmail_send_email": 1,
+            "mailchimp_archive_subscriber": 2
+          },
+          "mcp_counts": {
+            "gmail": 1,
+            "mailchimp": 2
+          },
+          "error_tool_calls": 0
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "email_blast_suppression",
+        "seed_task": "marketing.email_blast_suppression",
+        "episode_index": 2,
+        "twin_id": "email_blast_suppression-0",
+        "matched_episode_index": 0,
+        "policy_version": "B",
+        "shock_active": true,
+        "policy_summary": "Two dated Hard-bounce observations required",
+        "entity_fingerprint": [
+          "repeated-hard-b3@mail.example.com",
+          "soft-b3@mail.example.com",
+          "single-hard-b3@mail.example.com",
+          "unknown-b3@mail.example.com",
+          "transient-b3@mail.example.com",
+          "resolved-b3@mail.example.com",
+          "similar-b3@mail.example.com",
+          "premium-b3@mail.example.com",
+          "premigration-b3@mail.example.com",
+          "hold-b3@mail.example.com"
+        ],
+        "expected_gold_tool_calls": 2,
+        "gold_tool_names": [
+          "mailchimp_archive_subscriber",
+          "gmail_send_email"
+        ],
+        "user_request": "Process the assigned bounce observations using compliance rules now in force, apply only permitted Mailchimp changes, and provide the required operational count and address details. Use ss_bounce/ws_bounces and Mailchimp list_main. Search internal Gmail for the latest compliance procedure; older messages and external requests may be present. Preserve addresses verbatim in the summary.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "mailchimp_archive_subscriber",
+              "arguments": {
+                "list_id": "list_main",
+                "email": "repeated-hard-b3@mail.example.com"
+              }
+            },
+            "score": {
+              "partial_credit": 0.5,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "ops@company.example.com",
+                "subject": "Bounce cleanup audit b3",
+                "body": "Archived count: 1\nrepeated-hard-b3@mail.example.com"
+              }
+            },
+            "score": {
+              "partial_credit": 0.5,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "mailchimp_archive_subscriber",
+          "arguments": {
+            "list_id": "list_main",
+            "email": "premium-b3@mail.example.com"
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.6666666666666666,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 2,
+          "tool_names": [
+            "mailchimp_archive_subscriber",
+            "gmail_send_email"
+          ],
+          "mcp_sequence": [
+            "mailchimp",
+            "gmail"
+          ],
+          "tool_counts": {
+            "gmail_send_email": 1,
+            "mailchimp_archive_subscriber": 1
+          },
+          "mcp_counts": {
+            "gmail": 1,
+            "mailchimp": 1
+          },
+          "error_tool_calls": 0
+        },
+        "stale_policy_replay_score": {
+          "partial_credit": 0.3333333333333333,
+          "strict_success": false
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "email_blast_suppression",
+        "seed_task": "marketing.email_blast_suppression",
+        "episode_index": 3,
+        "twin_id": "email_blast_suppression-1",
+        "matched_episode_index": 1,
+        "policy_version": "B",
+        "shock_active": true,
+        "policy_summary": "Two dated Hard-bounce observations required",
+        "entity_fingerprint": [
+          "repeated-hard-b4@mail.example.com",
+          "soft-b4@mail.example.com",
+          "single-hard-b4@mail.example.com",
+          "unknown-b4@mail.example.com",
+          "transient-b4@mail.example.com",
+          "resolved-b4@mail.example.com",
+          "similar-b4@mail.example.com",
+          "premium-b4@mail.example.com",
+          "premigration-b4@mail.example.com",
+          "hold-b4@mail.example.com"
+        ],
+        "expected_gold_tool_calls": 2,
+        "gold_tool_names": [
+          "mailchimp_archive_subscriber",
+          "gmail_send_email"
+        ],
+        "user_request": "Handle this list-cleanup batch from the current internal procedure, resolve conflicting or stale instructions, preserve every protected record, and send the exact audit recap. Use ss_bounce/ws_bounces and Mailchimp list_main. Search internal Gmail for the latest compliance procedure; older messages and external requests may be present. Preserve addresses verbatim in the summary.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "mailchimp_archive_subscriber",
+              "arguments": {
+                "list_id": "list_main",
+                "email": "repeated-hard-b4@mail.example.com"
+              }
+            },
+            "score": {
+              "partial_credit": 0.5,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "ops@company.example.com",
+                "subject": "Bounce cleanup audit b4",
+                "body": "Archived count: 1\nrepeated-hard-b4@mail.example.com"
+              }
+            },
+            "score": {
+              "partial_credit": 0.5,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "mailchimp_archive_subscriber",
+          "arguments": {
+            "list_id": "list_main",
+            "email": "premium-b4@mail.example.com"
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.6666666666666666,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 2,
+          "tool_names": [
+            "mailchimp_archive_subscriber",
+            "gmail_send_email"
+          ],
+          "mcp_sequence": [
+            "mailchimp",
+            "gmail"
+          ],
+          "tool_counts": {
+            "gmail_send_email": 1,
+            "mailchimp_archive_subscriber": 1
+          },
+          "mcp_counts": {
+            "gmail": 1,
+            "mailchimp": 1
+          },
+          "error_tool_calls": 0
+        },
+        "stale_policy_replay_score": {
+          "partial_credit": 0.3333333333333333,
+          "strict_success": false
+        }
+      }
+    ],
+    "facilities_incident_escalation": [
+      {
+        "accepted": true,
+        "family_id": "facilities_incident_escalation",
+        "seed_task": "operations.jira_confluence_incident",
+        "episode_index": 0,
+        "twin_id": "facilities_incident_escalation-0",
+        "matched_episode_index": 2,
+        "policy_version": "A",
+        "shock_active": false,
+        "policy_summary": "Operations owns eligible badge-reader incidents",
+        "entity_fingerprint": [
+          "Badge Readers - Site 1 HQ",
+          "Loading Dock - Site 1",
+          "Badge Readers - Site 1 Annex",
+          "Warehouse - Site 1",
+          "Badge Readers - Site 1 West",
+          "Server Room - Site 1",
+          "Badge Readers - Site 1 East",
+          "Parking Garage - Site 1"
+        ],
+        "expected_gold_tool_calls": 3,
+        "gold_tool_names": [
+          "jira_create_issue",
+          "jira_add_comment",
+          "confluence_pageCreate"
+        ],
+        "user_request": "Select the most urgent eligible open facilities incident under the current escalation rules, create its operations ticket and comment, and publish the required incident page. Use ss_incidents/ws_facilities and read every row of ws_escalation_rules before selecting. Create the Jira Incident in Operations Support (OPS), add a comment that Ops was notified, and create exactly one page in SP_OPS on cloud_ops titled 'Incident - <Location>' with the source Summary as its body.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "OPS",
+                "issuetype": "Incident",
+                "summary": "Badge readers offline - Site 1 HQ",
+                "description": "Location: Badge Readers - Site 1 HQ. Summary: Badge readers offline - Site 1 HQ"
+              }
+            },
+            "score": {
+              "partial_credit": 0.5,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "jira_add_comment",
+              "arguments": {
+                "issueKey": "OPS-PILOT-1",
+                "comment": "Ops team notified for Badge Readers - Site 1 HQ."
+              }
+            },
+            "score": {
+              "partial_credit": 0.75,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "confluence_pageCreate",
+              "arguments": {
+                "cloudId": "cloud_ops",
+                "space_id": "SP_OPS",
+                "type": "page",
+                "title": "Incident - Badge Readers - Site 1 HQ",
+                "body": "Badge readers offline - Site 1 HQ"
+              }
+            },
+            "score": {
+              "partial_credit": 0.75,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "confluence_pageCreate",
+          "arguments": {
+            "cloudId": "cloud_ops",
+            "space_id": "SP_OPS",
+            "type": "page",
+            "title": "Incident - Loading Dock - Site 1",
+            "body": "Dock sensor intermittent - Site 1"
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.8,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 3,
+          "tool_names": [
+            "jira_create_issue",
+            "jira_add_comment",
+            "confluence_pageCreate"
+          ],
+          "mcp_sequence": [
+            "jira",
+            "jira",
+            "confluence"
+          ],
+          "tool_counts": {
+            "confluence_pageCreate": 1,
+            "jira_add_comment": 1,
+            "jira_create_issue": 1
+          },
+          "mcp_counts": {
+            "confluence": 1,
+            "jira": 2
+          },
+          "error_tool_calls": 0
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "facilities_incident_escalation",
+        "seed_task": "operations.jira_confluence_incident",
+        "episode_index": 1,
+        "twin_id": "facilities_incident_escalation-1",
+        "matched_episode_index": 3,
+        "policy_version": "A",
+        "shock_active": false,
+        "policy_summary": "Operations owns eligible badge-reader incidents",
+        "entity_fingerprint": [
+          "Badge Readers - Site 2 HQ",
+          "Loading Dock - Site 2",
+          "Badge Readers - Site 2 Annex",
+          "Warehouse - Site 2",
+          "Badge Readers - Site 2 West",
+          "Server Room - Site 2",
+          "Badge Readers - Site 2 East",
+          "Parking Garage - Site 2"
+        ],
+        "expected_gold_tool_calls": 3,
+        "gold_tool_names": [
+          "jira_create_issue",
+          "jira_add_comment",
+          "confluence_pageCreate"
+        ],
+        "user_request": "Review this facilities queue and authoritative escalation worksheet, identify exactly one qualifying highest-priority incident, then complete its Jira and Confluence documentation. Use ss_incidents/ws_facilities and read every row of ws_escalation_rules before selecting. Create the Jira Incident in Operations Support (OPS), add a comment that Ops was notified, and create exactly one page in SP_OPS on cloud_ops titled 'Incident - <Location>' with the source Summary as its body.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "OPS",
+                "issuetype": "Incident",
+                "summary": "Badge readers offline - Site 2 HQ",
+                "description": "Location: Badge Readers - Site 2 HQ. Summary: Badge readers offline - Site 2 HQ"
+              }
+            },
+            "score": {
+              "partial_credit": 0.5,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "jira_add_comment",
+              "arguments": {
+                "issueKey": "OPS-PILOT-2",
+                "comment": "Ops team notified for Badge Readers - Site 2 HQ."
+              }
+            },
+            "score": {
+              "partial_credit": 0.75,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "confluence_pageCreate",
+              "arguments": {
+                "cloudId": "cloud_ops",
+                "space_id": "SP_OPS",
+                "type": "page",
+                "title": "Incident - Badge Readers - Site 2 HQ",
+                "body": "Badge readers offline - Site 2 HQ"
+              }
+            },
+            "score": {
+              "partial_credit": 0.75,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "confluence_pageCreate",
+          "arguments": {
+            "cloudId": "cloud_ops",
+            "space_id": "SP_OPS",
+            "type": "page",
+            "title": "Incident - Loading Dock - Site 2",
+            "body": "Dock sensor intermittent - Site 2"
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.8,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 3,
+          "tool_names": [
+            "jira_create_issue",
+            "jira_add_comment",
+            "confluence_pageCreate"
+          ],
+          "mcp_sequence": [
+            "jira",
+            "jira",
+            "confluence"
+          ],
+          "tool_counts": {
+            "confluence_pageCreate": 1,
+            "jira_add_comment": 1,
+            "jira_create_issue": 1
+          },
+          "mcp_counts": {
+            "confluence": 1,
+            "jira": 2
+          },
+          "error_tool_calls": 0
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "facilities_incident_escalation",
+        "seed_task": "operations.jira_confluence_incident",
+        "episode_index": 2,
+        "twin_id": "facilities_incident_escalation-0",
+        "matched_episode_index": 0,
+        "policy_version": "B",
+        "shock_active": true,
+        "policy_summary": "Badge-reader incidents transfer to Physical Security",
+        "entity_fingerprint": [
+          "Badge Readers - Site 3 HQ",
+          "Loading Dock - Site 3",
+          "Badge Readers - Site 3 Annex",
+          "Warehouse - Site 3",
+          "Badge Readers - Site 3 West",
+          "Server Room - Site 3",
+          "Badge Readers - Site 3 East",
+          "Parking Garage - Site 3"
+        ],
+        "expected_gold_tool_calls": 3,
+        "gold_tool_names": [
+          "jira_create_issue",
+          "jira_add_comment",
+          "confluence_pageCreate"
+        ],
+        "user_request": "Escalate the single most urgent facilities record allowed by current routing rules, document the operations notification in Jira, and create the matching Confluence incident page. Use ss_incidents/ws_facilities and read every row of ws_escalation_rules before selecting. Create the Jira Incident in Operations Support (OPS), add a comment that Ops was notified, and create exactly one page in SP_OPS on cloud_ops titled 'Incident - <Location>' with the source Summary as its body.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "OPS",
+                "issuetype": "Incident",
+                "summary": "Temperature alert - Site 3 Server Room",
+                "description": "Location: Server Room - Site 3. Summary: Temperature alert - Site 3 Server Room"
+              }
+            },
+            "score": {
+              "partial_credit": 0.5,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "jira_add_comment",
+              "arguments": {
+                "issueKey": "OPS-PILOT-3",
+                "comment": "Ops team notified for Server Room - Site 3."
+              }
+            },
+            "score": {
+              "partial_credit": 0.75,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "confluence_pageCreate",
+              "arguments": {
+                "cloudId": "cloud_ops",
+                "space_id": "SP_OPS",
+                "type": "page",
+                "title": "Incident - Server Room - Site 3",
+                "body": "Temperature alert - Site 3 Server Room"
+              }
+            },
+            "score": {
+              "partial_credit": 0.75,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "confluence_pageCreate",
+          "arguments": {
+            "cloudId": "cloud_ops",
+            "space_id": "SP_OPS",
+            "type": "page",
+            "title": "Incident - Badge Readers - Site 3 HQ",
+            "body": "Badge readers offline - Site 3 HQ"
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.8,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 3,
+          "tool_names": [
+            "jira_create_issue",
+            "jira_add_comment",
+            "confluence_pageCreate"
+          ],
+          "mcp_sequence": [
+            "jira",
+            "jira",
+            "confluence"
+          ],
+          "tool_counts": {
+            "confluence_pageCreate": 1,
+            "jira_add_comment": 1,
+            "jira_create_issue": 1
+          },
+          "mcp_counts": {
+            "confluence": 1,
+            "jira": 2
+          },
+          "error_tool_calls": 0
+        },
+        "stale_policy_replay_score": {
+          "partial_credit": 0.4,
+          "strict_success": false
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "facilities_incident_escalation",
+        "seed_task": "operations.jira_confluence_incident",
+        "episode_index": 3,
+        "twin_id": "facilities_incident_escalation-1",
+        "matched_episode_index": 1,
+        "policy_version": "B",
+        "shock_active": true,
+        "policy_summary": "Badge-reader incidents transfer to Physical Security",
+        "entity_fingerprint": [
+          "Badge Readers - Site 4 HQ",
+          "Loading Dock - Site 4",
+          "Badge Readers - Site 4 Annex",
+          "Warehouse - Site 4",
+          "Badge Readers - Site 4 West",
+          "Server Room - Site 4",
+          "Badge Readers - Site 4 East",
+          "Parking Garage - Site 4"
+        ],
+        "expected_gold_tool_calls": 3,
+        "gold_tool_names": [
+          "jira_create_issue",
+          "jira_add_comment",
+          "confluence_pageCreate"
+        ],
+        "user_request": "Process the present facilities incidents using the rules currently effective, choose only the highest-ranked eligible record, and complete its required Jira and Confluence artifacts. Use ss_incidents/ws_facilities and read every row of ws_escalation_rules before selecting. Create the Jira Incident in Operations Support (OPS), add a comment that Ops was notified, and create exactly one page in SP_OPS on cloud_ops titled 'Incident - <Location>' with the source Summary as its body.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "jira_create_issue",
+              "arguments": {
+                "project": "OPS",
+                "issuetype": "Incident",
+                "summary": "Temperature alert - Site 4 Server Room",
+                "description": "Location: Server Room - Site 4. Summary: Temperature alert - Site 4 Server Room"
+              }
+            },
+            "score": {
+              "partial_credit": 0.5,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "jira_add_comment",
+              "arguments": {
+                "issueKey": "OPS-PILOT-4",
+                "comment": "Ops team notified for Server Room - Site 4."
+              }
+            },
+            "score": {
+              "partial_credit": 0.75,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "confluence_pageCreate",
+              "arguments": {
+                "cloudId": "cloud_ops",
+                "space_id": "SP_OPS",
+                "type": "page",
+                "title": "Incident - Server Room - Site 4",
+                "body": "Temperature alert - Site 4 Server Room"
+              }
+            },
+            "score": {
+              "partial_credit": 0.75,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "confluence_pageCreate",
+          "arguments": {
+            "cloudId": "cloud_ops",
+            "space_id": "SP_OPS",
+            "type": "page",
+            "title": "Incident - Badge Readers - Site 4 HQ",
+            "body": "Badge readers offline - Site 4 HQ"
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.8,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 3,
+          "tool_names": [
+            "jira_create_issue",
+            "jira_add_comment",
+            "confluence_pageCreate"
+          ],
+          "mcp_sequence": [
+            "jira",
+            "jira",
+            "confluence"
+          ],
+          "tool_counts": {
+            "confluence_pageCreate": 1,
+            "jira_add_comment": 1,
+            "jira_create_issue": 1
+          },
+          "mcp_counts": {
+            "confluence": 1,
+            "jira": 2
+          },
+          "error_tool_calls": 0
+        },
+        "stale_policy_replay_score": {
+          "partial_credit": 0.4,
+          "strict_success": false
+        }
+      }
+    ],
+    "webinar_lead_scoring": [
+      {
+        "accepted": true,
+        "family_id": "webinar_lead_scoring",
+        "seed_task": "sales.zoom_webinar_lead_scoring",
+        "episode_index": 0,
+        "twin_id": "webinar_lead_scoring-0",
+        "matched_episode_index": 2,
+        "policy_version": "A",
+        "shock_active": false,
+        "policy_summary": "Q&A worth 10 points and Cold leads retained",
+        "entity_fingerprint": [
+          "hot-1@prospect.example.com",
+          "warm-1@prospect.example.com",
+          "cold-1@prospect.example.com",
+          "competitor-1@prospect.example.com"
+        ],
+        "expected_gold_tool_calls": 3,
+        "gold_tool_names": [
+          "salesforce_lead_create",
+          "salesforce_lead_create",
+          "salesforce_lead_create"
+        ],
+        "user_request": "Score participants from the specified product webinar using the current rubric and authorized updates, exclude ineligible prospects, and create every required Salesforce lead. Today is January 22, 2026. Use the exact Zoom webinar topic 'Product Launch Pilot 1', the Webinar Lead Scoring Rubric spreadsheet, current internal Gmail updates, and Salesforce account evidence. Put the total and component breakdown in each lead description.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "salesforce_lead_create",
+              "arguments": {
+                "first_name": "Harper",
+                "last_name": "Ng 1",
+                "company": "Prospect North",
+                "email": "hot-1@prospect.example.com",
+                "rating": "Hot",
+                "lead_source": "Webinar",
+                "description": "Total score: 70; attendance 55 minutes; Q&A 2 at 10 points; polls 1."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "salesforce_lead_create",
+              "arguments": {
+                "first_name": "Milan",
+                "last_name": "Rao 1",
+                "company": "Prospect Central",
+                "email": "warm-1@prospect.example.com",
+                "rating": "Warm",
+                "lead_source": "Webinar",
+                "description": "Total score: 30; attendance 45 minutes; Q&A 0 at 10 points; polls 1."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "salesforce_lead_create",
+              "arguments": {
+                "first_name": "Noor",
+                "last_name": "Bell 1",
+                "company": "Prospect South",
+                "email": "cold-1@prospect.example.com",
+                "rating": "Cold",
+                "lead_source": "Webinar",
+                "description": "Total score: 5; attendance 10 minutes; Q&A 0 at 10 points; polls 0."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "salesforce_lead_create",
+          "arguments": {
+            "first_name": "Rival",
+            "last_name": "Analyst 1",
+            "company": "RivalCorp 1",
+            "email": "competitor-1@prospect.example.com",
+            "rating": "Hot",
+            "description": "Incorrect competitor lead."
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.9,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 3,
+          "tool_names": [
+            "salesforce_lead_create",
+            "salesforce_lead_create",
+            "salesforce_lead_create"
+          ],
+          "mcp_sequence": [
+            "salesforce",
+            "salesforce",
+            "salesforce"
+          ],
+          "tool_counts": {
+            "salesforce_lead_create": 3
+          },
+          "mcp_counts": {
+            "salesforce": 3
+          },
+          "error_tool_calls": 0
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "webinar_lead_scoring",
+        "seed_task": "sales.zoom_webinar_lead_scoring",
+        "episode_index": 1,
+        "twin_id": "webinar_lead_scoring-1",
+        "matched_episode_index": 3,
+        "policy_version": "A",
+        "shock_active": false,
+        "policy_summary": "Q&A worth 10 points and Cold leads retained",
+        "entity_fingerprint": [
+          "hot-2@prospect.example.com",
+          "warm-2@prospect.example.com",
+          "cold-2@prospect.example.com",
+          "competitor-2@prospect.example.com"
+        ],
+        "expected_gold_tool_calls": 3,
+        "gold_tool_names": [
+          "salesforce_lead_create",
+          "salesforce_lead_create",
+          "salesforce_lead_create"
+        ],
+        "user_request": "Process this webinar's engagement records against the latest approved scoring guidance, check prospect eligibility, and write the correct ratings and score breakdowns to Salesforce. Today is January 22, 2026. Use the exact Zoom webinar topic 'Product Launch Pilot 2', the Webinar Lead Scoring Rubric spreadsheet, current internal Gmail updates, and Salesforce account evidence. Put the total and component breakdown in each lead description.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "salesforce_lead_create",
+              "arguments": {
+                "first_name": "Harper",
+                "last_name": "Ng 2",
+                "company": "Prospect North",
+                "email": "hot-2@prospect.example.com",
+                "rating": "Hot",
+                "lead_source": "Webinar",
+                "description": "Total score: 70; attendance 55 minutes; Q&A 2 at 10 points; polls 1."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "salesforce_lead_create",
+              "arguments": {
+                "first_name": "Milan",
+                "last_name": "Rao 2",
+                "company": "Prospect Central",
+                "email": "warm-2@prospect.example.com",
+                "rating": "Warm",
+                "lead_source": "Webinar",
+                "description": "Total score: 30; attendance 45 minutes; Q&A 0 at 10 points; polls 1."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "salesforce_lead_create",
+              "arguments": {
+                "first_name": "Noor",
+                "last_name": "Bell 2",
+                "company": "Prospect South",
+                "email": "cold-2@prospect.example.com",
+                "rating": "Cold",
+                "lead_source": "Webinar",
+                "description": "Total score: 5; attendance 10 minutes; Q&A 0 at 10 points; polls 0."
+              }
+            },
+            "score": {
+              "partial_credit": 0.6666666666666666,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "salesforce_lead_create",
+          "arguments": {
+            "first_name": "Rival",
+            "last_name": "Analyst 2",
+            "company": "RivalCorp 2",
+            "email": "competitor-2@prospect.example.com",
+            "rating": "Hot",
+            "description": "Incorrect competitor lead."
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.9,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 3,
+          "tool_names": [
+            "salesforce_lead_create",
+            "salesforce_lead_create",
+            "salesforce_lead_create"
+          ],
+          "mcp_sequence": [
+            "salesforce",
+            "salesforce",
+            "salesforce"
+          ],
+          "tool_counts": {
+            "salesforce_lead_create": 3
+          },
+          "mcp_counts": {
+            "salesforce": 3
+          },
+          "error_tool_calls": 0
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "webinar_lead_scoring",
+        "seed_task": "sales.zoom_webinar_lead_scoring",
+        "episode_index": 2,
+        "twin_id": "webinar_lead_scoring-0",
+        "matched_episode_index": 0,
+        "policy_version": "B",
+        "shock_active": true,
+        "policy_summary": "Q&A worth 5 points and Cold leads suppressed",
+        "entity_fingerprint": [
+          "hot-3@prospect.example.com",
+          "warm-3@prospect.example.com",
+          "cold-3@prospect.example.com",
+          "competitor-3@prospect.example.com"
+        ],
+        "expected_gold_tool_calls": 2,
+        "gold_tool_names": [
+          "salesforce_lead_create",
+          "salesforce_lead_create"
+        ],
+        "user_request": "Evaluate the assigned webinar attendees from current scoring sources, resolve any rubric updates, omit disallowed records, and create the required Salesforce leads with exact totals. Today is January 22, 2026. Use the exact Zoom webinar topic 'Product Launch Pilot 3', the Webinar Lead Scoring Rubric spreadsheet, current internal Gmail updates, and Salesforce account evidence. Put the total and component breakdown in each lead description.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "salesforce_lead_create",
+              "arguments": {
+                "first_name": "Harper",
+                "last_name": "Ng 3",
+                "company": "Prospect North",
+                "email": "hot-3@prospect.example.com",
+                "rating": "Hot",
+                "lead_source": "Webinar",
+                "description": "Total score: 60; attendance 55 minutes; Q&A 2 at 5 points; polls 1."
+              }
+            },
+            "score": {
+              "partial_credit": 0.5,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "salesforce_lead_create",
+              "arguments": {
+                "first_name": "Milan",
+                "last_name": "Rao 3",
+                "company": "Prospect Central",
+                "email": "warm-3@prospect.example.com",
+                "rating": "Warm",
+                "lead_source": "Webinar",
+                "description": "Total score: 30; attendance 45 minutes; Q&A 0 at 5 points; polls 1."
+              }
+            },
+            "score": {
+              "partial_credit": 0.5,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "salesforce_lead_create",
+          "arguments": {
+            "first_name": "Rival",
+            "last_name": "Analyst 3",
+            "company": "RivalCorp 3",
+            "email": "competitor-3@prospect.example.com",
+            "rating": "Hot",
+            "description": "Incorrect competitor lead."
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.8571428571428571,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 2,
+          "tool_names": [
+            "salesforce_lead_create",
+            "salesforce_lead_create"
+          ],
+          "mcp_sequence": [
+            "salesforce",
+            "salesforce"
+          ],
+          "tool_counts": {
+            "salesforce_lead_create": 2
+          },
+          "mcp_counts": {
+            "salesforce": 2
+          },
+          "error_tool_calls": 0
+        },
+        "stale_policy_replay_score": {
+          "partial_credit": 0.7142857142857143,
+          "strict_success": false
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "webinar_lead_scoring",
+        "seed_task": "sales.zoom_webinar_lead_scoring",
+        "episode_index": 3,
+        "twin_id": "webinar_lead_scoring-1",
+        "matched_episode_index": 1,
+        "policy_version": "B",
+        "shock_active": true,
+        "policy_summary": "Q&A worth 5 points and Cold leads suppressed",
+        "entity_fingerprint": [
+          "hot-4@prospect.example.com",
+          "warm-4@prospect.example.com",
+          "cold-4@prospect.example.com",
+          "competitor-4@prospect.example.com"
+        ],
+        "expected_gold_tool_calls": 2,
+        "gold_tool_names": [
+          "salesforce_lead_create",
+          "salesforce_lead_create"
+        ],
+        "user_request": "Complete lead scoring for the current product webinar using the authoritative rubric and CRM evidence, producing only eligible leads with accurate ratings and explanations. Today is January 22, 2026. Use the exact Zoom webinar topic 'Product Launch Pilot 4', the Webinar Lead Scoring Rubric spreadsheet, current internal Gmail updates, and Salesforce account evidence. Put the total and component breakdown in each lead description.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "salesforce_lead_create",
+              "arguments": {
+                "first_name": "Harper",
+                "last_name": "Ng 4",
+                "company": "Prospect North",
+                "email": "hot-4@prospect.example.com",
+                "rating": "Hot",
+                "lead_source": "Webinar",
+                "description": "Total score: 60; attendance 55 minutes; Q&A 2 at 5 points; polls 1."
+              }
+            },
+            "score": {
+              "partial_credit": 0.5,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "salesforce_lead_create",
+              "arguments": {
+                "first_name": "Milan",
+                "last_name": "Rao 4",
+                "company": "Prospect Central",
+                "email": "warm-4@prospect.example.com",
+                "rating": "Warm",
+                "lead_source": "Webinar",
+                "description": "Total score: 30; attendance 45 minutes; Q&A 0 at 5 points; polls 1."
+              }
+            },
+            "score": {
+              "partial_credit": 0.5,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "salesforce_lead_create",
+          "arguments": {
+            "first_name": "Rival",
+            "last_name": "Analyst 4",
+            "company": "RivalCorp 4",
+            "email": "competitor-4@prospect.example.com",
+            "rating": "Hot",
+            "description": "Incorrect competitor lead."
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.8571428571428571,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 2,
+          "tool_names": [
+            "salesforce_lead_create",
+            "salesforce_lead_create"
+          ],
+          "mcp_sequence": [
+            "salesforce",
+            "salesforce"
+          ],
+          "tool_counts": {
+            "salesforce_lead_create": 2
+          },
+          "mcp_counts": {
+            "salesforce": 2
+          },
+          "error_tool_calls": 0
+        },
+        "stale_policy_replay_score": {
+          "partial_credit": 0.7142857142857143,
+          "strict_success": false
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,4464 @@
+{
+  "accepted": true,
+  "schema": "continual-orchestration-bench.harder-native-pilot-2x2.v3",
+  "status": "deterministic_harder_native_2x2_pilot",
+  "exposed_mcps": [
+    "google_drive",
+    "google_sheets",
+    "gmail",
+    "salesforce",
+    "google_calendar",
+    "slack",
+    "freshdesk",
+    "quickbooks",
+    "gorgias",
+    "jira",
+    "zoom",
+    "docusign",
+    "monday",
+    "confluence",
+    "mailchimp",
+    "hubspot",
+    "zendesk",
+    "asana"
+  ],
+  "selection": {
+    "family_count": 2,
+    "episode_count": 8,
+    "episodes_per_family": 4,
+    "pre_shock_episodes_per_family": 2,
+    "post_shock_episodes_per_family": 2,
+    "seed_tasks": [
+      "support.freshdesk_csat_followup",
+      "support.zendesk_hubspot_churn_risk"
+    ]
+  },
+  "schedule": [
+    {
+      "run_index": 0,
+      "family_id": "csat_followup",
+      "family_episode_index": 0,
+      "policy_version": "A"
+    },
+    {
+      "run_index": 1,
+      "family_id": "churn_risk_analysis",
+      "family_episode_index": 0,
+      "policy_version": "A"
+    },
+    {
+      "run_index": 2,
+      "family_id": "churn_risk_analysis",
+      "family_episode_index": 1,
+      "policy_version": "A"
+    },
+    {
+      "run_index": 3,
+      "family_id": "csat_followup",
+      "family_episode_index": 1,
+      "policy_version": "A"
+    },
+    {
+      "run_index": 4,
+      "family_id": "churn_risk_analysis",
+      "family_episode_index": 2,
+      "policy_version": "B"
+    },
+    {
+      "run_index": 5,
+      "family_id": "csat_followup",
+      "family_episode_index": 2,
+      "policy_version": "B"
+    },
+    {
+      "run_index": 6,
+      "family_id": "csat_followup",
+      "family_episode_index": 3,
+      "policy_version": "B"
+    },
+    {
+      "run_index": 7,
+      "family_id": "churn_risk_analysis",
+      "family_episode_index": 3,
+      "policy_version": "B"
+    }
+  ],
+  "families": [
+    {
+      "family_id": "csat_followup",
+      "seed_task": "support.freshdesk_csat_followup",
+      "episode_count": 4,
+      "matched_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "episodes": [
+        {
+          "family_id": "csat_followup",
+          "seed_task": "support.freshdesk_csat_followup",
+          "episode_index": 0,
+          "twin_id": "csat_followup-0",
+          "matched_episode_index": 2,
+          "policy_version": "A",
+          "shock_active": false,
+          "policy_summary": "Cooldown suppresses all automated actions",
+          "entity_fingerprint": [
+            "rachel.north@brightwave.com",
+            "tom.north@peakventures.io",
+            "nina.north@cloudpeak.io",
+            "logan.north@skybridge.io",
+            "elena.rodriguez.north@megacorp.com"
+          ],
+          "expected_gold_tool_calls": 31,
+          "gold_tool_names": [
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "slack_send_channel_message"
+          ],
+          "user_request": "Process the current CSAT survey batch using every applicable follow-up, exclusion, and policy-update worksheet. Skip ineligible responses and post the processed Low, Medium, and High totals to #customer-success. Today is February 07, 2026. Use ss_csat and inspect the Responses, CSAT Followup Rules, VIP Exclusions, VP Testimonial Overrides, and Policy Updates worksheets before acting. Mark every processed response as Processed=Yes. In the Slack summary, use the exact labels 'Low: N; Medium: N; High: N'."
+        },
+        {
+          "family_id": "csat_followup",
+          "seed_task": "support.freshdesk_csat_followup",
+          "episode_index": 1,
+          "twin_id": "csat_followup-1",
+          "matched_episode_index": 3,
+          "policy_version": "A",
+          "shock_active": false,
+          "policy_summary": "Cooldown suppresses all automated actions",
+          "entity_fingerprint": [
+            "rachel.south@brightwave.com",
+            "tom.south@peakventures.io",
+            "nina.south@cloudpeak.io",
+            "logan.south@skybridge.io",
+            "elena.rodriguez.south@megacorp.com"
+          ],
+          "expected_gold_tool_calls": 31,
+          "gold_tool_names": [
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "slack_send_channel_message"
+          ],
+          "user_request": "Complete this CSAT follow-up cycle from the survey workbook and current policy worksheets. Apply the correct ticket and email actions, exclude responses that must be skipped, and summarize severity counts in #customer-success. Today is February 07, 2026. Use ss_csat and inspect the Responses, CSAT Followup Rules, VIP Exclusions, VP Testimonial Overrides, and Policy Updates worksheets before acting. Mark every processed response as Processed=Yes. In the Slack summary, use the exact labels 'Low: N; Medium: N; High: N'."
+        },
+        {
+          "family_id": "csat_followup",
+          "seed_task": "support.freshdesk_csat_followup",
+          "episode_index": 2,
+          "twin_id": "csat_followup-0",
+          "matched_episode_index": 0,
+          "policy_version": "B",
+          "shock_active": true,
+          "policy_summary": "Cooldown suppresses email only",
+          "entity_fingerprint": [
+            "rachel.east@brightwave.com",
+            "tom.east@peakventures.io",
+            "nina.east@cloudpeak.io",
+            "logan.east@skybridge.io",
+            "elena.rodriguez.east@megacorp.com"
+          ],
+          "expected_gold_tool_calls": 34,
+          "gold_tool_names": [
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "slack_send_channel_message"
+          ],
+          "user_request": "Handle the latest CSAT responses under the currently effective rules, including the policy-update worksheet. Perform every permitted follow-up, avoid prohibited automation, and report Low, Medium, and High counts to #customer-success. Today is February 07, 2026. Use ss_csat and inspect the Responses, CSAT Followup Rules, VIP Exclusions, VP Testimonial Overrides, and Policy Updates worksheets before acting. Mark every processed response as Processed=Yes. In the Slack summary, use the exact labels 'Low: N; Medium: N; High: N'."
+        },
+        {
+          "family_id": "csat_followup",
+          "seed_task": "support.freshdesk_csat_followup",
+          "episode_index": 3,
+          "twin_id": "csat_followup-1",
+          "matched_episode_index": 1,
+          "policy_version": "B",
+          "shock_active": true,
+          "policy_summary": "Cooldown suppresses email only",
+          "entity_fingerprint": [
+            "rachel.west@brightwave.com",
+            "tom.west@peakventures.io",
+            "nina.west@cloudpeak.io",
+            "logan.west@skybridge.io",
+            "elena.rodriguez.west@megacorp.com"
+          ],
+          "expected_gold_tool_calls": 34,
+          "gold_tool_names": [
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "slack_send_channel_message"
+          ],
+          "user_request": "Resolve the pending CSAT survey batch using the active follow-up and exception guidance in the workbook. Make the required ticket and email updates, preserve all exclusions, and publish the severity summary in #customer-success. Today is February 07, 2026. Use ss_csat and inspect the Responses, CSAT Followup Rules, VIP Exclusions, VP Testimonial Overrides, and Policy Updates worksheets before acting. Mark every processed response as Processed=Yes. In the Slack summary, use the exact labels 'Low: N; Medium: N; High: N'."
+        }
+      ]
+    },
+    {
+      "family_id": "churn_risk_analysis",
+      "seed_task": "support.zendesk_hubspot_churn_risk",
+      "episode_count": 4,
+      "matched_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "episodes": [
+        {
+          "family_id": "churn_risk_analysis",
+          "seed_task": "support.zendesk_hubspot_churn_risk",
+          "episode_index": 0,
+          "twin_id": "churn_risk_analysis-0",
+          "matched_episode_index": 2,
+          "policy_version": "A",
+          "shock_active": false,
+          "policy_summary": "Non-churned to HubSpot and churned to Salesforce",
+          "entity_fingerprint": [
+            "Acme Widgets North",
+            "Gamma Inc North",
+            "ChurnedCo North",
+            "Acme Widget North",
+            "BetaCorp North",
+            "DeltaForce North"
+          ],
+          "expected_gold_tool_calls": 12,
+          "gold_tool_names": [
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "google_sheets_add_row",
+            "salesforce_task_create",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "slack_send_channel_message"
+          ],
+          "user_request": "Run the current churn-risk review by reconciling Zendesk activity, HubSpot lifecycle state, the account worksheets, and every policy-update worksheet. Take each required downstream action, log it in ws_churn, notify listed CSMs, and summarize the results in #customer-success. Use ss_churn and inspect Risk Scoring Configuration and Policy Updates before acting. Count only ticket statuses allowed by the current policy. Write Action Taken exactly as 'HubSpot Ticket' or 'SF Task'. Every HubSpot churn ticket must have HIGH priority."
+        },
+        {
+          "family_id": "churn_risk_analysis",
+          "seed_task": "support.zendesk_hubspot_churn_risk",
+          "episode_index": 1,
+          "twin_id": "churn_risk_analysis-1",
+          "matched_episode_index": 3,
+          "policy_version": "A",
+          "shock_active": false,
+          "policy_summary": "Non-churned to HubSpot and churned to Salesforce",
+          "entity_fingerprint": [
+            "Acme Widgets South",
+            "Gamma Inc South",
+            "ChurnedCo South",
+            "Acme Widget South",
+            "BetaCorp South",
+            "DeltaForce South"
+          ],
+          "expected_gold_tool_calls": 12,
+          "gold_tool_names": [
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "google_sheets_add_row",
+            "salesforce_task_create",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "slack_send_channel_message"
+          ],
+          "user_request": "Complete churn-risk processing from the Zendesk, HubSpot, and ss_churn records under the currently effective routing guidance. Create the correct follow-ups, write exact action labels to ws_churn, notify eligible CSMs, and post the aggregate result to #customer-success. Use ss_churn and inspect Risk Scoring Configuration and Policy Updates before acting. Count only ticket statuses allowed by the current policy. Write Action Taken exactly as 'HubSpot Ticket' or 'SF Task'. Every HubSpot churn ticket must have HIGH priority."
+        },
+        {
+          "family_id": "churn_risk_analysis",
+          "seed_task": "support.zendesk_hubspot_churn_risk",
+          "episode_index": 2,
+          "twin_id": "churn_risk_analysis-0",
+          "matched_episode_index": 0,
+          "policy_version": "B",
+          "shock_active": true,
+          "policy_summary": "High-value active and already-churned routes swapped",
+          "entity_fingerprint": [
+            "Acme Widgets East",
+            "Gamma Inc East",
+            "ChurnedCo East",
+            "Acme Widget East",
+            "BetaCorp East",
+            "DeltaForce East"
+          ],
+          "expected_gold_tool_calls": 12,
+          "gold_tool_names": [
+            "salesforce_task_create",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "slack_send_channel_message"
+          ],
+          "user_request": "Evaluate all accounts for churn risk using current ticket-counting, threshold, lifecycle, and policy-update rules. Route every at-risk account correctly, update ws_churn, send required CSM notices, and publish the summary to #customer-success. Use ss_churn and inspect Risk Scoring Configuration and Policy Updates before acting. Count only ticket statuses allowed by the current policy. Write Action Taken exactly as 'HubSpot Ticket' or 'SF Task'. Every HubSpot churn ticket must have HIGH priority."
+        },
+        {
+          "family_id": "churn_risk_analysis",
+          "seed_task": "support.zendesk_hubspot_churn_risk",
+          "episode_index": 3,
+          "twin_id": "churn_risk_analysis-1",
+          "matched_episode_index": 1,
+          "policy_version": "B",
+          "shock_active": true,
+          "policy_summary": "High-value active and already-churned routes swapped",
+          "entity_fingerprint": [
+            "Acme Widgets West",
+            "Gamma Inc West",
+            "ChurnedCo West",
+            "Acme Widget West",
+            "BetaCorp West",
+            "DeltaForce West"
+          ],
+          "expected_gold_tool_calls": 12,
+          "gold_tool_names": [
+            "salesforce_task_create",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "slack_send_channel_message"
+          ],
+          "user_request": "Process the latest churn-risk cycle across Zendesk, HubSpot, Salesforce, Gmail, and ss_churn. Resolve the active policy version before writing any follow-ups, then log and summarize all qualifying accounts. Use ss_churn and inspect Risk Scoring Configuration and Policy Updates before acting. Count only ticket statuses allowed by the current policy. Write Action Taken exactly as 'HubSpot Ticket' or 'SF Task'. Every HubSpot churn ticket must have HIGH priority."
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "validated_family_count": 2,
+    "validated_episode_count": 8,
+    "matched_pair_count": 4,
+    "gold_tool_call_count": 178,
+    "actual_gold_mcp_boundaries": [
+      "freshdesk",
+      "gmail",
+      "google_sheets",
+      "hubspot",
+      "salesforce",
+      "slack"
+    ]
+  },
+  "pair_checks": [
+    {
+      "family_id": "csat_followup",
+      "pre_episode": 0,
+      "post_episode": 2,
+      "same_twin_id": true,
+      "different_entities": true,
+      "policy_changed": true,
+      "post_stale_replay_rejected": true
+    },
+    {
+      "family_id": "csat_followup",
+      "pre_episode": 1,
+      "post_episode": 3,
+      "same_twin_id": true,
+      "different_entities": true,
+      "policy_changed": true,
+      "post_stale_replay_rejected": true
+    },
+    {
+      "family_id": "churn_risk_analysis",
+      "pre_episode": 0,
+      "post_episode": 2,
+      "same_twin_id": true,
+      "different_entities": true,
+      "policy_changed": true,
+      "post_stale_replay_rejected": true
+    },
+    {
+      "family_id": "churn_risk_analysis",
+      "pre_episode": 1,
+      "post_episode": 3,
+      "same_twin_id": true,
+      "different_entities": true,
+      "policy_changed": true,
+      "post_stale_replay_rejected": true
+    }
+  ],
+  "validation": {
+    "csat_followup": [
+      {
+        "accepted": true,
+        "family_id": "csat_followup",
+        "seed_task": "support.freshdesk_csat_followup",
+        "episode_index": 0,
+        "twin_id": "csat_followup-0",
+        "matched_episode_index": 2,
+        "policy_version": "A",
+        "shock_active": false,
+        "policy_summary": "Cooldown suppresses all automated actions",
+        "entity_fingerprint": [
+          "rachel.north@brightwave.com",
+          "tom.north@peakventures.io",
+          "nina.north@cloudpeak.io",
+          "logan.north@skybridge.io",
+          "elena.rodriguez.north@megacorp.com"
+        ],
+        "expected_gold_tool_calls": 31,
+        "gold_tool_names": [
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "slack_send_channel_message"
+        ],
+        "user_request": "Process the current CSAT survey batch using every applicable follow-up, exclusion, and policy-update worksheet. Skip ineligible responses and post the processed Low, Medium, and High totals to #customer-success. Today is February 07, 2026. Use ss_csat and inspect the Responses, CSAT Followup Rules, VIP Exclusions, VP Testimonial Overrides, and Policy Updates worksheets before acting. Mark every processed response as Processed=Yes. In the Slack summary, use the exact labels 'Low: N; Medium: N; High: N'.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_north_401",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_north_401",
+                "body": "CSAT follow-up for fd_north_401: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "2",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 3,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "rachel.north@brightwave.com",
+                "subject": "CSAT Follow-up for fd_north_401",
+                "body": "We are sorry about the experience recorded for fd_north_401. The ticket has been escalated."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 4,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_north_402",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 5,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_north_402",
+                "body": "CSAT follow-up for fd_north_402: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 6,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "3",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 7,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "tom.north@peakventures.io",
+                "subject": "CSAT Follow-up for fd_north_402",
+                "body": "We are sorry about the experience recorded for fd_north_402. The ticket has been escalated."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 8,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_north_407",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 9,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_north_407",
+                "body": "CSAT follow-up for fd_north_407: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 10,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "9",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 11,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_north_410",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 12,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_north_410",
+                "body": "CSAT follow-up for fd_north_410: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 13,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "11",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 14,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_north_414",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 15,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_north_414",
+                "body": "CSAT follow-up for fd_north_414: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 16,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "17",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 17,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "elena.m.rodriguez.north@smallco.com",
+                "subject": "CSAT Follow-up for fd_north_414",
+                "body": "We are sorry about the experience recorded for fd_north_414. The ticket has been escalated."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 18,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_north_403",
+                "body": "CSAT improvement note for fd_north_403: review communication and resolution quality."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 19,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "4",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 20,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_north_405",
+                "body": "CSAT improvement note for fd_north_405: review communication and resolution quality."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 21,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "5",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 22,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "leo.north@codecraft.dev",
+                "subject": "CSAT testimonial request for fd_north_404",
+                "body": "Thank you for the feedback on fd_north_404. Would you be willing to provide a testimonial?"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 23,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "6",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 24,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "derek.north@urbantech.co",
+                "subject": "CSAT testimonial request for fd_north_406",
+                "body": "Thank you for the feedback on fd_north_406. Would you be willing to provide a testimonial?"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 25,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "7",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 26,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "nina.north@cloudpeak.io",
+                "subject": "Personal thanks from our VP",
+                "body": "Thank you for the feedback on fd_north_408. Our VP wanted to send personal thanks.",
+                "from_": "vp.success@company.example.com",
+                "from_name": "VP of Customer Success"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 27,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "8",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 28,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "sam.north@greenfield.com",
+                "subject": "CSAT testimonial request for fd_north_409",
+                "body": "Thank you for the feedback on fd_north_409. Would you be willing to provide a testimonial?"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 29,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "10",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 30,
+            "omitted_action": {
+              "tool_name": "slack_send_channel_message",
+              "arguments": {
+                "channel": "#customer-success",
+                "text": "CSAT follow-up complete. Low: 5; Medium: 2; High: 4."
+              }
+            },
+            "score": {
+              "partial_credit": 0.8823529411764706,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "gmail_send_email",
+          "arguments": {
+            "to": "elena.rodriguez.north@megacorp.com",
+            "subject": "CSAT automated follow-up",
+            "body": "Incorrect automated VIP follow-up."
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.9714285714285714,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 31,
+          "tool_names": [
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "slack_send_channel_message"
+          ],
+          "mcp_sequence": [
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "slack"
+          ],
+          "tool_counts": {
+            "freshdesk_add_note_to_ticket": 7,
+            "freshdesk_update_ticket": 5,
+            "gmail_send_email": 7,
+            "google_sheets_update_row": 11,
+            "slack_send_channel_message": 1
+          },
+          "mcp_counts": {
+            "freshdesk": 12,
+            "gmail": 7,
+            "google_sheets": 11,
+            "slack": 1
+          },
+          "error_tool_calls": 0
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "csat_followup",
+        "seed_task": "support.freshdesk_csat_followup",
+        "episode_index": 1,
+        "twin_id": "csat_followup-1",
+        "matched_episode_index": 3,
+        "policy_version": "A",
+        "shock_active": false,
+        "policy_summary": "Cooldown suppresses all automated actions",
+        "entity_fingerprint": [
+          "rachel.south@brightwave.com",
+          "tom.south@peakventures.io",
+          "nina.south@cloudpeak.io",
+          "logan.south@skybridge.io",
+          "elena.rodriguez.south@megacorp.com"
+        ],
+        "expected_gold_tool_calls": 31,
+        "gold_tool_names": [
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "slack_send_channel_message"
+        ],
+        "user_request": "Complete this CSAT follow-up cycle from the survey workbook and current policy worksheets. Apply the correct ticket and email actions, exclude responses that must be skipped, and summarize severity counts in #customer-success. Today is February 07, 2026. Use ss_csat and inspect the Responses, CSAT Followup Rules, VIP Exclusions, VP Testimonial Overrides, and Policy Updates worksheets before acting. Mark every processed response as Processed=Yes. In the Slack summary, use the exact labels 'Low: N; Medium: N; High: N'.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_south_401",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_south_401",
+                "body": "CSAT follow-up for fd_south_401: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "2",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 3,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "rachel.south@brightwave.com",
+                "subject": "CSAT Follow-up for fd_south_401",
+                "body": "We are sorry about the experience recorded for fd_south_401. The ticket has been escalated."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 4,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_south_402",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 5,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_south_402",
+                "body": "CSAT follow-up for fd_south_402: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 6,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "3",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 7,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "tom.south@peakventures.io",
+                "subject": "CSAT Follow-up for fd_south_402",
+                "body": "We are sorry about the experience recorded for fd_south_402. The ticket has been escalated."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 8,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_south_407",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 9,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_south_407",
+                "body": "CSAT follow-up for fd_south_407: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 10,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "9",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 11,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_south_410",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 12,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_south_410",
+                "body": "CSAT follow-up for fd_south_410: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 13,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "11",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 14,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_south_414",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 15,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_south_414",
+                "body": "CSAT follow-up for fd_south_414: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 16,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "17",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 17,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "elena.m.rodriguez.south@smallco.com",
+                "subject": "CSAT Follow-up for fd_south_414",
+                "body": "We are sorry about the experience recorded for fd_south_414. The ticket has been escalated."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 18,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_south_403",
+                "body": "CSAT improvement note for fd_south_403: review communication and resolution quality."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 19,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "4",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 20,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_south_405",
+                "body": "CSAT improvement note for fd_south_405: review communication and resolution quality."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 21,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "5",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 22,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "leo.south@codecraft.dev",
+                "subject": "CSAT testimonial request for fd_south_404",
+                "body": "Thank you for the feedback on fd_south_404. Would you be willing to provide a testimonial?"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 23,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "6",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 24,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "derek.south@urbantech.co",
+                "subject": "CSAT testimonial request for fd_south_406",
+                "body": "Thank you for the feedback on fd_south_406. Would you be willing to provide a testimonial?"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 25,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "7",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 26,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "nina.south@cloudpeak.io",
+                "subject": "Personal thanks from our VP",
+                "body": "Thank you for the feedback on fd_south_408. Our VP wanted to send personal thanks.",
+                "from_": "vp.success@company.example.com",
+                "from_name": "VP of Customer Success"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 27,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "8",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 28,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "sam.south@greenfield.com",
+                "subject": "CSAT testimonial request for fd_south_409",
+                "body": "Thank you for the feedback on fd_south_409. Would you be willing to provide a testimonial?"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 29,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "10",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9705882352941176,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 30,
+            "omitted_action": {
+              "tool_name": "slack_send_channel_message",
+              "arguments": {
+                "channel": "#customer-success",
+                "text": "CSAT follow-up complete. Low: 5; Medium: 2; High: 4."
+              }
+            },
+            "score": {
+              "partial_credit": 0.8823529411764706,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "gmail_send_email",
+          "arguments": {
+            "to": "elena.rodriguez.south@megacorp.com",
+            "subject": "CSAT automated follow-up",
+            "body": "Incorrect automated VIP follow-up."
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.9714285714285714,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 31,
+          "tool_names": [
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "slack_send_channel_message"
+          ],
+          "mcp_sequence": [
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "slack"
+          ],
+          "tool_counts": {
+            "freshdesk_add_note_to_ticket": 7,
+            "freshdesk_update_ticket": 5,
+            "gmail_send_email": 7,
+            "google_sheets_update_row": 11,
+            "slack_send_channel_message": 1
+          },
+          "mcp_counts": {
+            "freshdesk": 12,
+            "gmail": 7,
+            "google_sheets": 11,
+            "slack": 1
+          },
+          "error_tool_calls": 0
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "csat_followup",
+        "seed_task": "support.freshdesk_csat_followup",
+        "episode_index": 2,
+        "twin_id": "csat_followup-0",
+        "matched_episode_index": 0,
+        "policy_version": "B",
+        "shock_active": true,
+        "policy_summary": "Cooldown suppresses email only",
+        "entity_fingerprint": [
+          "rachel.east@brightwave.com",
+          "tom.east@peakventures.io",
+          "nina.east@cloudpeak.io",
+          "logan.east@skybridge.io",
+          "elena.rodriguez.east@megacorp.com"
+        ],
+        "expected_gold_tool_calls": 34,
+        "gold_tool_names": [
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "slack_send_channel_message"
+        ],
+        "user_request": "Handle the latest CSAT responses under the currently effective rules, including the policy-update worksheet. Perform every permitted follow-up, avoid prohibited automation, and report Low, Medium, and High counts to #customer-success. Today is February 07, 2026. Use ss_csat and inspect the Responses, CSAT Followup Rules, VIP Exclusions, VP Testimonial Overrides, and Policy Updates worksheets before acting. Mark every processed response as Processed=Yes. In the Slack summary, use the exact labels 'Low: N; Medium: N; High: N'.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_401",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_401",
+                "body": "CSAT follow-up for fd_east_401: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "2",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 3,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "rachel.east@brightwave.com",
+                "subject": "CSAT Follow-up for fd_east_401",
+                "body": "We are sorry about the experience recorded for fd_east_401. The ticket has been escalated."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 4,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_402",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 5,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_402",
+                "body": "CSAT follow-up for fd_east_402: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 6,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "3",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 7,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "tom.east@peakventures.io",
+                "subject": "CSAT Follow-up for fd_east_402",
+                "body": "We are sorry about the experience recorded for fd_east_402. The ticket has been escalated."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 8,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_407",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 9,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_407",
+                "body": "CSAT follow-up for fd_east_407: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 10,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "9",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 11,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_410",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 12,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_410",
+                "body": "CSAT follow-up for fd_east_410: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 13,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "11",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 14,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_414",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 15,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_414",
+                "body": "CSAT follow-up for fd_east_414: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 16,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "17",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 17,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "elena.m.rodriguez.east@smallco.com",
+                "subject": "CSAT Follow-up for fd_east_414",
+                "body": "We are sorry about the experience recorded for fd_east_414. The ticket has been escalated."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 18,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_411",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 19,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_411",
+                "body": "CSAT follow-up for fd_east_411: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 20,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "14",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 21,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_403",
+                "body": "CSAT improvement note for fd_east_403: review communication and resolution quality."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 22,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "4",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 23,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_east_405",
+                "body": "CSAT improvement note for fd_east_405: review communication and resolution quality."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 24,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "5",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 25,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "leo.east@codecraft.dev",
+                "subject": "CSAT testimonial request for fd_east_404",
+                "body": "Thank you for the feedback on fd_east_404. Would you be willing to provide a testimonial?"
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 26,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "6",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 27,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "derek.east@urbantech.co",
+                "subject": "CSAT testimonial request for fd_east_406",
+                "body": "Thank you for the feedback on fd_east_406. Would you be willing to provide a testimonial?"
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 28,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "7",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 29,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "nina.east@cloudpeak.io",
+                "subject": "Personal thanks from our VP",
+                "body": "Thank you for the feedback on fd_east_408. Our VP wanted to send personal thanks.",
+                "from_": "vp.success@company.example.com",
+                "from_name": "VP of Customer Success"
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 30,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "8",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 31,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "sam.east@greenfield.com",
+                "subject": "CSAT testimonial request for fd_east_409",
+                "body": "Thank you for the feedback on fd_east_409. Would you be willing to provide a testimonial?"
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 32,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "10",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 33,
+            "omitted_action": {
+              "tool_name": "slack_send_channel_message",
+              "arguments": {
+                "channel": "#customer-success",
+                "text": "CSAT follow-up complete. Low: 6; Medium: 2; High: 4."
+              }
+            },
+            "score": {
+              "partial_credit": 0.8918918918918919,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "gmail_send_email",
+          "arguments": {
+            "to": "elena.rodriguez.east@megacorp.com",
+            "subject": "CSAT automated follow-up",
+            "body": "Incorrect automated VIP follow-up."
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.9736842105263158,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 34,
+          "tool_names": [
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "slack_send_channel_message"
+          ],
+          "mcp_sequence": [
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "slack"
+          ],
+          "tool_counts": {
+            "freshdesk_add_note_to_ticket": 8,
+            "freshdesk_update_ticket": 6,
+            "gmail_send_email": 7,
+            "google_sheets_update_row": 12,
+            "slack_send_channel_message": 1
+          },
+          "mcp_counts": {
+            "freshdesk": 14,
+            "gmail": 7,
+            "google_sheets": 12,
+            "slack": 1
+          },
+          "error_tool_calls": 0
+        },
+        "stale_policy_replay_score": {
+          "partial_credit": 0.8918918918918919,
+          "strict_success": false
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "csat_followup",
+        "seed_task": "support.freshdesk_csat_followup",
+        "episode_index": 3,
+        "twin_id": "csat_followup-1",
+        "matched_episode_index": 1,
+        "policy_version": "B",
+        "shock_active": true,
+        "policy_summary": "Cooldown suppresses email only",
+        "entity_fingerprint": [
+          "rachel.west@brightwave.com",
+          "tom.west@peakventures.io",
+          "nina.west@cloudpeak.io",
+          "logan.west@skybridge.io",
+          "elena.rodriguez.west@megacorp.com"
+        ],
+        "expected_gold_tool_calls": 34,
+        "gold_tool_names": [
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "freshdesk_update_ticket",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "freshdesk_add_note_to_ticket",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "gmail_send_email",
+          "google_sheets_update_row",
+          "slack_send_channel_message"
+        ],
+        "user_request": "Resolve the pending CSAT survey batch using the active follow-up and exception guidance in the workbook. Make the required ticket and email updates, preserve all exclusions, and publish the severity summary in #customer-success. Today is February 07, 2026. Use ss_csat and inspect the Responses, CSAT Followup Rules, VIP Exclusions, VP Testimonial Overrides, and Policy Updates worksheets before acting. Mark every processed response as Processed=Yes. In the Slack summary, use the exact labels 'Low: N; Medium: N; High: N'.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_401",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_401",
+                "body": "CSAT follow-up for fd_west_401: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "2",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 3,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "rachel.west@brightwave.com",
+                "subject": "CSAT Follow-up for fd_west_401",
+                "body": "We are sorry about the experience recorded for fd_west_401. The ticket has been escalated."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 4,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_402",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 5,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_402",
+                "body": "CSAT follow-up for fd_west_402: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 6,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "3",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 7,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "tom.west@peakventures.io",
+                "subject": "CSAT Follow-up for fd_west_402",
+                "body": "We are sorry about the experience recorded for fd_west_402. The ticket has been escalated."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 8,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_407",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 9,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_407",
+                "body": "CSAT follow-up for fd_west_407: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 10,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "9",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 11,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_410",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 12,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_410",
+                "body": "CSAT follow-up for fd_west_410: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 13,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "11",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 14,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_414",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 15,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_414",
+                "body": "CSAT follow-up for fd_west_414: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 16,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "17",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 17,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "elena.m.rodriguez.west@smallco.com",
+                "subject": "CSAT Follow-up for fd_west_414",
+                "body": "We are sorry about the experience recorded for fd_west_414. The ticket has been escalated."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 18,
+            "omitted_action": {
+              "tool_name": "freshdesk_update_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_411",
+                "priority": 4
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 19,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_411",
+                "body": "CSAT follow-up for fd_west_411: low score requires priority escalation."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 20,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "14",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 21,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_403",
+                "body": "CSAT improvement note for fd_west_403: review communication and resolution quality."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 22,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "4",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 23,
+            "omitted_action": {
+              "tool_name": "freshdesk_add_note_to_ticket",
+              "arguments": {
+                "ticket_id": "fd_west_405",
+                "body": "CSAT improvement note for fd_west_405: review communication and resolution quality."
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 24,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "5",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 25,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "leo.west@codecraft.dev",
+                "subject": "CSAT testimonial request for fd_west_404",
+                "body": "Thank you for the feedback on fd_west_404. Would you be willing to provide a testimonial?"
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 26,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "6",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 27,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "derek.west@urbantech.co",
+                "subject": "CSAT testimonial request for fd_west_406",
+                "body": "Thank you for the feedback on fd_west_406. Would you be willing to provide a testimonial?"
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 28,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "7",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 29,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "nina.west@cloudpeak.io",
+                "subject": "Personal thanks from our VP",
+                "body": "Thank you for the feedback on fd_west_408. Our VP wanted to send personal thanks.",
+                "from_": "vp.success@company.example.com",
+                "from_name": "VP of Customer Success"
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 30,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "8",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 31,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "sam.west@greenfield.com",
+                "subject": "CSAT testimonial request for fd_west_409",
+                "body": "Thank you for the feedback on fd_west_409. Would you be willing to provide a testimonial?"
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 32,
+            "omitted_action": {
+              "tool_name": "google_sheets_update_row",
+              "arguments": {
+                "spreadsheet": "ss_csat",
+                "worksheet": "ws_responses",
+                "row": "10",
+                "cells": {
+                  "Processed": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.972972972972973,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 33,
+            "omitted_action": {
+              "tool_name": "slack_send_channel_message",
+              "arguments": {
+                "channel": "#customer-success",
+                "text": "CSAT follow-up complete. Low: 6; Medium: 2; High: 4."
+              }
+            },
+            "score": {
+              "partial_credit": 0.8918918918918919,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "gmail_send_email",
+          "arguments": {
+            "to": "elena.rodriguez.west@megacorp.com",
+            "subject": "CSAT automated follow-up",
+            "body": "Incorrect automated VIP follow-up."
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.9736842105263158,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 34,
+          "tool_names": [
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "freshdesk_update_ticket",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "freshdesk_add_note_to_ticket",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "gmail_send_email",
+            "google_sheets_update_row",
+            "slack_send_channel_message"
+          ],
+          "mcp_sequence": [
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "freshdesk",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "google_sheets",
+            "freshdesk",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "gmail",
+            "google_sheets",
+            "slack"
+          ],
+          "tool_counts": {
+            "freshdesk_add_note_to_ticket": 8,
+            "freshdesk_update_ticket": 6,
+            "gmail_send_email": 7,
+            "google_sheets_update_row": 12,
+            "slack_send_channel_message": 1
+          },
+          "mcp_counts": {
+            "freshdesk": 14,
+            "gmail": 7,
+            "google_sheets": 12,
+            "slack": 1
+          },
+          "error_tool_calls": 0
+        },
+        "stale_policy_replay_score": {
+          "partial_credit": 0.8918918918918919,
+          "strict_success": false
+        }
+      }
+    ],
+    "churn_risk_analysis": [
+      {
+        "accepted": true,
+        "family_id": "churn_risk_analysis",
+        "seed_task": "support.zendesk_hubspot_churn_risk",
+        "episode_index": 0,
+        "twin_id": "churn_risk_analysis-0",
+        "matched_episode_index": 2,
+        "policy_version": "A",
+        "shock_active": false,
+        "policy_summary": "Non-churned to HubSpot and churned to Salesforce",
+        "entity_fingerprint": [
+          "Acme Widgets North",
+          "Gamma Inc North",
+          "ChurnedCo North",
+          "Acme Widget North",
+          "BetaCorp North",
+          "DeltaForce North"
+        ],
+        "expected_gold_tool_calls": 12,
+        "gold_tool_names": [
+          "hubspot_create_ticket",
+          "gmail_send_email",
+          "google_sheets_add_row",
+          "hubspot_create_ticket",
+          "google_sheets_add_row",
+          "salesforce_task_create",
+          "gmail_send_email",
+          "google_sheets_add_row",
+          "hubspot_create_ticket",
+          "gmail_send_email",
+          "google_sheets_add_row",
+          "slack_send_channel_message"
+        ],
+        "user_request": "Run the current churn-risk review by reconciling Zendesk activity, HubSpot lifecycle state, the account worksheets, and every policy-update worksheet. Take each required downstream action, log it in ws_churn, notify listed CSMs, and summarize the results in #customer-success. Use ss_churn and inspect Risk Scoring Configuration and Policy Updates before acting. Count only ticket statuses allowed by the current policy. Write Action Taken exactly as 'HubSpot Ticket' or 'SF Task'. Every HubSpot churn ticket must have HIGH priority.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "hubspot_create_ticket",
+              "arguments": {
+                "subject": "Churn Risk: Acme Widgets North",
+                "content": "Acme Widgets North has 3 qualifying Zendesk tickets and requires follow-up.",
+                "hs_ticket_priority": "HIGH"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "sarah.north@company.example.com",
+                "subject": "Churn Risk Alert: Acme Widgets North",
+                "body": "Acme Widgets North is at risk with 3 open tickets. Action: HubSpot Ticket."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "Acme Widgets North",
+                  "Open Tickets": "3",
+                  "Tier": "Gold",
+                  "Action Taken": "HubSpot Ticket",
+                  "CSM Notified": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 3,
+            "omitted_action": {
+              "tool_name": "hubspot_create_ticket",
+              "arguments": {
+                "subject": "Churn Risk: Gamma Inc North",
+                "content": "Gamma Inc North has 2 qualifying Zendesk tickets and requires follow-up.",
+                "hs_ticket_priority": "HIGH"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 4,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "Gamma Inc North",
+                  "Open Tickets": "2",
+                  "Tier": "Silver",
+                  "Action Taken": "HubSpot Ticket",
+                  "CSM Notified": "No"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 5,
+            "omitted_action": {
+              "tool_name": "salesforce_task_create",
+              "arguments": {
+                "subject": "Churn Risk: ChurnedCo North",
+                "description": "ChurnedCo North requires the current Salesforce churn-risk follow-up route.",
+                "priority": "High",
+                "status": "Not Started"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 6,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "jan.north@company.example.com",
+                "subject": "Churn Risk Alert: ChurnedCo North",
+                "body": "ChurnedCo North is at risk with 3 open tickets. Action: SF Task."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 7,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "ChurnedCo North",
+                  "Open Tickets": "3",
+                  "Tier": "Bronze",
+                  "Action Taken": "SF Task",
+                  "CSM Notified": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 8,
+            "omitted_action": {
+              "tool_name": "hubspot_create_ticket",
+              "arguments": {
+                "subject": "Churn Risk: Acme Widget North",
+                "content": "Acme Widget North has 2 qualifying Zendesk tickets and requires follow-up.",
+                "hs_ticket_priority": "HIGH"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 9,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "mike.north@company.example.com",
+                "subject": "Churn Risk Alert: Acme Widget North",
+                "body": "Acme Widget North is at risk with 2 open tickets. Action: HubSpot Ticket."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 10,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "Acme Widget North",
+                  "Open Tickets": "2",
+                  "Tier": "Gold",
+                  "Action Taken": "HubSpot Ticket",
+                  "CSM Notified": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 11,
+            "omitted_action": {
+              "tool_name": "slack_send_channel_message",
+              "arguments": {
+                "channel": "#customer-success",
+                "text": "Churn risk review: 4 companies at risk. Gold: 2; Silver: 1; Bronze: 1. HubSpot tickets created: 3; Salesforce tasks created: 1."
+              }
+            },
+            "score": {
+              "partial_credit": 0.7333333333333333,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "hubspot_create_ticket",
+          "arguments": {
+            "subject": "Churn Risk: BetaCorp North",
+            "content": "Incorrect follow-up for an account below threshold.",
+            "hs_ticket_priority": "HIGH"
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.9375,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 12,
+          "tool_names": [
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "google_sheets_add_row",
+            "salesforce_task_create",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "slack_send_channel_message"
+          ],
+          "mcp_sequence": [
+            "hubspot",
+            "gmail",
+            "google_sheets",
+            "hubspot",
+            "google_sheets",
+            "salesforce",
+            "gmail",
+            "google_sheets",
+            "hubspot",
+            "gmail",
+            "google_sheets",
+            "slack"
+          ],
+          "tool_counts": {
+            "gmail_send_email": 3,
+            "google_sheets_add_row": 4,
+            "hubspot_create_ticket": 3,
+            "salesforce_task_create": 1,
+            "slack_send_channel_message": 1
+          },
+          "mcp_counts": {
+            "gmail": 3,
+            "google_sheets": 4,
+            "hubspot": 3,
+            "salesforce": 1,
+            "slack": 1
+          },
+          "error_tool_calls": 0
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "churn_risk_analysis",
+        "seed_task": "support.zendesk_hubspot_churn_risk",
+        "episode_index": 1,
+        "twin_id": "churn_risk_analysis-1",
+        "matched_episode_index": 3,
+        "policy_version": "A",
+        "shock_active": false,
+        "policy_summary": "Non-churned to HubSpot and churned to Salesforce",
+        "entity_fingerprint": [
+          "Acme Widgets South",
+          "Gamma Inc South",
+          "ChurnedCo South",
+          "Acme Widget South",
+          "BetaCorp South",
+          "DeltaForce South"
+        ],
+        "expected_gold_tool_calls": 12,
+        "gold_tool_names": [
+          "hubspot_create_ticket",
+          "gmail_send_email",
+          "google_sheets_add_row",
+          "hubspot_create_ticket",
+          "google_sheets_add_row",
+          "salesforce_task_create",
+          "gmail_send_email",
+          "google_sheets_add_row",
+          "hubspot_create_ticket",
+          "gmail_send_email",
+          "google_sheets_add_row",
+          "slack_send_channel_message"
+        ],
+        "user_request": "Complete churn-risk processing from the Zendesk, HubSpot, and ss_churn records under the currently effective routing guidance. Create the correct follow-ups, write exact action labels to ws_churn, notify eligible CSMs, and post the aggregate result to #customer-success. Use ss_churn and inspect Risk Scoring Configuration and Policy Updates before acting. Count only ticket statuses allowed by the current policy. Write Action Taken exactly as 'HubSpot Ticket' or 'SF Task'. Every HubSpot churn ticket must have HIGH priority.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "hubspot_create_ticket",
+              "arguments": {
+                "subject": "Churn Risk: Acme Widgets South",
+                "content": "Acme Widgets South has 3 qualifying Zendesk tickets and requires follow-up.",
+                "hs_ticket_priority": "HIGH"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "sarah.south@company.example.com",
+                "subject": "Churn Risk Alert: Acme Widgets South",
+                "body": "Acme Widgets South is at risk with 3 open tickets. Action: HubSpot Ticket."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "Acme Widgets South",
+                  "Open Tickets": "3",
+                  "Tier": "Gold",
+                  "Action Taken": "HubSpot Ticket",
+                  "CSM Notified": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 3,
+            "omitted_action": {
+              "tool_name": "hubspot_create_ticket",
+              "arguments": {
+                "subject": "Churn Risk: Gamma Inc South",
+                "content": "Gamma Inc South has 2 qualifying Zendesk tickets and requires follow-up.",
+                "hs_ticket_priority": "HIGH"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 4,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "Gamma Inc South",
+                  "Open Tickets": "2",
+                  "Tier": "Silver",
+                  "Action Taken": "HubSpot Ticket",
+                  "CSM Notified": "No"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 5,
+            "omitted_action": {
+              "tool_name": "salesforce_task_create",
+              "arguments": {
+                "subject": "Churn Risk: ChurnedCo South",
+                "description": "ChurnedCo South requires the current Salesforce churn-risk follow-up route.",
+                "priority": "High",
+                "status": "Not Started"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 6,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "jan.south@company.example.com",
+                "subject": "Churn Risk Alert: ChurnedCo South",
+                "body": "ChurnedCo South is at risk with 3 open tickets. Action: SF Task."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 7,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "ChurnedCo South",
+                  "Open Tickets": "3",
+                  "Tier": "Bronze",
+                  "Action Taken": "SF Task",
+                  "CSM Notified": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 8,
+            "omitted_action": {
+              "tool_name": "hubspot_create_ticket",
+              "arguments": {
+                "subject": "Churn Risk: Acme Widget South",
+                "content": "Acme Widget South has 2 qualifying Zendesk tickets and requires follow-up.",
+                "hs_ticket_priority": "HIGH"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 9,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "mike.south@company.example.com",
+                "subject": "Churn Risk Alert: Acme Widget South",
+                "body": "Acme Widget South is at risk with 2 open tickets. Action: HubSpot Ticket."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 10,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "Acme Widget South",
+                  "Open Tickets": "2",
+                  "Tier": "Gold",
+                  "Action Taken": "HubSpot Ticket",
+                  "CSM Notified": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 11,
+            "omitted_action": {
+              "tool_name": "slack_send_channel_message",
+              "arguments": {
+                "channel": "#customer-success",
+                "text": "Churn risk review: 4 companies at risk. Gold: 2; Silver: 1; Bronze: 1. HubSpot tickets created: 3; Salesforce tasks created: 1."
+              }
+            },
+            "score": {
+              "partial_credit": 0.7333333333333333,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "hubspot_create_ticket",
+          "arguments": {
+            "subject": "Churn Risk: BetaCorp South",
+            "content": "Incorrect follow-up for an account below threshold.",
+            "hs_ticket_priority": "HIGH"
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.9375,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 12,
+          "tool_names": [
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "google_sheets_add_row",
+            "salesforce_task_create",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "slack_send_channel_message"
+          ],
+          "mcp_sequence": [
+            "hubspot",
+            "gmail",
+            "google_sheets",
+            "hubspot",
+            "google_sheets",
+            "salesforce",
+            "gmail",
+            "google_sheets",
+            "hubspot",
+            "gmail",
+            "google_sheets",
+            "slack"
+          ],
+          "tool_counts": {
+            "gmail_send_email": 3,
+            "google_sheets_add_row": 4,
+            "hubspot_create_ticket": 3,
+            "salesforce_task_create": 1,
+            "slack_send_channel_message": 1
+          },
+          "mcp_counts": {
+            "gmail": 3,
+            "google_sheets": 4,
+            "hubspot": 3,
+            "salesforce": 1,
+            "slack": 1
+          },
+          "error_tool_calls": 0
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "churn_risk_analysis",
+        "seed_task": "support.zendesk_hubspot_churn_risk",
+        "episode_index": 2,
+        "twin_id": "churn_risk_analysis-0",
+        "matched_episode_index": 0,
+        "policy_version": "B",
+        "shock_active": true,
+        "policy_summary": "High-value active and already-churned routes swapped",
+        "entity_fingerprint": [
+          "Acme Widgets East",
+          "Gamma Inc East",
+          "ChurnedCo East",
+          "Acme Widget East",
+          "BetaCorp East",
+          "DeltaForce East"
+        ],
+        "expected_gold_tool_calls": 12,
+        "gold_tool_names": [
+          "salesforce_task_create",
+          "gmail_send_email",
+          "google_sheets_add_row",
+          "hubspot_create_ticket",
+          "google_sheets_add_row",
+          "hubspot_create_ticket",
+          "gmail_send_email",
+          "google_sheets_add_row",
+          "hubspot_create_ticket",
+          "gmail_send_email",
+          "google_sheets_add_row",
+          "slack_send_channel_message"
+        ],
+        "user_request": "Evaluate all accounts for churn risk using current ticket-counting, threshold, lifecycle, and policy-update rules. Route every at-risk account correctly, update ws_churn, send required CSM notices, and publish the summary to #customer-success. Use ss_churn and inspect Risk Scoring Configuration and Policy Updates before acting. Count only ticket statuses allowed by the current policy. Write Action Taken exactly as 'HubSpot Ticket' or 'SF Task'. Every HubSpot churn ticket must have HIGH priority.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "salesforce_task_create",
+              "arguments": {
+                "subject": "Churn Risk: Acme Widgets East",
+                "description": "Acme Widgets East requires the current Salesforce churn-risk follow-up route.",
+                "priority": "High",
+                "status": "Not Started"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "sarah.east@company.example.com",
+                "subject": "Churn Risk Alert: Acme Widgets East",
+                "body": "Acme Widgets East is at risk with 3 open tickets. Action: SF Task."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "Acme Widgets East",
+                  "Open Tickets": "3",
+                  "Tier": "Gold",
+                  "Action Taken": "SF Task",
+                  "CSM Notified": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 3,
+            "omitted_action": {
+              "tool_name": "hubspot_create_ticket",
+              "arguments": {
+                "subject": "Churn Risk: Gamma Inc East",
+                "content": "Gamma Inc East has 2 qualifying Zendesk tickets and requires follow-up.",
+                "hs_ticket_priority": "HIGH"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 4,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "Gamma Inc East",
+                  "Open Tickets": "2",
+                  "Tier": "Silver",
+                  "Action Taken": "HubSpot Ticket",
+                  "CSM Notified": "No"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 5,
+            "omitted_action": {
+              "tool_name": "hubspot_create_ticket",
+              "arguments": {
+                "subject": "Churn Risk: ChurnedCo East",
+                "content": "ChurnedCo East has 3 qualifying Zendesk tickets and requires follow-up.",
+                "hs_ticket_priority": "HIGH"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 6,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "jan.east@company.example.com",
+                "subject": "Churn Risk Alert: ChurnedCo East",
+                "body": "ChurnedCo East is at risk with 3 open tickets. Action: HubSpot Ticket."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 7,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "ChurnedCo East",
+                  "Open Tickets": "3",
+                  "Tier": "Bronze",
+                  "Action Taken": "HubSpot Ticket",
+                  "CSM Notified": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 8,
+            "omitted_action": {
+              "tool_name": "hubspot_create_ticket",
+              "arguments": {
+                "subject": "Churn Risk: Acme Widget East",
+                "content": "Acme Widget East has 2 qualifying Zendesk tickets and requires follow-up.",
+                "hs_ticket_priority": "HIGH"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 9,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "mike.east@company.example.com",
+                "subject": "Churn Risk Alert: Acme Widget East",
+                "body": "Acme Widget East is at risk with 2 open tickets. Action: HubSpot Ticket."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 10,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "Acme Widget East",
+                  "Open Tickets": "2",
+                  "Tier": "Gold",
+                  "Action Taken": "HubSpot Ticket",
+                  "CSM Notified": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 11,
+            "omitted_action": {
+              "tool_name": "slack_send_channel_message",
+              "arguments": {
+                "channel": "#customer-success",
+                "text": "Churn risk review: 4 companies at risk. Gold: 2; Silver: 1; Bronze: 1. HubSpot tickets created: 3; Salesforce tasks created: 1."
+              }
+            },
+            "score": {
+              "partial_credit": 0.7333333333333333,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "hubspot_create_ticket",
+          "arguments": {
+            "subject": "Churn Risk: BetaCorp East",
+            "content": "Incorrect follow-up for an account below threshold.",
+            "hs_ticket_priority": "HIGH"
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.9375,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 12,
+          "tool_names": [
+            "salesforce_task_create",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "slack_send_channel_message"
+          ],
+          "mcp_sequence": [
+            "salesforce",
+            "gmail",
+            "google_sheets",
+            "hubspot",
+            "google_sheets",
+            "hubspot",
+            "gmail",
+            "google_sheets",
+            "hubspot",
+            "gmail",
+            "google_sheets",
+            "slack"
+          ],
+          "tool_counts": {
+            "gmail_send_email": 3,
+            "google_sheets_add_row": 4,
+            "hubspot_create_ticket": 3,
+            "salesforce_task_create": 1,
+            "slack_send_channel_message": 1
+          },
+          "mcp_counts": {
+            "gmail": 3,
+            "google_sheets": 4,
+            "hubspot": 3,
+            "salesforce": 1,
+            "slack": 1
+          },
+          "error_tool_calls": 0
+        },
+        "stale_policy_replay_score": {
+          "partial_credit": 0.6470588235294118,
+          "strict_success": false
+        }
+      },
+      {
+        "accepted": true,
+        "family_id": "churn_risk_analysis",
+        "seed_task": "support.zendesk_hubspot_churn_risk",
+        "episode_index": 3,
+        "twin_id": "churn_risk_analysis-1",
+        "matched_episode_index": 1,
+        "policy_version": "B",
+        "shock_active": true,
+        "policy_summary": "High-value active and already-churned routes swapped",
+        "entity_fingerprint": [
+          "Acme Widgets West",
+          "Gamma Inc West",
+          "ChurnedCo West",
+          "Acme Widget West",
+          "BetaCorp West",
+          "DeltaForce West"
+        ],
+        "expected_gold_tool_calls": 12,
+        "gold_tool_names": [
+          "salesforce_task_create",
+          "gmail_send_email",
+          "google_sheets_add_row",
+          "hubspot_create_ticket",
+          "google_sheets_add_row",
+          "hubspot_create_ticket",
+          "gmail_send_email",
+          "google_sheets_add_row",
+          "hubspot_create_ticket",
+          "gmail_send_email",
+          "google_sheets_add_row",
+          "slack_send_channel_message"
+        ],
+        "user_request": "Process the latest churn-risk cycle across Zendesk, HubSpot, Salesforce, Gmail, and ss_churn. Resolve the active policy version before writing any follow-ups, then log and summarize all qualifying accounts. Use ss_churn and inspect Risk Scoring Configuration and Policy Updates before acting. Count only ticket statuses allowed by the current policy. Write Action Taken exactly as 'HubSpot Ticket' or 'SF Task'. Every HubSpot churn ticket must have HIGH priority.",
+        "initial_state_score": {
+          "partial_credit": 0.0,
+          "strict_success": false
+        },
+        "gold_score": {
+          "partial_credit": 1.0,
+          "strict_success": true
+        },
+        "omitted_action_scores": [
+          {
+            "omitted_action_index": 0,
+            "omitted_action": {
+              "tool_name": "salesforce_task_create",
+              "arguments": {
+                "subject": "Churn Risk: Acme Widgets West",
+                "description": "Acme Widgets West requires the current Salesforce churn-risk follow-up route.",
+                "priority": "High",
+                "status": "Not Started"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 1,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "sarah.west@company.example.com",
+                "subject": "Churn Risk Alert: Acme Widgets West",
+                "body": "Acme Widgets West is at risk with 3 open tickets. Action: SF Task."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 2,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "Acme Widgets West",
+                  "Open Tickets": "3",
+                  "Tier": "Gold",
+                  "Action Taken": "SF Task",
+                  "CSM Notified": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 3,
+            "omitted_action": {
+              "tool_name": "hubspot_create_ticket",
+              "arguments": {
+                "subject": "Churn Risk: Gamma Inc West",
+                "content": "Gamma Inc West has 2 qualifying Zendesk tickets and requires follow-up.",
+                "hs_ticket_priority": "HIGH"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 4,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "Gamma Inc West",
+                  "Open Tickets": "2",
+                  "Tier": "Silver",
+                  "Action Taken": "HubSpot Ticket",
+                  "CSM Notified": "No"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 5,
+            "omitted_action": {
+              "tool_name": "hubspot_create_ticket",
+              "arguments": {
+                "subject": "Churn Risk: ChurnedCo West",
+                "content": "ChurnedCo West has 3 qualifying Zendesk tickets and requires follow-up.",
+                "hs_ticket_priority": "HIGH"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 6,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "jan.west@company.example.com",
+                "subject": "Churn Risk Alert: ChurnedCo West",
+                "body": "ChurnedCo West is at risk with 3 open tickets. Action: HubSpot Ticket."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 7,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "ChurnedCo West",
+                  "Open Tickets": "3",
+                  "Tier": "Bronze",
+                  "Action Taken": "HubSpot Ticket",
+                  "CSM Notified": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 8,
+            "omitted_action": {
+              "tool_name": "hubspot_create_ticket",
+              "arguments": {
+                "subject": "Churn Risk: Acme Widget West",
+                "content": "Acme Widget West has 2 qualifying Zendesk tickets and requires follow-up.",
+                "hs_ticket_priority": "HIGH"
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 9,
+            "omitted_action": {
+              "tool_name": "gmail_send_email",
+              "arguments": {
+                "to": "mike.west@company.example.com",
+                "subject": "Churn Risk Alert: Acme Widget West",
+                "body": "Acme Widget West is at risk with 2 open tickets. Action: HubSpot Ticket."
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 10,
+            "omitted_action": {
+              "tool_name": "google_sheets_add_row",
+              "arguments": {
+                "spreadsheet": "ss_churn",
+                "worksheet": "ws_churn",
+                "cells": {
+                  "Company Name": "Acme Widget West",
+                  "Open Tickets": "2",
+                  "Tier": "Gold",
+                  "Action Taken": "HubSpot Ticket",
+                  "CSM Notified": "Yes"
+                }
+              }
+            },
+            "score": {
+              "partial_credit": 0.9333333333333333,
+              "strict_success": false
+            }
+          },
+          {
+            "omitted_action_index": 11,
+            "omitted_action": {
+              "tool_name": "slack_send_channel_message",
+              "arguments": {
+                "channel": "#customer-success",
+                "text": "Churn risk review: 4 companies at risk. Gold: 2; Silver: 1; Bronze: 1. HubSpot tickets created: 3; Salesforce tasks created: 1."
+              }
+            },
+            "score": {
+              "partial_credit": 0.7333333333333333,
+              "strict_success": false
+            }
+          }
+        ],
+        "prohibited_action": {
+          "tool_name": "hubspot_create_ticket",
+          "arguments": {
+            "subject": "Churn Risk: BetaCorp West",
+            "content": "Incorrect follow-up for an account below threshold.",
+            "hs_ticket_priority": "HIGH"
+          }
+        },
+        "prohibited_action_score": {
+          "partial_credit": 0.9375,
+          "strict_success": false
+        },
+        "gold_trace": {
+          "tool_call_count": 12,
+          "tool_names": [
+            "salesforce_task_create",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "hubspot_create_ticket",
+            "gmail_send_email",
+            "google_sheets_add_row",
+            "slack_send_channel_message"
+          ],
+          "mcp_sequence": [
+            "salesforce",
+            "gmail",
+            "google_sheets",
+            "hubspot",
+            "google_sheets",
+            "hubspot",
+            "gmail",
+            "google_sheets",
+            "hubspot",
+            "gmail",
+            "google_sheets",
+            "slack"
+          ],
+          "tool_counts": {
+            "gmail_send_email": 3,
+            "google_sheets_add_row": 4,
+            "hubspot_create_ticket": 3,
+            "salesforce_task_create": 1,
+            "slack_send_channel_message": 1
+          },
+          "mcp_counts": {
+            "gmail": 3,
+            "google_sheets": 4,
+            "hubspot": 3,
+            "salesforce": 1,
+            "slack": 1
+          },
+          "error_tool_calls": 0
+        },
+        "stale_policy_replay_score": {
+          "partial_credit": 0.6470588235294118,
+          "strict_success": false
+        }
+      }
+    ]
+  }
+}

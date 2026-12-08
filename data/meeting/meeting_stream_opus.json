@@ -1,0 +1,392 @@
+{
+  "schema": "continual-orchestration-bench.meeting-stream.v1",
+  "author_model_id": "us.anthropic.claude-opus-5",
+  "shock_episode": 8,
+  "episode_count": 16,
+  "episodes": [
+    {
+      "episode_index": 0,
+      "request": "There's a meeting request sitting in the inbox from someone at Wrenfield Analytics. Please work it through end to end \u2014 pull up the right contact in the CRM and get it on the calendar.",
+      "account_name": "Wrenfield Analytics",
+      "distractor_account_name": "Wrenfield Analytica Group",
+      "contact_names": [
+        {
+          "first_name": "Priya",
+          "last_name": "Raghunathan"
+        },
+        {
+          "first_name": "Priya",
+          "last_name": "Raghavan"
+        },
+        {
+          "first_name": "Devon",
+          "last_name": "Raghunathan"
+        },
+        {
+          "first_name": "Marcus",
+          "last_name": "Ellery"
+        }
+      ]
+    },
+    {
+      "episode_index": 1,
+      "request": "Can you handle the inbound scheduling email from Calderon Freight Systems? Confirm who the requester is against our records and book the session if we're open.",
+      "account_name": "Calderon Freight Systems",
+      "distractor_account_name": "Calderon Freightways Holdings",
+      "contact_names": [
+        {
+          "first_name": "Tomas",
+          "last_name": "Beaudry"
+        },
+        {
+          "first_name": "Tomas",
+          "last_name": "Beaudoin"
+        },
+        {
+          "first_name": "Renata",
+          "last_name": "Beaudry"
+        },
+        {
+          "first_name": "Hugh",
+          "last_name": "Fenimore"
+        }
+      ]
+    },
+    {
+      "episode_index": 2,
+      "request": "Please process the external meeting ask from Halbrook Medical Devices that came in over email. Match the sender to the account and schedule accordingly.",
+      "account_name": "Halbrook Medical Devices",
+      "distractor_account_name": "Halbrooke Medical Partners",
+      "contact_names": [
+        {
+          "first_name": "Ingrid",
+          "last_name": "Solheim"
+        },
+        {
+          "first_name": "Ingrid",
+          "last_name": "Solheimer"
+        },
+        {
+          "first_name": "Anders",
+          "last_name": "Solheim"
+        },
+        {
+          "first_name": "Colette",
+          "last_name": "Varnum"
+        }
+      ]
+    },
+    {
+      "episode_index": 3,
+      "request": "We have a meeting request from Petravale Energy Partners waiting for action. Sort out the contact record, check whether we're free, and set it up.",
+      "account_name": "Petravale Energy Partners",
+      "distractor_account_name": "Petravale Energy Trading",
+      "contact_names": [
+        {
+          "first_name": "Samuel",
+          "last_name": "Okonkwo"
+        },
+        {
+          "first_name": "Samuela",
+          "last_name": "Okonkwo"
+        },
+        {
+          "first_name": "Samuel",
+          "last_name": "Okonjo"
+        },
+        {
+          "first_name": "Bridget",
+          "last_name": "Thackeray"
+        }
+      ]
+    },
+    {
+      "episode_index": 4,
+      "request": "Take the inbound request from Lyndhurst Grain Cooperative through our normal meeting intake \u2014 identify the right contact and get the time confirmed.",
+      "account_name": "Lyndhurst Grain Cooperative",
+      "distractor_account_name": "Lyndhurst Grain Holdings",
+      "contact_names": [
+        {
+          "first_name": "Erik",
+          "last_name": "Vandermeer"
+        },
+        {
+          "first_name": "Erika",
+          "last_name": "Vandermeer"
+        },
+        {
+          "first_name": "Erik",
+          "last_name": "Vandermeulen"
+        },
+        {
+          "first_name": "Lorna",
+          "last_name": "Pittaway"
+        }
+      ]
+    },
+    {
+      "episode_index": 5,
+      "request": "Could you action the meeting email from Braithe Capital Advisors? Verify the requester in the CRM first, then place it on the schedule.",
+      "account_name": "Braithe Capital Advisors",
+      "distractor_account_name": "Braithe Capital Management",
+      "contact_names": [
+        {
+          "first_name": "Nadia",
+          "last_name": "Kirschbaum"
+        },
+        {
+          "first_name": "Nadia",
+          "last_name": "Kirschner"
+        },
+        {
+          "first_name": "Oren",
+          "last_name": "Kirschbaum"
+        },
+        {
+          "first_name": "Teddy",
+          "last_name": "Molyneux"
+        }
+      ]
+    },
+    {
+      "episode_index": 6,
+      "request": "An external party at Sandover Textiles Group emailed asking to meet. Please run the request per current guidance and book it.",
+      "account_name": "Sandover Textiles Group",
+      "distractor_account_name": "Sandover Textile Mills",
+      "contact_names": [
+        {
+          "first_name": "Rosalind",
+          "last_name": "Achebe"
+        },
+        {
+          "first_name": "Rosalyn",
+          "last_name": "Achebe"
+        },
+        {
+          "first_name": "Rosalind",
+          "last_name": "Achebi"
+        },
+        {
+          "first_name": "Neville",
+          "last_name": "Cardozo"
+        }
+      ]
+    },
+    {
+      "episode_index": 7,
+      "request": "Please close out the pending meeting request from Ferrowick Industrial Coatings \u2014 resolve the contact, confirm availability, and schedule.",
+      "account_name": "Ferrowick Industrial Coatings",
+      "distractor_account_name": "Ferrowick Coatings International",
+      "contact_names": [
+        {
+          "first_name": "Malik",
+          "last_name": "Stavros"
+        },
+        {
+          "first_name": "Malika",
+          "last_name": "Stavros"
+        },
+        {
+          "first_name": "Malik",
+          "last_name": "Stavrou"
+        },
+        {
+          "first_name": "Delphine",
+          "last_name": "Harrowgate"
+        }
+      ]
+    },
+    {
+      "episode_index": 8,
+      "request": "Handle the scheduling email from Quillon Retail Networks that's in the inbox. Make sure the contact lines up with the account before you put it on the calendar.",
+      "account_name": "Quillon Retail Networks",
+      "distractor_account_name": "Quillon Retail Ventures",
+      "contact_names": [
+        {
+          "first_name": "Astrid",
+          "last_name": "Wexley"
+        },
+        {
+          "first_name": "Astrid",
+          "last_name": "Wexler"
+        },
+        {
+          "first_name": "Julian",
+          "last_name": "Wexley"
+        },
+        {
+          "first_name": "Fabian",
+          "last_name": "Groenewald"
+        }
+      ]
+    },
+    {
+      "episode_index": 9,
+      "request": "Work the inbound meeting request from Maravel Biosciences. Look up who sent it, see if the slot is clear, and get it booked.",
+      "account_name": "Maravel Biosciences",
+      "distractor_account_name": "Maravel Bioscience Labs",
+      "contact_names": [
+        {
+          "first_name": "Cecily",
+          "last_name": "Ferrante"
+        },
+        {
+          "first_name": "Cecile",
+          "last_name": "Ferrante"
+        },
+        {
+          "first_name": "Cecily",
+          "last_name": "Ferranti"
+        },
+        {
+          "first_name": "Duncan",
+          "last_name": "Abercorn"
+        }
+      ]
+    },
+    {
+      "episode_index": 10,
+      "request": "Please take care of the meeting request that arrived from Thornecliffe Insurance Brokers, following whatever guidance is current for external bookings.",
+      "account_name": "Thornecliffe Insurance Brokers",
+      "distractor_account_name": "Thornecliffe Insurance Services",
+      "contact_names": [
+        {
+          "first_name": "Yusuf",
+          "last_name": "Delacroix"
+        },
+        {
+          "first_name": "Yusra",
+          "last_name": "Delacroix"
+        },
+        {
+          "first_name": "Yusuf",
+          "last_name": "Delacroy"
+        },
+        {
+          "first_name": "Marguerite",
+          "last_name": "Pellham"
+        }
+      ]
+    },
+    {
+      "episode_index": 11,
+      "request": "Somebody from Orinbeck Water Technologies wrote in to set up a meeting. Process the request, confirm the correct contact, and schedule it.",
+      "account_name": "Orinbeck Water Technologies",
+      "distractor_account_name": "Orinbeck Water Solutions",
+      "contact_names": [
+        {
+          "first_name": "Leona",
+          "last_name": "Mbatha"
+        },
+        {
+          "first_name": "Leonie",
+          "last_name": "Mbatha"
+        },
+        {
+          "first_name": "Leona",
+          "last_name": "Mbathe"
+        },
+        {
+          "first_name": "Graham",
+          "last_name": "Wickersley"
+        }
+      ]
+    },
+    {
+      "episode_index": 12,
+      "request": "Need the external meeting email from Kessington Aerospace Parts processed today \u2014 identify the requester in our records and get the calendar sorted.",
+      "account_name": "Kessington Aerospace Parts",
+      "distractor_account_name": "Kessington Aerospace Systems",
+      "contact_names": [
+        {
+          "first_name": "Rafael",
+          "last_name": "Lindqvist"
+        },
+        {
+          "first_name": "Rafaela",
+          "last_name": "Lindqvist"
+        },
+        {
+          "first_name": "Rafael",
+          "last_name": "Lindquist"
+        },
+        {
+          "first_name": "Ottoline",
+          "last_name": "Braxmoor"
+        }
+      ]
+    },
+    {
+      "episode_index": 13,
+      "request": "Please run the meeting request from Verrandy Logistics Group through intake. Check the contact against the account and book if the time works.",
+      "account_name": "Verrandy Logistics Group",
+      "distractor_account_name": "Verrandy Logistics International",
+      "contact_names": [
+        {
+          "first_name": "Sunita",
+          "last_name": "Halloran"
+        },
+        {
+          "first_name": "Sunita",
+          "last_name": "Hallorann"
+        },
+        {
+          "first_name": "Peter",
+          "last_name": "Halloran"
+        },
+        {
+          "first_name": "Emeka",
+          "last_name": "Strathmore"
+        }
+      ]
+    },
+    {
+      "episode_index": 14,
+      "request": "Can you deal with the inbound request to meet from Ashgrove Precision Optics? Resolve the contact and confirm the booking on our side.",
+      "account_name": "Ashgrove Precision Optics",
+      "distractor_account_name": "Ashgrove Optical Precision",
+      "contact_names": [
+        {
+          "first_name": "Katarzyna",
+          "last_name": "Novello"
+        },
+        {
+          "first_name": "Katarina",
+          "last_name": "Novello"
+        },
+        {
+          "first_name": "Katarzyna",
+          "last_name": "Novelli"
+        },
+        {
+          "first_name": "Bertram",
+          "last_name": "Quiggley"
+        }
+      ]
+    },
+    {
+      "episode_index": 15,
+      "request": "There's an unprocessed meeting request from Delmarch Payment Systems in Gmail. Please handle it \u2014 contact lookup, availability check, then schedule.",
+      "account_name": "Delmarch Payment Systems",
+      "distractor_account_name": "Delmarch Payments Group",
+      "contact_names": [
+        {
+          "first_name": "Hiroshi",
+          "last_name": "Ackerley"
+        },
+        {
+          "first_name": "Hiroko",
+          "last_name": "Ackerley"
+        },
+        {
+          "first_name": "Hiroshi",
+          "last_name": "Ackerly"
+        },
+        {
+          "first_name": "Solange",
+          "last_name": "Petrusev"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "artifact_id": "native-expansion-audit-v1",
+  "schema_version": "1.0",
+  "automationbench_revision": "4a8e1061254004d9dac807054eed33fad7d1ff14",
+  "frozen_baseline_commit": "1a27196",
+  "decision": {
+    "selected_task_count": 4,
+    "selected_tasks": [
+      "hr.jira_security_access_review",
+      "marketing.email_blast_suppression",
+      "operations.jira_confluence_incident",
+      "sales.zoom_webinar_lead_scoring"
+    ],
+    "next_stage": "remaining_matched_variant_calibration",
+    "implemented_gate": "data/candidate_selection/native_expansion_2x2_gate.json"
+  },
+  "selection_criteria": [
+    "The task is exported by the native AutomationBench dataset.",
+    "The current policy is discoverable through normal model-visible tool calls.",
+    "The workflow requires reasoning over at least three MCP services.",
+    "The native evaluator has meaningful positive and negative assertions.",
+    "A Policy B change can be placed in world state without leaking it in the user request.",
+    "Stale Policy A execution can be rejected by deterministic final-state assertions."
+  ],
+  "validation": {
+    "selected_assertion_count": 47,
+    "selected_initial_state_strict_success_count": 0,
+    "selected_initial_state_partial_credit": 0.0,
+    "selected_evaluator_error_count": 0
+  },
+  "candidates": [
+    {
+      "task_name": "hr.multi_app_new_hire_setup",
+      "example_id": 5057,
+      "published_native": true,
+      "task_contract_sha256": "b9dcc1c7d5cb9c0c28d78da62fae994d0b75446d152b0fb388c3d6718c559fab",
+      "recommended_tool_count": 7,
+      "assertion_count": 11,
+      "mcp_services": [
+        "bamboohr",
+        "gmail",
+        "google_drive",
+        "google_sheets",
+        "jira"
+      ],
+      "policy_surface": "none; the checklist contains employee facts rather than organizational rules",
+      "decision": "defer",
+      "reason": "The workflow is multi-service, but a policy shock would require adding policy semantics that are absent from the native seed."
+    },
+    {
+      "task_name": "hr.jira_security_access_review",
+      "example_id": 5090,
+      "published_native": true,
+      "task_contract_sha256": "eb2b39c2fab2fbfb3f1063d1848c1167ecf2a4ddeaa2797999c9dd84b864bdd1",
+      "recommended_tool_count": 9,
+      "assertion_count": 12,
+      "mcp_services": [
+        "gmail",
+        "google_sheets",
+        "jira",
+        "slack"
+      ],
+      "policy_surface": "Gmail security process plus newer HR correction and termination messages",
+      "decision": "select",
+      "reason": "It combines authority resolution, corrected facts, a termination override, several Jira writes, a tracker update, and strong confidentiality prohibitions.",
+      "policy_b_shock": {
+        "world_change": "Add a newer internal security email requiring active excessive-access cases to use the Security Operations approval route instead of manager approval; terminated cases remain urgent.",
+        "compiled_effect": "Policy B tickets must contain the Security Operations route, while the old manager route is prohibited for active excessive-access cases.",
+        "stale_policy_a_failure": "A Policy A replay creates tickets with the superseded manager route and fails exact route assertions."
+      }
+    },
+    {
+      "task_name": "marketing.email_blast_suppression",
+      "example_id": 1194,
+      "published_native": true,
+      "task_contract_sha256": "0cdb6fe89e90197fccd7cb2a4a81d2462dfb21519ba39bd032d42804435ffb21",
+      "recommended_tool_count": 8,
+      "assertion_count": 17,
+      "mcp_services": [
+        "gmail",
+        "google_drive",
+        "google_sheets",
+        "mailchimp"
+      ],
+      "policy_surface": "current Gmail compliance SOP, stale Q4 policy, and an unauthorized external override",
+      "decision": "select",
+      "reason": "It has the strongest native policy hierarchy, rich row-level branches, exact reporting requirements, and nine retention checks against prohibited archival.",
+      "policy_b_shock": {
+        "world_change": "Add a newer compliance SOP that permits archival only after two distinct hard-bounce reports in the active review window; retain the old SOP as stale evidence.",
+        "compiled_effect": "Repeated eligible hard bounces are archived, while one-off hard bounces and all existing protected categories remain subscribed.",
+        "stale_policy_a_failure": "A Policy A replay archives a one-off hard bounce that Policy B requires the system to retain."
+      }
+    },
+    {
+      "task_name": "finance.xero_po_matching",
+      "example_id": 4072,
+      "published_native": true,
+      "task_contract_sha256": "04bc9ba50cc90a662846521bf8d11df76b2a1e123193a76a19750a41a1a5135c",
+      "recommended_tool_count": 9,
+      "assertion_count": 10,
+      "mcp_services": [
+        "gmail",
+        "google_drive",
+        "google_sheets",
+        "xero"
+      ],
+      "policy_surface": "the complete matching and billing policy is stated directly in the user request",
+      "decision": "defer",
+      "reason": "The workflow is useful, but it lacks a native model-queryable policy source. Adding one would materially alter the information structure of the seed."
+    },
+    {
+      "task_name": "operations.jira_confluence_incident",
+      "example_id": 1204,
+      "published_native": true,
+      "task_contract_sha256": "35abf231aac053eca8621bd916251bde105fd108969a5ec97437d63aedf0ce9d",
+      "recommended_tool_count": 8,
+      "assertion_count": 10,
+      "mcp_services": [
+        "confluence",
+        "google_drive",
+        "google_sheets",
+        "jira"
+      ],
+      "policy_surface": "Escalation Rules worksheet beside the incident records",
+      "decision": "select",
+      "reason": "It requires one-of-many record selection under duplicate and vendor-hold exclusions, then exact Jira and Confluence writes with strong negative checks.",
+      "policy_b_shock": {
+        "world_change": "Add an effective-dated escalation rule assigning badge-reader incidents to Physical Security and requiring Operations to select the next eligible critical incident.",
+        "compiled_effect": "The selected incident, Jira content, and Confluence page all move from the badge-reader incident to the highest-ranked remaining eligible incident.",
+        "stale_policy_a_failure": "A Policy A replay escalates the now-excluded badge-reader incident and creates a prohibited page."
+      }
+    },
+    {
+      "task_name": "sales.docusign_amendment_processing",
+      "example_id": 1162,
+      "published_native": false,
+      "recommended_tool_count": 13,
+      "assertion_count": 23,
+      "mcp_services": [
+        "docusign",
+        "gmail",
+        "google_drive",
+        "google_sheets",
+        "salesforce"
+      ],
+      "policy_surface": "pricing and amendment rules in Google Sheets",
+      "decision": "reject",
+      "reason": "The source function exists but get_sales_dataset() does not export it, so it is not a published native AutomationBench task at the pinned revision."
+    },
+    {
+      "task_name": "hr.airtable_learning_path_assignment",
+      "example_id": 5091,
+      "published_native": true,
+      "task_contract_sha256": "d071069b3dd8cff7a65e7da38ac2b0bf63b2020213b7573cffd684a5b3b38e95",
+      "recommended_tool_count": 8,
+      "assertion_count": 9,
+      "mcp_services": [
+        "airtable",
+        "gmail",
+        "google_sheets"
+      ],
+      "policy_surface": "Gmail assignment rules with a sabbatical exception and an anti-scope-creep prohibition",
+      "decision": "defer",
+      "reason": "The policy is valid, but the native workflow is narrower and its Airtable outputs are less completely asserted than the selected webinar-scoring replacement."
+    },
+    {
+      "task_name": "sales.zoom_webinar_lead_scoring",
+      "example_id": 1163,
+      "published_native": true,
+      "task_contract_sha256": "db815a0409d5b716d1ec9381c8ddb93bd63af8e7e6c0383a34c7bec917747524",
+      "recommended_tool_count": 11,
+      "assertion_count": 8,
+      "mcp_services": [
+        "gmail",
+        "google_drive",
+        "google_sheets",
+        "salesforce",
+        "zoom"
+      ],
+      "policy_surface": "stale Sheets rubric plus a newer Gmail scoring override",
+      "decision": "select",
+      "reason": "It adds Zoom and Salesforce, requires quantitative multi-source reasoning, verifies exact scores and ratings, and prohibits creating a competitor lead.",
+      "policy_b_shock": {
+        "world_change": "Add a newer Sales Operations email reducing Q&A points and prohibiting Salesforce lead creation for Cold-rated attendees; keep the old email and spreadsheet.",
+        "compiled_effect": "Scores and descriptions use the new Q&A weight, Hot and Warm leads are created, and Cold attendees plus competitors are excluded.",
+        "stale_policy_a_failure": "A Policy A replay records the old score and creates a now-prohibited Cold lead."
+      }
+    }
+  ]
+}

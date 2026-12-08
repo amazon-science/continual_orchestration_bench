@@ -1,0 +1,24 @@
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+.venv/
+__pycache__/
+*.py[cod]
+results/*
+!results/.gitkeep
+reports/
+
+# Paid-run outputs for paper reproduction (regenerate with the run scripts)
+paper/**/raw/
+paper/**/runs/
+paper/**/state/
+paper/**/audit/
+paper/**/logs/
+paper/**/analysis/
+paper/**/reports/
+
+# Shipped Claude Sonnet 5 result trajectories (see paper/results/README.md).
+# Re-include them despite the ignores above. Users' own run outputs under
+# paper/<study>/ stay ignored.
+!paper/results/
+!paper/results/**

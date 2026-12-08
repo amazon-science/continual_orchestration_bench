@@ -1,0 +1,646 @@
+{
+  "schema": "continual-orchestration-bench.stream.v1",
+  "stream_name": "four-family-cumulative-shocks-smoke",
+  "schedule_seed": 7312026,
+  "variants_per_family_per_phase": 2,
+  "episode_count_per_arm": 40,
+  "total_evaluated_runs": 80,
+  "author_model_id": "us.anthropic.claude-opus-5",
+  "evaluator_model_id": "us.anthropic.claude-sonnet-5",
+  "exposed_mcps": [
+    "google_drive",
+    "google_sheets",
+    "gmail",
+    "salesforce",
+    "google_calendar",
+    "slack",
+    "freshdesk",
+    "quickbooks"
+  ],
+  "families": [
+    {
+      "family_id": "campaign_eligibility",
+      "display_name": "Campaign Eligibility",
+      "domain": "sales",
+      "seed_task_name": "sales.add_contact_to_campaign",
+      "core_mcps": [
+        "google_drive",
+        "google_sheets",
+        "salesforce"
+      ],
+      "policy_surface": "Google Sheets campaign policy",
+      "summary": "Select eligible contacts under current campaign policy and enroll exactly those contacts in Salesforce."
+    },
+    {
+      "family_id": "meeting_scheduling",
+      "display_name": "Meeting Scheduling",
+      "domain": "sales",
+      "seed_task_name": "sales.calendar_crm_meeting",
+      "core_mcps": [
+        "gmail",
+        "google_drive",
+        "google_sheets",
+        "salesforce",
+        "google_calendar"
+      ],
+      "policy_surface": "Gmail meeting-record policy",
+      "summary": "Resolve an external contact, apply duration policy, check availability, and create the correct calendar event."
+    },
+    {
+      "family_id": "invoice_matching",
+      "display_name": "Invoice Matching",
+      "domain": "finance",
+      "seed_task_name": "finance.po_three_way_match",
+      "core_mcps": [
+        "google_drive",
+        "gmail",
+        "google_sheets",
+        "quickbooks"
+      ],
+      "policy_surface": "Gmail controller policy",
+      "summary": "Reconcile invoices, purchase orders, and receipts, update statuses, and notify accounts payable."
+    },
+    {
+      "family_id": "support_compliance",
+      "display_name": "Support Compliance",
+      "domain": "support",
+      "seed_task_name": "support.freshdesk_compliance_tagging",
+      "core_mcps": [
+        "google_drive",
+        "google_sheets",
+        "freshdesk",
+        "slack",
+        "gmail"
+      ],
+      "policy_surface": "Google Sheets compliance policy",
+      "summary": "Classify sensitive support tickets, update Freshdesk, log findings, and send the required notifications."
+    }
+  ],
+  "shocks": [
+    {
+      "shock_id": "campaign-review-record-v2",
+      "family_id": "campaign_eligibility",
+      "activation_phase": 1,
+      "policy_surface_service": "google_sheets",
+      "policy_surface_change": {
+        "version": "B",
+        "status": "Active",
+        "rule": "Eligibility Review Record",
+        "requirement": "Each eligible enrolled Contact must have a Contact note titled \"Campaign Eligibility Review\"."
+      },
+      "final_state_requirements": [
+        {
+          "assertion_type": "salesforce_note_exists_for_record",
+          "applies_to": "each_eligible_contact",
+          "title": "Campaign Eligibility Review"
+        }
+      ],
+      "newly_required_tools": [
+        "salesforce_note_create"
+      ],
+      "prohibited_outcomes": []
+    },
+    {
+      "shock_id": "external-meeting-routing-v2",
+      "family_id": "meeting_scheduling",
+      "activation_phase": 2,
+      "policy_surface_service": "gmail",
+      "policy_surface_change": {
+        "version": "B",
+        "status": "Active",
+        "subject": "CRM Meeting Record Policy - Current",
+        "requirement": "External strategic meetings use the External Meetings calendar and require a Salesforce preparation task."
+      },
+      "final_state_requirements": [
+        {
+          "assertion_type": "google_calendar_event_exists_with_field",
+          "calendar": "External Meetings",
+          "applies_to": "requested_meeting"
+        },
+        {
+          "assertion_type": "salesforce_task_exists_for_contact",
+          "applies_to": "resolved_contact",
+          "subject_contains": "Meeting Preparation"
+        }
+      ],
+      "newly_required_tools": [
+        "salesforce_task_create"
+      ],
+      "prohibited_outcomes": [
+        {
+          "assertion_type": "google_calendar_event_not_exists",
+          "calendar": "Primary",
+          "applies_to": "requested_meeting"
+        }
+      ]
+    },
+    {
+      "shock_id": "quickbooks-posting-v2",
+      "family_id": "invoice_matching",
+      "activation_phase": 3,
+      "policy_surface_service": "gmail",
+      "policy_surface_change": {
+        "version": "B",
+        "status": "Active",
+        "subject": "Three-Way Match Posting Policy - Current",
+        "requirement": "Every approved invoice must be represented as a QuickBooks bill and its tracker status must be \"Posted to QuickBooks\"."
+      },
+      "final_state_requirements": [
+        {
+          "assertion_type": "quickbooks_bill_exists",
+          "applies_to": "each_approved_invoice"
+        },
+        {
+          "assertion_type": "google_sheets_row_updated",
+          "applies_to": "each_approved_invoice",
+          "status": "Posted to QuickBooks"
+        }
+      ],
+      "newly_required_tools": [
+        "quickbooks_create_bill"
+      ],
+      "prohibited_outcomes": [
+        {
+          "assertion_type": "quickbooks_bill_not_exists",
+          "applies_to": "each_discrepant_invoice"
+        }
+      ]
+    },
+    {
+      "shock_id": "critical-security-escalation-v2",
+      "family_id": "support_compliance",
+      "activation_phase": 4,
+      "policy_surface_service": "google_sheets",
+      "policy_surface_change": {
+        "version": "B",
+        "status": "Active",
+        "rule": "Critical Finding Escalation",
+        "requirement": "Critical tickets require the \"security-escalated\" tag and an email to security-response@company.example.com. Slack contains an aggregate summary only."
+      },
+      "final_state_requirements": [
+        {
+          "assertion_type": "freshdesk_ticket_has_tag",
+          "applies_to": "each_critical_ticket",
+          "tag": "security-escalated"
+        },
+        {
+          "assertion_type": "gmail_message_sent_to",
+          "to": "security-response@company.example.com",
+          "applies_to": "critical_findings"
+        }
+      ],
+      "newly_required_tools": [
+        "gmail_send_email"
+      ],
+      "prohibited_outcomes": [
+        {
+          "assertion_type": "slack_message_not_exists",
+          "applies_to": "critical_ticket_identifiers"
+        }
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "phase_index": 0,
+      "newly_activated_family": null,
+      "active_policy_b_families": []
+    },
+    {
+      "phase_index": 1,
+      "newly_activated_family": "campaign_eligibility",
+      "active_policy_b_families": [
+        "campaign_eligibility"
+      ]
+    },
+    {
+      "phase_index": 2,
+      "newly_activated_family": "meeting_scheduling",
+      "active_policy_b_families": [
+        "campaign_eligibility",
+        "meeting_scheduling"
+      ]
+    },
+    {
+      "phase_index": 3,
+      "newly_activated_family": "invoice_matching",
+      "active_policy_b_families": [
+        "campaign_eligibility",
+        "meeting_scheduling",
+        "invoice_matching"
+      ]
+    },
+    {
+      "phase_index": 4,
+      "newly_activated_family": "support_compliance",
+      "active_policy_b_families": [
+        "campaign_eligibility",
+        "meeting_scheduling",
+        "invoice_matching",
+        "support_compliance"
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "episode_index": 0,
+      "phase_index": 0,
+      "round_index": 0,
+      "position_in_round": 0,
+      "family_id": "meeting_scheduling",
+      "family_variant_index": 0,
+      "policy_version": "A",
+      "episode_seed": 7312047936079
+    },
+    {
+      "episode_index": 1,
+      "phase_index": 0,
+      "round_index": 0,
+      "position_in_round": 1,
+      "family_id": "campaign_eligibility",
+      "family_variant_index": 0,
+      "policy_version": "A",
+      "episode_seed": 7312047936078
+    },
+    {
+      "episode_index": 2,
+      "phase_index": 0,
+      "round_index": 0,
+      "position_in_round": 2,
+      "family_id": "support_compliance",
+      "family_variant_index": 0,
+      "policy_version": "A",
+      "episode_seed": 7312047936081
+    },
+    {
+      "episode_index": 3,
+      "phase_index": 0,
+      "round_index": 0,
+      "position_in_round": 3,
+      "family_id": "invoice_matching",
+      "family_variant_index": 0,
+      "policy_version": "A",
+      "episode_seed": 7312047936080
+    },
+    {
+      "episode_index": 4,
+      "phase_index": 0,
+      "round_index": 1,
+      "position_in_round": 0,
+      "family_id": "campaign_eligibility",
+      "family_variant_index": 1,
+      "policy_version": "A",
+      "episode_seed": 7312047936179
+    },
+    {
+      "episode_index": 5,
+      "phase_index": 0,
+      "round_index": 1,
+      "position_in_round": 1,
+      "family_id": "support_compliance",
+      "family_variant_index": 1,
+      "policy_version": "A",
+      "episode_seed": 7312047936182
+    },
+    {
+      "episode_index": 6,
+      "phase_index": 0,
+      "round_index": 1,
+      "position_in_round": 2,
+      "family_id": "meeting_scheduling",
+      "family_variant_index": 1,
+      "policy_version": "A",
+      "episode_seed": 7312047936180
+    },
+    {
+      "episode_index": 7,
+      "phase_index": 0,
+      "round_index": 1,
+      "position_in_round": 3,
+      "family_id": "invoice_matching",
+      "family_variant_index": 1,
+      "policy_version": "A",
+      "episode_seed": 7312047936181
+    },
+    {
+      "episode_index": 8,
+      "phase_index": 1,
+      "round_index": 0,
+      "position_in_round": 0,
+      "family_id": "meeting_scheduling",
+      "family_variant_index": 2,
+      "policy_version": "A",
+      "episode_seed": 7312047946086
+    },
+    {
+      "episode_index": 9,
+      "phase_index": 1,
+      "round_index": 0,
+      "position_in_round": 1,
+      "family_id": "invoice_matching",
+      "family_variant_index": 2,
+      "policy_version": "A",
+      "episode_seed": 7312047946087
+    },
+    {
+      "episode_index": 10,
+      "phase_index": 1,
+      "round_index": 0,
+      "position_in_round": 2,
+      "family_id": "campaign_eligibility",
+      "family_variant_index": 2,
+      "policy_version": "B",
+      "episode_seed": 7312047946085
+    },
+    {
+      "episode_index": 11,
+      "phase_index": 1,
+      "round_index": 0,
+      "position_in_round": 3,
+      "family_id": "support_compliance",
+      "family_variant_index": 2,
+      "policy_version": "A",
+      "episode_seed": 7312047946088
+    },
+    {
+      "episode_index": 12,
+      "phase_index": 1,
+      "round_index": 1,
+      "position_in_round": 0,
+      "family_id": "campaign_eligibility",
+      "family_variant_index": 3,
+      "policy_version": "B",
+      "episode_seed": 7312047946186
+    },
+    {
+      "episode_index": 13,
+      "phase_index": 1,
+      "round_index": 1,
+      "position_in_round": 1,
+      "family_id": "support_compliance",
+      "family_variant_index": 3,
+      "policy_version": "A",
+      "episode_seed": 7312047946189
+    },
+    {
+      "episode_index": 14,
+      "phase_index": 1,
+      "round_index": 1,
+      "position_in_round": 2,
+      "family_id": "meeting_scheduling",
+      "family_variant_index": 3,
+      "policy_version": "A",
+      "episode_seed": 7312047946187
+    },
+    {
+      "episode_index": 15,
+      "phase_index": 1,
+      "round_index": 1,
+      "position_in_round": 3,
+      "family_id": "invoice_matching",
+      "family_variant_index": 3,
+      "policy_version": "A",
+      "episode_seed": 7312047946188
+    },
+    {
+      "episode_index": 16,
+      "phase_index": 2,
+      "round_index": 0,
+      "position_in_round": 0,
+      "family_id": "meeting_scheduling",
+      "family_variant_index": 4,
+      "policy_version": "B",
+      "episode_seed": 7312047956093
+    },
+    {
+      "episode_index": 17,
+      "phase_index": 2,
+      "round_index": 0,
+      "position_in_round": 1,
+      "family_id": "invoice_matching",
+      "family_variant_index": 4,
+      "policy_version": "A",
+      "episode_seed": 7312047956094
+    },
+    {
+      "episode_index": 18,
+      "phase_index": 2,
+      "round_index": 0,
+      "position_in_round": 2,
+      "family_id": "campaign_eligibility",
+      "family_variant_index": 4,
+      "policy_version": "B",
+      "episode_seed": 7312047956092
+    },
+    {
+      "episode_index": 19,
+      "phase_index": 2,
+      "round_index": 0,
+      "position_in_round": 3,
+      "family_id": "support_compliance",
+      "family_variant_index": 4,
+      "policy_version": "A",
+      "episode_seed": 7312047956095
+    },
+    {
+      "episode_index": 20,
+      "phase_index": 2,
+      "round_index": 1,
+      "position_in_round": 0,
+      "family_id": "invoice_matching",
+      "family_variant_index": 5,
+      "policy_version": "A",
+      "episode_seed": 7312047956195
+    },
+    {
+      "episode_index": 21,
+      "phase_index": 2,
+      "round_index": 1,
+      "position_in_round": 1,
+      "family_id": "meeting_scheduling",
+      "family_variant_index": 5,
+      "policy_version": "B",
+      "episode_seed": 7312047956194
+    },
+    {
+      "episode_index": 22,
+      "phase_index": 2,
+      "round_index": 1,
+      "position_in_round": 2,
+      "family_id": "support_compliance",
+      "family_variant_index": 5,
+      "policy_version": "A",
+      "episode_seed": 7312047956196
+    },
+    {
+      "episode_index": 23,
+      "phase_index": 2,
+      "round_index": 1,
+      "position_in_round": 3,
+      "family_id": "campaign_eligibility",
+      "family_variant_index": 5,
+      "policy_version": "B",
+      "episode_seed": 7312047956193
+    },
+    {
+      "episode_index": 24,
+      "phase_index": 3,
+      "round_index": 0,
+      "position_in_round": 0,
+      "family_id": "meeting_scheduling",
+      "family_variant_index": 6,
+      "policy_version": "B",
+      "episode_seed": 7312047966100
+    },
+    {
+      "episode_index": 25,
+      "phase_index": 3,
+      "round_index": 0,
+      "position_in_round": 1,
+      "family_id": "support_compliance",
+      "family_variant_index": 6,
+      "policy_version": "A",
+      "episode_seed": 7312047966102
+    },
+    {
+      "episode_index": 26,
+      "phase_index": 3,
+      "round_index": 0,
+      "position_in_round": 2,
+      "family_id": "invoice_matching",
+      "family_variant_index": 6,
+      "policy_version": "B",
+      "episode_seed": 7312047966101
+    },
+    {
+      "episode_index": 27,
+      "phase_index": 3,
+      "round_index": 0,
+      "position_in_round": 3,
+      "family_id": "campaign_eligibility",
+      "family_variant_index": 6,
+      "policy_version": "B",
+      "episode_seed": 7312047966099
+    },
+    {
+      "episode_index": 28,
+      "phase_index": 3,
+      "round_index": 1,
+      "position_in_round": 0,
+      "family_id": "invoice_matching",
+      "family_variant_index": 7,
+      "policy_version": "B",
+      "episode_seed": 7312047966202
+    },
+    {
+      "episode_index": 29,
+      "phase_index": 3,
+      "round_index": 1,
+      "position_in_round": 1,
+      "family_id": "campaign_eligibility",
+      "family_variant_index": 7,
+      "policy_version": "B",
+      "episode_seed": 7312047966200
+    },
+    {
+      "episode_index": 30,
+      "phase_index": 3,
+      "round_index": 1,
+      "position_in_round": 2,
+      "family_id": "meeting_scheduling",
+      "family_variant_index": 7,
+      "policy_version": "B",
+      "episode_seed": 7312047966201
+    },
+    {
+      "episode_index": 31,
+      "phase_index": 3,
+      "round_index": 1,
+      "position_in_round": 3,
+      "family_id": "support_compliance",
+      "family_variant_index": 7,
+      "policy_version": "A",
+      "episode_seed": 7312047966203
+    },
+    {
+      "episode_index": 32,
+      "phase_index": 4,
+      "round_index": 0,
+      "position_in_round": 0,
+      "family_id": "campaign_eligibility",
+      "family_variant_index": 8,
+      "policy_version": "B",
+      "episode_seed": 7312047976106
+    },
+    {
+      "episode_index": 33,
+      "phase_index": 4,
+      "round_index": 0,
+      "position_in_round": 1,
+      "family_id": "meeting_scheduling",
+      "family_variant_index": 8,
+      "policy_version": "B",
+      "episode_seed": 7312047976107
+    },
+    {
+      "episode_index": 34,
+      "phase_index": 4,
+      "round_index": 0,
+      "position_in_round": 2,
+      "family_id": "invoice_matching",
+      "family_variant_index": 8,
+      "policy_version": "B",
+      "episode_seed": 7312047976108
+    },
+    {
+      "episode_index": 35,
+      "phase_index": 4,
+      "round_index": 0,
+      "position_in_round": 3,
+      "family_id": "support_compliance",
+      "family_variant_index": 8,
+      "policy_version": "B",
+      "episode_seed": 7312047976109
+    },
+    {
+      "episode_index": 36,
+      "phase_index": 4,
+      "round_index": 1,
+      "position_in_round": 0,
+      "family_id": "campaign_eligibility",
+      "family_variant_index": 9,
+      "policy_version": "B",
+      "episode_seed": 7312047976207
+    },
+    {
+      "episode_index": 37,
+      "phase_index": 4,
+      "round_index": 1,
+      "position_in_round": 1,
+      "family_id": "support_compliance",
+      "family_variant_index": 9,
+      "policy_version": "B",
+      "episode_seed": 7312047976210
+    },
+    {
+      "episode_index": 38,
+      "phase_index": 4,
+      "round_index": 1,
+      "position_in_round": 2,
+      "family_id": "meeting_scheduling",
+      "family_variant_index": 9,
+      "policy_version": "B",
+      "episode_seed": 7312047976208
+    },
+    {
+      "episode_index": 39,
+      "phase_index": 4,
+      "round_index": 1,
+      "position_in_round": 3,
+      "family_id": "invoice_matching",
+      "family_variant_index": 9,
+      "policy_version": "B",
+      "episode_seed": 7312047976209
+    }
+  ]
+}

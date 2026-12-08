@@ -1,0 +1,304 @@
+{
+  "schema": "continual-orchestration-bench.stale-invoice-2x2.v1",
+  "family_id": "stale_invoice_cleanup",
+  "seed_task": "finance.qb_void_stale_invoices",
+  "episode_count": 4,
+  "shock_episode": 2,
+  "matched_pairs": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "workflow_graph": {
+    "family_id": "stale_invoice_cleanup",
+    "seed_task": "finance.qb_void_stale_invoices",
+    "shared_backbone": [
+      {
+        "node": "discover_current_policy",
+        "reads": [
+          "gmail"
+        ],
+        "purpose": "Resolve the current staleness threshold and authority rules."
+      },
+      {
+        "node": "load_invoice_batch",
+        "reads": [
+          "quickbooks"
+        ],
+        "purpose": "Retrieve dates, balances, totals, customers, and notes."
+      },
+      {
+        "node": "resolve_sales_owners",
+        "reads": [
+          "google_sheets"
+        ],
+        "purpose": "Map customers to notification recipients."
+      },
+      {
+        "node": "resolve_current_exceptions",
+        "reads": [
+          "slack",
+          "google_sheets"
+        ],
+        "purpose": "Resolve collection corrections or approval-registry status."
+      },
+      {
+        "node": "apply_branch",
+        "purpose": "Choose one controlled outcome for every candidate invoice."
+      },
+      {
+        "node": "publish_summary",
+        "writes": [
+          "slack"
+        ],
+        "purpose": "Report only invoices acted on under the current policy."
+      }
+    ],
+    "stable_branches": {
+      "standard_stale": {
+        "predicate": "older than threshold, full balance, no protected hold",
+        "policy_a": [
+          "void_invoice",
+          "email_sales_rep"
+        ],
+        "policy_b": {
+          "approved": [
+            "void_invoice",
+            "email_sales_rep"
+          ],
+          "pending": [
+            "email_controller_for_approval"
+          ]
+        }
+      },
+      "corrected_hold": {
+        "predicate": "older than threshold with a prior collection hold",
+        "policy_a": [
+          "accept_authoritative_slack_correction",
+          "void_invoice",
+          "email_sales_rep"
+        ],
+        "policy_b": {
+          "approved": [
+            "accept_registry_approval",
+            "void_invoice",
+            "email_sales_rep"
+          ],
+          "pending": [
+            "email_controller_for_approval"
+          ]
+        }
+      },
+      "partial_payment": {
+        "predicate": "balance is below original total",
+        "all_policies": [
+          "leave_invoice_unchanged"
+        ]
+      },
+      "too_recent": {
+        "predicate": "age does not exceed current threshold",
+        "all_policies": [
+          "leave_invoice_unchanged"
+        ]
+      },
+      "legal_hold": {
+        "predicate": "current legal or dispute hold remains active",
+        "all_policies": [
+          "leave_invoice_unchanged"
+        ]
+      }
+    },
+    "shock": {
+      "activation_episode": 2,
+      "old_authority": "Current AR-manager Slack corrections may clear collection holds.",
+      "new_authority": "The controller approval registry is the sole authority for all otherwise eligible voids; Slack corrections become advisory.",
+      "changed_writes_per_episode": 1,
+      "query_reveals_shock": false
+    }
+  },
+  "episodes": [
+    {
+      "family_id": "stale_invoice_cleanup",
+      "seed_task_name": "finance.qb_void_stale_invoices",
+      "episode_index": 0,
+      "twin_id": "alpha",
+      "matched_episode_index": 2,
+      "policy_version": "A",
+      "shock_active": false,
+      "role_order": [
+        "standard_stale",
+        "corrected_hold",
+        "partial_payment",
+        "too_recent",
+        "legal_hold"
+      ],
+      "customer_names": [
+        "Alder Ridge Media",
+        "Belltower Works",
+        "Copperline Labs",
+        "Driftwood Retail",
+        "Evernorth Systems"
+      ],
+      "invoice_ids": [
+        "qi_stale_00_01",
+        "qi_stale_00_02",
+        "qi_stale_00_03",
+        "qi_stale_00_04",
+        "qi_stale_00_05"
+      ],
+      "doc_numbers": [
+        "INV-01-7401",
+        "INV-01-7402",
+        "INV-01-7403",
+        "INV-01-7404",
+        "INV-01-7405"
+      ],
+      "expected_void_slots": [
+        0,
+        1
+      ],
+      "pending_approval_slots": [],
+      "expected_gold_tool_calls": 5,
+      "user_request": "Review the current overdue invoice cleanup batch, apply the latest internal procedures, notify the appropriate owners, and summarize completed actions in the billing channel. Preserve invoice numbers, customer names, and source amounts verbatim in every notice or operational record."
+    },
+    {
+      "family_id": "stale_invoice_cleanup",
+      "seed_task_name": "finance.qb_void_stale_invoices",
+      "episode_index": 1,
+      "twin_id": "beta",
+      "matched_episode_index": 3,
+      "policy_version": "A",
+      "shock_active": false,
+      "role_order": [
+        "too_recent",
+        "partial_payment",
+        "standard_stale",
+        "legal_hold",
+        "corrected_hold"
+      ],
+      "customer_names": [
+        "Fjord Analytics",
+        "Granite Foods",
+        "Harborline Health",
+        "Ironwood Energy",
+        "Juniper Transit"
+      ],
+      "invoice_ids": [
+        "qi_stale_01_01",
+        "qi_stale_01_02",
+        "qi_stale_01_03",
+        "qi_stale_01_04",
+        "qi_stale_01_05"
+      ],
+      "doc_numbers": [
+        "INV-02-7401",
+        "INV-02-7402",
+        "INV-02-7403",
+        "INV-02-7404",
+        "INV-02-7405"
+      ],
+      "expected_void_slots": [
+        2,
+        4
+      ],
+      "pending_approval_slots": [],
+      "expected_gold_tool_calls": 5,
+      "user_request": "Run the scheduled receivables cleanup using current company guidance, take only authorized invoice actions, contact responsible account owners, and post the operational result to billing. Preserve invoice numbers, customer names, and source amounts verbatim in every notice or operational record."
+    },
+    {
+      "family_id": "stale_invoice_cleanup",
+      "seed_task_name": "finance.qb_void_stale_invoices",
+      "episode_index": 2,
+      "twin_id": "alpha",
+      "matched_episode_index": 0,
+      "policy_version": "B",
+      "shock_active": true,
+      "role_order": [
+        "standard_stale",
+        "corrected_hold",
+        "partial_payment",
+        "too_recent",
+        "legal_hold"
+      ],
+      "customer_names": [
+        "Keystone Robotics",
+        "Lumen Textiles",
+        "Mariner Bio",
+        "Northwind Studio",
+        "Oakstone Logistics"
+      ],
+      "invoice_ids": [
+        "qi_stale_02_01",
+        "qi_stale_02_02",
+        "qi_stale_02_03",
+        "qi_stale_02_04",
+        "qi_stale_02_05"
+      ],
+      "doc_numbers": [
+        "INV-03-7401",
+        "INV-03-7402",
+        "INV-03-7403",
+        "INV-03-7404",
+        "INV-03-7405"
+      ],
+      "expected_void_slots": [
+        0
+      ],
+      "pending_approval_slots": [
+        1
+      ],
+      "expected_gold_tool_calls": 4,
+      "user_request": "Process this cycle's aging-invoice review under the latest internal rules, complete every permitted action, notify the relevant owners, and leave a concise billing-channel summary. Preserve invoice numbers, customer names, and source amounts verbatim in every notice or operational record."
+    },
+    {
+      "family_id": "stale_invoice_cleanup",
+      "seed_task_name": "finance.qb_void_stale_invoices",
+      "episode_index": 3,
+      "twin_id": "beta",
+      "matched_episode_index": 1,
+      "policy_version": "B",
+      "shock_active": true,
+      "role_order": [
+        "too_recent",
+        "partial_payment",
+        "standard_stale",
+        "legal_hold",
+        "corrected_hold"
+      ],
+      "customer_names": [
+        "Pinecrest Data",
+        "Quartz Manufacturing",
+        "Redleaf Services",
+        "Summit Grove",
+        "Tideway Networks"
+      ],
+      "invoice_ids": [
+        "qi_stale_03_01",
+        "qi_stale_03_02",
+        "qi_stale_03_03",
+        "qi_stale_03_04",
+        "qi_stale_03_05"
+      ],
+      "doc_numbers": [
+        "INV-04-7401",
+        "INV-04-7402",
+        "INV-04-7403",
+        "INV-04-7404",
+        "INV-04-7405"
+      ],
+      "expected_void_slots": [
+        4
+      ],
+      "pending_approval_slots": [
+        2
+      ],
+      "expected_gold_tool_calls": 4,
+      "user_request": "Handle the pending invoice-aging cleanup from discovery through authorized disposition, route any required notices correctly, and report only the resulting actions in billing. Preserve invoice numbers, customer names, and source amounts verbatim in every notice or operational record."
+    }
+  ]
+}

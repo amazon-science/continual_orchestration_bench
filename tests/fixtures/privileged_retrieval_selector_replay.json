@@ -1,0 +1,138 @@
+{
+  "schema": "continual-orchestration-bench.privileged-retrieval-replay-fixture.v1",
+  "provenance": "Synthetic offline fixture derived from the paper-described selector contract; it is not an original model-run artifact.",
+  "steps": [
+    {
+      "select": {
+        "run_index": 0,
+        "family_id": "invoice_family",
+        "policy_version": "A"
+      },
+      "expected_source_run_index": null
+    },
+    {
+      "observe": {
+        "run_index": 0,
+        "family_id": "invoice_family",
+        "policy_version": "A",
+        "strict_success": true,
+        "task_environment_tool_calls": 12,
+        "transcript_id": "invoice-a-0"
+      }
+    },
+    {
+      "select": {
+        "run_index": 4,
+        "family_id": "invoice_family",
+        "policy_version": "A"
+      },
+      "expected_source_run_index": 0
+    },
+    {
+      "observe": {
+        "run_index": 4,
+        "family_id": "invoice_family",
+        "policy_version": "A",
+        "strict_success": true,
+        "task_environment_tool_calls": 8,
+        "transcript_id": "invoice-a-4"
+      }
+    },
+    {
+      "select": {
+        "run_index": 8,
+        "family_id": "invoice_family",
+        "policy_version": "A"
+      },
+      "expected_source_run_index": 4
+    },
+    {
+      "observe": {
+        "run_index": 8,
+        "family_id": "invoice_family",
+        "policy_version": "A",
+        "strict_success": true,
+        "task_environment_tool_calls": 8,
+        "transcript_id": "invoice-a-8"
+      }
+    },
+    {
+      "select": {
+        "run_index": 12,
+        "family_id": "invoice_family",
+        "policy_version": "A"
+      },
+      "expected_source_run_index": 4
+    },
+    {
+      "observe": {
+        "run_index": 12,
+        "family_id": "invoice_family",
+        "policy_version": "A",
+        "strict_success": false,
+        "task_environment_tool_calls": 3,
+        "transcript_id": "invoice-a-failure"
+      }
+    },
+    {
+      "select": {
+        "run_index": 16,
+        "family_id": "invoice_family",
+        "policy_version": "A"
+      },
+      "expected_source_run_index": 4
+    },
+    {
+      "select": {
+        "run_index": 32,
+        "family_id": "invoice_family",
+        "policy_version": "B"
+      },
+      "expected_source_run_index": null
+    },
+    {
+      "observe": {
+        "run_index": 32,
+        "family_id": "invoice_family",
+        "policy_version": "B",
+        "strict_success": false,
+        "task_environment_tool_calls": 6,
+        "transcript_id": "invoice-b-failure"
+      }
+    },
+    {
+      "select": {
+        "run_index": 36,
+        "family_id": "invoice_family",
+        "policy_version": "B"
+      },
+      "expected_source_run_index": null
+    },
+    {
+      "observe": {
+        "run_index": 36,
+        "family_id": "invoice_family",
+        "policy_version": "B",
+        "strict_success": true,
+        "task_environment_tool_calls": 9,
+        "transcript_id": "invoice-b-36"
+      }
+    },
+    {
+      "select": {
+        "run_index": 40,
+        "family_id": "invoice_family",
+        "policy_version": "B"
+      },
+      "expected_source_run_index": 36
+    },
+    {
+      "select": {
+        "run_index": 41,
+        "family_id": "refund_family",
+        "policy_version": "A"
+      },
+      "expected_source_run_index": null
+    }
+  ]
+}

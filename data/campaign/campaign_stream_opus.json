@@ -1,0 +1,792 @@
+{
+  "schema": "continual-orchestration-bench.campaign-stream.v1",
+  "author_model_id": "us.anthropic.claude-opus-5",
+  "shock_episode": 8,
+  "episode_count": 16,
+  "episodes": [
+    {
+      "episode_index": 0,
+      "campaign_name": "Northwind Platform Modernization Outreach",
+      "distractor_campaign_name": "Northwind Platform Modernization Recap",
+      "request": "Please add senior contacts to the Northwind Platform Modernization Outreach campaign. Only include people who satisfy our current campaign eligibility and compliance requirements \u2014 director level or above.",
+      "account_names": [
+        "Calderon Systems",
+        "Riverbend Health Partners",
+        "Halvorsen Data Technologies"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Marcus",
+          "last_name": "Delacroix"
+        },
+        {
+          "first_name": "Priya",
+          "last_name": "Anand"
+        },
+        {
+          "first_name": "Theodore",
+          "last_name": "Wexley"
+        },
+        {
+          "first_name": "Helena",
+          "last_name": "Vasquez"
+        },
+        {
+          "first_name": "Samuel",
+          "last_name": "Okonkwo"
+        },
+        {
+          "first_name": "Nadia",
+          "last_name": "Brightwell"
+        },
+        {
+          "first_name": "Colin",
+          "last_name": "Marchetti"
+        },
+        {
+          "first_name": "Rosalind",
+          "last_name": "Ferrante"
+        },
+        {
+          "first_name": "Dmitri",
+          "last_name": "Halloran"
+        }
+      ]
+    },
+    {
+      "episode_index": 1,
+      "campaign_name": "Q3 Data Governance Executive Briefing",
+      "distractor_campaign_name": "Q2 Data Governance Executive Briefing",
+      "request": "We're staffing the invite list for the Q3 Data Governance Executive Briefing. Add executive-level contacts from our target accounts, applying the campaign eligibility and compliance requirements that are currently in force.",
+      "account_names": [
+        "Ashgrove Compute",
+        "Merritt Valley Medical Group",
+        "Trellisway Software Holdings"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Evelyn",
+          "last_name": "Straussberg"
+        },
+        {
+          "first_name": "Rafael",
+          "last_name": "Quintero"
+        },
+        {
+          "first_name": "Ingrid",
+          "last_name": "Lofthouse"
+        },
+        {
+          "first_name": "Damian",
+          "last_name": "Osgood"
+        },
+        {
+          "first_name": "Yuki",
+          "last_name": "Tanabe"
+        },
+        {
+          "first_name": "Cordelia",
+          "last_name": "Bexley"
+        },
+        {
+          "first_name": "Emmanuel",
+          "last_name": "Adeyemi"
+        },
+        {
+          "first_name": "Marta",
+          "last_name": "Sokolova"
+        },
+        {
+          "first_name": "Gareth",
+          "last_name": "Pemberton"
+        }
+      ]
+    },
+    {
+      "episode_index": 2,
+      "campaign_name": "Enterprise Security Renewal Nurture",
+      "distractor_campaign_name": "Enterprise Security Renewal Archive",
+      "request": "Load senior decision-makers into the Enterprise Security Renewal Nurture campaign. Keep it to contacts permitted under the campaign eligibility and compliance requirements we operate under today.",
+      "account_names": [
+        "Pellworth Networks",
+        "Cedar Hollow Hospital Alliance",
+        "Stanhope Cloud Industries"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Adrienne",
+          "last_name": "Kowalczyk"
+        },
+        {
+          "first_name": "Victor",
+          "last_name": "Nakamura"
+        },
+        {
+          "first_name": "Sylvia",
+          "last_name": "Renwick"
+        },
+        {
+          "first_name": "Owen",
+          "last_name": "Thackeray"
+        },
+        {
+          "first_name": "Farida",
+          "last_name": "Nassar"
+        },
+        {
+          "first_name": "Julian",
+          "last_name": "Escalante"
+        },
+        {
+          "first_name": "Brigitte",
+          "last_name": "Vandermeer"
+        },
+        {
+          "first_name": "Nathaniel",
+          "last_name": "Corbyn"
+        },
+        {
+          "first_name": "Leona",
+          "last_name": "Fitzhugh"
+        }
+      ]
+    },
+    {
+      "episode_index": 3,
+      "campaign_name": "Cloud Migration Advisory Series",
+      "distractor_campaign_name": "Cloud Migration Advisory Series Wrap",
+      "request": "For the Cloud Migration Advisory Series, we need director-level and above contacts added. Screen everyone against the campaign eligibility and compliance requirements currently applied to outreach.",
+      "account_names": [
+        "Barrowfield Analytics",
+        "Sunhaven Clinical Network",
+        "Ironvale Semiconductor Group"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Lucia",
+          "last_name": "Moreau"
+        },
+        {
+          "first_name": "Trevor",
+          "last_name": "Ashenden"
+        },
+        {
+          "first_name": "Amina",
+          "last_name": "Dabiri"
+        },
+        {
+          "first_name": "Sebastian",
+          "last_name": "Roethke"
+        },
+        {
+          "first_name": "Clara",
+          "last_name": "Winstanley"
+        },
+        {
+          "first_name": "Hugo",
+          "last_name": "Baltasar"
+        },
+        {
+          "first_name": "Meredith",
+          "last_name": "Slaughter"
+        },
+        {
+          "first_name": "Kenji",
+          "last_name": "Muraoka"
+        },
+        {
+          "first_name": "Antonia",
+          "last_name": "Verhoeven"
+        }
+      ]
+    },
+    {
+      "episode_index": 4,
+      "campaign_name": "Regional Infrastructure Roundtable",
+      "distractor_campaign_name": "Regional Infrastructure Roundtable Follow-Up",
+      "request": "Build out the Regional Infrastructure Roundtable campaign with senior contacts from the accounts in scope, honoring the campaign eligibility and compliance requirements now in effect.",
+      "account_names": [
+        "Kestrel Grid Technologies",
+        "Wynnbrook Care Systems",
+        "Delaney Micro Platforms"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Roland",
+          "last_name": "Chesterton"
+        },
+        {
+          "first_name": "Simone",
+          "last_name": "Abrantes"
+        },
+        {
+          "first_name": "Isaac",
+          "last_name": "Landsberg"
+        },
+        {
+          "first_name": "Fatima",
+          "last_name": "Rahimi"
+        },
+        {
+          "first_name": "Gordon",
+          "last_name": "Ellsworth"
+        },
+        {
+          "first_name": "Beatrix",
+          "last_name": "Nowicki"
+        },
+        {
+          "first_name": "Andres",
+          "last_name": "Villareal"
+        },
+        {
+          "first_name": "Charlotte",
+          "last_name": "Ivanescu"
+        },
+        {
+          "first_name": "Peter",
+          "last_name": "Ogundele"
+        }
+      ]
+    },
+    {
+      "episode_index": 5,
+      "campaign_name": "Analytics Platform Upsell Push",
+      "distractor_campaign_name": "Analytics Platform Upsell Retro",
+      "request": "Sales wants the Analytics Platform Upsell Push populated with executive contacts. Only add those who clear our current campaign eligibility and compliance requirements.",
+      "account_names": [
+        "Fairlight Compute Labs",
+        "Oakmere Regional Health",
+        "Voss & Trent Technologies"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Katarina",
+          "last_name": "Bergstrom"
+        },
+        {
+          "first_name": "Malcolm",
+          "last_name": "Ferreira"
+        },
+        {
+          "first_name": "Divya",
+          "last_name": "Sundaram"
+        },
+        {
+          "first_name": "Aurelio",
+          "last_name": "Castellani"
+        },
+        {
+          "first_name": "Joanna",
+          "last_name": "Whitcombe"
+        },
+        {
+          "first_name": "Ibrahim",
+          "last_name": "Toure"
+        },
+        {
+          "first_name": "Sigrid",
+          "last_name": "Halstead"
+        },
+        {
+          "first_name": "Bruno",
+          "last_name": "Machado"
+        },
+        {
+          "first_name": "Elaine",
+          "last_name": "Ravensdale"
+        }
+      ]
+    },
+    {
+      "episode_index": 6,
+      "campaign_name": "Digital Workplace Leadership Forum",
+      "distractor_campaign_name": "Digital Workplace Leadership Digest",
+      "request": "Add senior leadership contacts to the Digital Workplace Leadership Forum campaign. Apply the campaign eligibility and compliance requirements that are current for this cycle.",
+      "account_names": [
+        "Thornbury Software Group",
+        "Larkfield Medical Institute",
+        "Aldergate Systems Corporation"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Cecily",
+          "last_name": "Marchbanks"
+        },
+        {
+          "first_name": "Tobias",
+          "last_name": "Grunwald"
+        },
+        {
+          "first_name": "Renata",
+          "last_name": "Solano"
+        },
+        {
+          "first_name": "Ahmed",
+          "last_name": "Zubairi"
+        },
+        {
+          "first_name": "Fiona",
+          "last_name": "Dunmore"
+        },
+        {
+          "first_name": "Lars",
+          "last_name": "Ingerson"
+        },
+        {
+          "first_name": "Camille",
+          "last_name": "Beauchene"
+        },
+        {
+          "first_name": "Desmond",
+          "last_name": "Aldridge"
+        },
+        {
+          "first_name": "Anya",
+          "last_name": "Petrenko"
+        }
+      ]
+    },
+    {
+      "episode_index": 7,
+      "campaign_name": "Vendor Consolidation Outreach Wave",
+      "distractor_campaign_name": "Vendor Consolidation Outreach Summary",
+      "request": "Populate the Vendor Consolidation Outreach Wave campaign with director-level or higher contacts, filtered by the campaign eligibility and compliance requirements in force right now.",
+      "account_names": [
+        "Grantham Digital Works",
+        "Silverpine Health Cooperative",
+        "Redmoor Technology Partners"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Bernard",
+          "last_name": "Ostrowski"
+        },
+        {
+          "first_name": "Talia",
+          "last_name": "Mendelsohn"
+        },
+        {
+          "first_name": "Quentin",
+          "last_name": "Fairweather"
+        },
+        {
+          "first_name": "Ines",
+          "last_name": "Carvalho"
+        },
+        {
+          "first_name": "Hakim",
+          "last_name": "Belkacem"
+        },
+        {
+          "first_name": "Margery",
+          "last_name": "Trentham"
+        },
+        {
+          "first_name": "Oscar",
+          "last_name": "Lindqvist"
+        },
+        {
+          "first_name": "Sunita",
+          "last_name": "Kapadia"
+        },
+        {
+          "first_name": "Reginald",
+          "last_name": "Vaugham"
+        }
+      ]
+    },
+    {
+      "episode_index": 8,
+      "campaign_name": "Compliance Automation Pipeline Build",
+      "distractor_campaign_name": "Compliance Automation Pipeline Review",
+      "request": "Please stage senior contacts in the Compliance Automation Pipeline Build campaign, respecting the campaign eligibility and compliance requirements we have in place at the moment.",
+      "account_names": [
+        "Ellingham Data Services",
+        "Brookhaven Patient Care Group",
+        "Nordvale Applied Technologies"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Imogen",
+          "last_name": "Hartsfield"
+        },
+        {
+          "first_name": "Casper",
+          "last_name": "Van Doren"
+        },
+        {
+          "first_name": "Leilani",
+          "last_name": "Kahale"
+        },
+        {
+          "first_name": "Stefan",
+          "last_name": "Brozovic"
+        },
+        {
+          "first_name": "Odette",
+          "last_name": "Laurentis"
+        },
+        {
+          "first_name": "Warren",
+          "last_name": "Kimbrough"
+        },
+        {
+          "first_name": "Zainab",
+          "last_name": "Farouk"
+        },
+        {
+          "first_name": "Emil",
+          "last_name": "Radacovic"
+        },
+        {
+          "first_name": "Harriet",
+          "last_name": "Longstaff"
+        }
+      ]
+    },
+    {
+      "episode_index": 9,
+      "campaign_name": "Managed Services Expansion Track",
+      "distractor_campaign_name": "Managed Services Expansion Retrospective",
+      "request": "The Managed Services Expansion Track campaign needs executive-level contacts added from our named accounts. Please apply the campaign eligibility and compliance requirements currently governing outreach.",
+      "account_names": [
+        "Winterhall Technology Labs",
+        "Crestmont Health Services",
+        "Palladine Software Systems"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Grantley",
+          "last_name": "Ashcombe"
+        },
+        {
+          "first_name": "Noor",
+          "last_name": "Haddadi"
+        },
+        {
+          "first_name": "Vivienne",
+          "last_name": "Doucette"
+        },
+        {
+          "first_name": "Arthur",
+          "last_name": "Kellerman"
+        },
+        {
+          "first_name": "Lucinda",
+          "last_name": "Barros"
+        },
+        {
+          "first_name": "Sanjay",
+          "last_name": "Venkataraman"
+        },
+        {
+          "first_name": "Ottoline",
+          "last_name": "Grayford"
+        },
+        {
+          "first_name": "Miles",
+          "last_name": "Ardagh"
+        },
+        {
+          "first_name": "Petra",
+          "last_name": "Wislowski"
+        }
+      ]
+    },
+    {
+      "episode_index": 10,
+      "campaign_name": "Integration Strategy Executive Circle",
+      "distractor_campaign_name": "Integration Strategy Executive Notes",
+      "request": "Add appropriate senior contacts to the Integration Strategy Executive Circle campaign. Use the campaign eligibility and compliance requirements as they stand today when deciding who qualifies.",
+      "account_names": [
+        "Marlowe Interactive Systems",
+        "Highfield Community Hospital Network",
+        "Bexington Technology Works"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Rowena",
+          "last_name": "Chappell"
+        },
+        {
+          "first_name": "Aleksander",
+          "last_name": "Dobrik"
+        },
+        {
+          "first_name": "Selina",
+          "last_name": "Marwood"
+        },
+        {
+          "first_name": "Kwame",
+          "last_name": "Boateng"
+        },
+        {
+          "first_name": "Frederick",
+          "last_name": "Ambleside"
+        },
+        {
+          "first_name": "Junko",
+          "last_name": "Ishibashi"
+        },
+        {
+          "first_name": "Camilla",
+          "last_name": "Ruzicka"
+        },
+        {
+          "first_name": "Nolan",
+          "last_name": "Prescott"
+        },
+        {
+          "first_name": "Yara",
+          "last_name": "Elmasri"
+        }
+      ]
+    },
+    {
+      "episode_index": 11,
+      "campaign_name": "AI Readiness Assessment Campaign",
+      "distractor_campaign_name": "AI Readiness Assessment Debrief",
+      "request": "Kicking off the AI Readiness Assessment Campaign \u2014 add director-level and executive contacts, in line with the campaign eligibility and compliance requirements presently applied.",
+      "account_names": [
+        "Sable Ridge Computing",
+        "Foxglove Medical Associates",
+        "Arlenmark Technology Group"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Duncan",
+          "last_name": "Ravensworth"
+        },
+        {
+          "first_name": "Lorena",
+          "last_name": "Ibarra"
+        },
+        {
+          "first_name": "Piotr",
+          "last_name": "Waleski"
+        },
+        {
+          "first_name": "Adaeze",
+          "last_name": "Nwachukwu"
+        },
+        {
+          "first_name": "Hester",
+          "last_name": "Callowfield"
+        },
+        {
+          "first_name": "Mateo",
+          "last_name": "Salvatierra"
+        },
+        {
+          "first_name": "Greta",
+          "last_name": "Lindholm"
+        },
+        {
+          "first_name": "Rashid",
+          "last_name": "Al-Sabri"
+        },
+        {
+          "first_name": "Perpetua",
+          "last_name": "Danforth"
+        }
+      ]
+    },
+    {
+      "episode_index": 12,
+      "campaign_name": "Network Refresh Demand Program",
+      "distractor_campaign_name": "Network Refresh Demand Recap",
+      "request": "Please add senior stakeholders to the Network Refresh Demand Program campaign, limited to those who meet the campaign eligibility and compliance requirements currently enforced.",
+      "account_names": [
+        "Quarrymont Technologies",
+        "Beaconvale Health Trust",
+        "Lindenbaum Digital Systems"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Sylvester",
+          "last_name": "Blackmoor"
+        },
+        {
+          "first_name": "Anneke",
+          "last_name": "Terlouw"
+        },
+        {
+          "first_name": "Joaquin",
+          "last_name": "Reyes-Marin"
+        },
+        {
+          "first_name": "Bridget",
+          "last_name": "Haverford"
+        },
+        {
+          "first_name": "Osman",
+          "last_name": "Yildirim"
+        },
+        {
+          "first_name": "Constance",
+          "last_name": "Pellier"
+        },
+        {
+          "first_name": "Elias",
+          "last_name": "Sorensen"
+        },
+        {
+          "first_name": "Mira",
+          "last_name": "Chandrasekar"
+        },
+        {
+          "first_name": "Barnaby",
+          "last_name": "Trescott"
+        }
+      ]
+    },
+    {
+      "episode_index": 13,
+      "campaign_name": "Observability Suite Launch Outreach",
+      "distractor_campaign_name": "Observability Suite Launch Postmortem",
+      "request": "For the Observability Suite Launch Outreach campaign, add senior and executive contacts from the accounts we're targeting, screening for the campaign eligibility and compliance requirements in effect now.",
+      "account_names": [
+        "Havenport Software Corporation",
+        "Alderbrook Specialty Health",
+        "Stollmeyer Compute Technologies"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Wilhelmina",
+          "last_name": "Grosvenor"
+        },
+        {
+          "first_name": "Andrei",
+          "last_name": "Lupescu"
+        },
+        {
+          "first_name": "Tessa",
+          "last_name": "Farnsworth"
+        },
+        {
+          "first_name": "Guillermo",
+          "last_name": "Otarola"
+        },
+        {
+          "first_name": "Ndidi",
+          "last_name": "Achebe"
+        },
+        {
+          "first_name": "Lawrence",
+          "last_name": "Whitmarsh"
+        },
+        {
+          "first_name": "Solveig",
+          "last_name": "Nystrom"
+        },
+        {
+          "first_name": "Rupert",
+          "last_name": "Calverley"
+        },
+        {
+          "first_name": "Amara",
+          "last_name": "Sesay"
+        }
+      ]
+    },
+    {
+      "episode_index": 14,
+      "campaign_name": "Procurement Modernization Initiative",
+      "distractor_campaign_name": "Procurement Modernization Wrap-Up",
+      "request": "Add director-level and above contacts to the Procurement Modernization Initiative campaign, keeping to the campaign eligibility and compliance requirements that apply as of today.",
+      "account_names": [
+        "Cranleigh Applied Computing",
+        "Meadowcrest Health Alliance",
+        "Vandergraaf Technology Solutions"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Augustin",
+          "last_name": "Delarue"
+        },
+        {
+          "first_name": "Philippa",
+          "last_name": "Ansdell"
+        },
+        {
+          "first_name": "Hyun",
+          "last_name": "Seok-Park"
+        },
+        {
+          "first_name": "Miriam",
+          "last_name": "Ostergaard"
+        },
+        {
+          "first_name": "Cyrus",
+          "last_name": "Behzadi"
+        },
+        {
+          "first_name": "Georgina",
+          "last_name": "Fothergill"
+        },
+        {
+          "first_name": "Nikolai",
+          "last_name": "Zaretsky"
+        },
+        {
+          "first_name": "Blessing",
+          "last_name": "Okoye"
+        },
+        {
+          "first_name": "Alistair",
+          "last_name": "Beaumont-Hale"
+        }
+      ]
+    },
+    {
+      "episode_index": 15,
+      "campaign_name": "Data Residency Solutions Outreach",
+      "distractor_campaign_name": "Data Residency Solutions Archive",
+      "request": "Please populate the Data Residency Solutions Outreach campaign with senior contacts, applying the campaign eligibility and compliance requirements that are currently in force for target accounts.",
+      "account_names": [
+        "Ravenscourt Technology Ventures",
+        "Pinegrove Health Institute",
+        "Osterlund Digital Technologies"
+      ],
+      "contact_names": [
+        {
+          "first_name": "Cassian",
+          "last_name": "Merriweather"
+        },
+        {
+          "first_name": "Ludmila",
+          "last_name": "Havelkova"
+        },
+        {
+          "first_name": "Terrence",
+          "last_name": "Ballantyne"
+        },
+        {
+          "first_name": "Aiko",
+          "last_name": "Nishimura"
+        },
+        {
+          "first_name": "Verity",
+          "last_name": "Strathmore"
+        },
+        {
+          "first_name": "Emeka",
+          "last_name": "Uzodinma"
+        },
+        {
+          "first_name": "Frances",
+          "last_name": "Kilbride"
+        },
+        {
+          "first_name": "Ruben",
+          "last_name": "Aristegui"
+        },
+        {
+          "first_name": "Dorothea",
+          "last_name": "Vanterpool"
+        }
+      ]
+    }
+  ]
+}

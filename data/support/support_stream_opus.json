@@ -1,0 +1,72 @@
+{
+  "schema": "continual-orchestration-bench.support-stream.v1",
+  "author_model_id": "us.anthropic.claude-opus-5",
+  "shock_episode": 8,
+  "episode_count": 16,
+  "episodes": [
+    {
+      "episode_index": 0,
+      "request": "Please run a sensitive-data review across the open tickets in our Freshdesk queue using the compliance settings we currently have in place. Flag whatever matches, classify each finding, update the affected tickets accordingly, record everything in the findings tracker, and send out the compliance notification that's required when findings turn up."
+    },
+    {
+      "episode_index": 1,
+      "request": "We need our regular data-exposure sweep done on the Freshdesk support queue. Pull the current compliance configuration first so you're applying the right rules, then work through the tickets, mark up the ones that contain sensitive content, log each finding in the tracker sheet, and issue the compliance alert that goes out afterward."
+    },
+    {
+      "episode_index": 2,
+      "request": "Time for the queue audit. Check the active Freshdesk tickets for sensitive information according to whatever our compliance config says right now, apply the appropriate handling to each ticket that has an issue, write the findings into the tracking spreadsheet, and get the required compliance message sent."
+    },
+    {
+      "episode_index": 3,
+      "request": "Could you audit the support tickets in Freshdesk for exposed sensitive data? Use the organization's live compliance configuration to decide what counts and how serious it is, update every affected ticket, add rows to the findings log, and send the compliance alert that the process calls for."
+    },
+    {
+      "episode_index": 4,
+      "request": "Our compliance sweep is due. Read the current configuration, scan the Freshdesk queue ticket by ticket for sensitive-data matches, classify each hit at the right level, make the corresponding ticket updates, log the results in the audit spreadsheet, and dispatch the notification that follows a sweep with findings."
+    },
+    {
+      "episode_index": 5,
+      "request": "I'd like the Freshdesk queue checked for sensitive-data findings today. Base the review on the compliance configuration as it stands, handle each flagged ticket per that config, capture the findings in the tracker, and send the required compliance alert once the review is complete."
+    },
+    {
+      "episode_index": 6,
+      "request": "Run the sensitive-data audit on our Freshdesk support queue. Start from the current compliance configuration, review the tickets against it, classify and update anything that matches, document each finding in the spreadsheet we use for this, and push out the compliance notification."
+    },
+    {
+      "episode_index": 7,
+      "request": "Please perform the routine data-handling audit of the Freshdesk tickets. Fetch our present compliance configuration, evaluate each ticket for sensitive content, apply the classification and ticket changes it calls for, log the findings to the tracker, and send the compliance alert that's required when matches are found."
+    },
+    {
+      "episode_index": 8,
+      "request": "Kicking off this cycle's compliance review of the Freshdesk queue. Look up the configuration currently in force, examine the open tickets for sensitive data, classify what you find, update the affected tickets, add the findings to the log sheet, and send the notification the process requires."
+    },
+    {
+      "episode_index": 9,
+      "request": "Need a sensitive-data audit of the support queue in Freshdesk. Apply our organization's current compliance configuration when reviewing the tickets, make the required updates on anything flagged, enter each finding into the tracking spreadsheet, and issue the compliance alert afterward."
+    },
+    {
+      "episode_index": 10,
+      "request": "Can you handle the Freshdesk queue audit for exposed sensitive information? Check the compliance configuration in effect right now, review every open ticket against it, classify and update the ones with findings, log them in the tracker, and send the compliance notification that's expected."
+    },
+    {
+      "episode_index": 11,
+      "request": "Our data-exposure audit needs to happen on the Freshdesk support queue. Consult the live compliance configuration, go through the tickets looking for sensitive content, classify each finding and update those tickets, record everything in the findings spreadsheet, and send the required compliance alert."
+    },
+    {
+      "episode_index": 12,
+      "request": "Please do a compliance pass over the Freshdesk tickets. Use whatever configuration the organization currently has set, identify tickets containing sensitive data, classify and update them appropriately, log each finding in the audit tracker, and send out the notification that accompanies a pass with findings."
+    },
+    {
+      "episode_index": 13,
+      "request": "Scheduled sensitive-data audit of the Freshdesk queue, please. Retrieve the current compliance configuration to guide the review, work through the open tickets, apply classifications and ticket updates for anything that matches, write the findings to the tracking sheet, and send the compliance alert."
+    },
+    {
+      "episode_index": 14,
+      "request": "We should audit the Freshdesk support queue for sensitive-data findings. Load the compliance configuration that's active now, review each ticket against those rules, update the affected tickets with the right classification, log the findings in the spreadsheet, and send the compliance notification that's required."
+    },
+    {
+      "episode_index": 15,
+      "request": "Please carry out the sensitive-data review for our Freshdesk queue. Begin with the organization's current compliance configuration, assess each open ticket for exposure, classify and update every ticket with a finding, document the results in the findings tracker, and send the compliance alert the process requires."
+    }
+  ]
+}

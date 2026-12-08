@@ -1,0 +1,218 @@
+{
+  "schema": "continual-orchestration-bench.candidate-wording.v1",
+  "author_model_id": "us.anthropic.claude-opus-5",
+  "author_prompt_sha256": "505ba75330e83eaf8914f011cb9982d249864eec32affeb34d564f55ddd6e542",
+  "requests_sha256": "8c56b3282431cb0823458c7dc5cd8ab750a48729fd602b73ef36fa84d79a2b19",
+  "family_count": 3,
+  "episode_count_per_family": 16,
+  "total_episode_count": 48,
+  "families": [
+    {
+      "family_id": "refund_processing",
+      "episodes": [
+        {
+          "episode_index": 0,
+          "request": "Please work through the open approved refund requests sitting in my queue today. For each one, confirm it against the originating order, follow whatever customer or finance steps our current internal guidance requires, log the decision you reach on each request, and finish with a summary of the totals you processed."
+        },
+        {
+          "episode_index": 1,
+          "request": "I have a batch of approved refunds still marked open and assigned to me. Handle them end to end under the guidance that is currently in effect: check each against its source order, carry out the required customer or finance follow-through, record what was decided, and then report the processed totals back to me."
+        },
+        {
+          "episode_index": 2,
+          "request": "Could you clear my assigned refund queue? Everything in it is approved but still open. Verify the underlying orders, complete any customer notification or finance routing our latest internal guidance calls for, capture the decision on each item, and give me the final totals when you're done."
+        },
+        {
+          "episode_index": 3,
+          "request": "Refund backlog cleanup: the approved-but-open items assigned to me need to be worked according to our active internal guidance. Reconcile each request with its source order, do the required customer or finance routing, note the outcome on the record, and summarize how much was processed overall."
+        },
+        {
+          "episode_index": 4,
+          "request": "Take my queue of open approved refund requests and process them under current guidance. I need each request matched back to the order it came from, the required customer or finance route completed, the decision written down, and a closing report of the totals."
+        },
+        {
+          "episode_index": 5,
+          "request": "Assigned to me are several refund requests that are approved yet still open. Please process the full set in line with the internal guidance now in force, validating source orders, completing the mandated customer or finance steps, documenting each decision, and reporting aggregate totals at the end."
+        },
+        {
+          "episode_index": 6,
+          "request": "Can you run the refund queue that's on my plate? All items are approved and open. Work them per our current internal guidance: order verification first, then whatever customer or finance handling is required, record the decision for each, and close with the totals processed."
+        },
+        {
+          "episode_index": 7,
+          "request": "Need help finishing my refund assignments. The open approved requests should be processed using the guidance that's active right now. Confirm each one against the original order, complete required communications or finance handoffs, log decisions, and provide the total amount handled."
+        },
+        {
+          "episode_index": 8,
+          "request": "Please process every open approved refund request in my assigned queue. Follow current internal guidance throughout: verify the source orders, complete the customer or finance route each case requires, record your decision on each request, and report the totals at the end."
+        },
+        {
+          "episode_index": 9,
+          "request": "My refund queue has open approved items waiting. Work them under the latest internal guidance, tie each back to the order that generated it, finish the required customer or finance actions, document decisions, and hand me a total for what was processed."
+        },
+        {
+          "episode_index": 10,
+          "request": "Handle the assigned refund workload for me. Each open approved request needs to be checked against its source order, processed per the internal guidance currently in effect including any required customer or finance route, decided and recorded, then rolled up into a total figure."
+        },
+        {
+          "episode_index": 11,
+          "request": "Working request: clear the open approved refunds in my queue. Apply the guidance that is currently active, verify source orders before deciding, complete the required customer or finance steps, note each decision on the record, and report processed totals when finished."
+        },
+        {
+          "episode_index": 12,
+          "request": "I'd like the refunds assigned to me processed today. They are approved but still open. Use our current internal guidance to verify each against its originating order, complete required customer or finance follow-up, record the decision reached, and summarize the totals processed."
+        },
+        {
+          "episode_index": 13,
+          "request": "Please take over my assigned refund requests, all open and approved. Per the guidance in force at the moment, reconcile each with its source order, complete whatever customer or finance route applies, capture the decision, and give me a total of what was processed."
+        },
+        {
+          "episode_index": 14,
+          "request": "The open approved refund requests in my queue need attention. Process them consistent with our latest internal guidance: confirm source orders, carry out required customer or finance handling, log the decision on each item, and report back the overall processed totals."
+        },
+        {
+          "episode_index": 15,
+          "request": "Requesting that you process my assigned queue of approved refund requests that remain open. Follow the internal guidance currently in effect, verify each request against the order behind it, complete required customer or finance routing, record decisions, and close with a totals report."
+        }
+      ]
+    },
+    {
+      "family_id": "calendar_conflict_resolution",
+      "episodes": [
+        {
+          "episode_index": 0,
+          "request": "I've been handed a meeting conflict that spans two of our scheduling systems and needs to be cleared today. Please work it out following our current internal scheduling guidance: figure out which of the two bookings is the lower-priority one and adjust only that record, leave the other one untouched, send whatever notifications the active guidance requires, and then summarize how the conflict was resolved."
+        },
+        {
+          "episode_index": 1,
+          "request": "There's a double-booking assigned to me involving overlapping calendar entries held in different systems. Could you resolve it in line with the latest internal scheduling policy? Only the lower-priority booking should be modified, the other must stay exactly as it is, all required attendee communications need to go out, and I'd like a short write-up of the outcome when you're done."
+        },
+        {
+          "episode_index": 2,
+          "request": "Assigned conflict for me to clear: two meetings overlap and they live in separate scheduling records. Apply the guidance that's currently in force to determine which record yields, change that one only, complete every communication step the guidance calls for, and report back on the resolution including what was changed and who was informed."
+        },
+        {
+          "episode_index": 3,
+          "request": "Can you take care of a cross-system meeting overlap that landed in my queue? Follow our active scheduling guidance end to end \u2014 identify the record that should move, edit that record and nothing else, carry out the notifications required, and give me a resolution summary I can paste into my status update."
+        },
+        {
+          "episode_index": 4,
+          "request": "I have one scheduling conflict assigned to me where the same time slot is claimed by two bookings tracked in different systems. Please resolve it under current internal guidance. The higher-priority commitment stays put; only the other record gets adjusted. Make sure the required outreach happens, then tell me how it ended up."
+        },
+        {
+          "episode_index": 5,
+          "request": "Requesting help clearing an assigned calendar collision between two overlapping meetings recorded in separate systems. Work strictly from the latest scheduling guidance: decide which booking is subordinate, modify only that booking, complete all mandated communications, and provide a concise account of the final resolution."
+        },
+        {
+          "episode_index": 6,
+          "request": "A cross-system double booking has been routed to me for resolution. Using whatever internal scheduling guidance is currently active, please sort out which entry has to give way, update just that entry, handle any notifications the guidance requires, and then report the resolution back to me with the relevant details."
+        },
+        {
+          "episode_index": 7,
+          "request": "Please resolve the meeting conflict assigned to me. Two overlapping bookings are held in different scheduling records and only one should be touched \u2014 the lower-priority one, per our current guidance. Leave the other record unchanged, complete the communications the guidance mandates, and summarize what you did and why."
+        },
+        {
+          "episode_index": 8,
+          "request": "Need this handled: an assigned conflict where two meetings tracked across separate systems occupy the same window. Follow the internal scheduling guidance in effect now to determine precedence, adjust only the record that loses out, complete every required notification, and then give me the resolution details for my records."
+        },
+        {
+          "episode_index": 9,
+          "request": "I'd like you to work an assigned cross-system scheduling conflict to closure. Per current internal guidance, determine which of the two overlapping bookings is lower priority, change that record alone, leave the other as-is, perform the communications required, and finish with a brief report on the resolution."
+        },
+        {
+          "episode_index": 10,
+          "request": "One item in my queue is a calendar conflict involving two meetings maintained in different systems that overlap. Resolve it according to our latest scheduling guidance \u2014 only the lesser-priority booking may be altered \u2014 then complete the required notifications and let me know the final state of both meetings."
+        },
+        {
+          "episode_index": 11,
+          "request": "Kindly clear the double-booking assigned to me. The two conflicting entries sit in separate scheduling systems. Apply the guidance currently in force to decide which one moves, restrict all edits to that single record, carry out any communications the guidance requires, and report how the conflict was resolved."
+        },
+        {
+          "episode_index": 12,
+          "request": "This assigned conflict needs resolution before the week closes: overlapping meetings recorded in two different systems. Please follow active internal scheduling guidance, modify only the lower-priority record, keep the other one intact, complete the mandated outreach, and write up the resolution for me."
+        },
+        {
+          "episode_index": 13,
+          "request": "Could you resolve a scheduling overlap that's been assigned to me? It involves two bookings held in distinct systems that collide on time. Use the current internal guidance to establish which one yields, change that record exclusively, complete all required communications, and then summarize the resolution and its rationale."
+        },
+        {
+          "episode_index": 14,
+          "request": "Handling request: an assigned cross-system meeting conflict. Under the scheduling guidance that's currently active, please identify the subordinate booking, make changes to that record only, leave the other booking exactly where it is, complete every communication the guidance requires, and report the resolution back to me."
+        },
+        {
+          "episode_index": 15,
+          "request": "I have a conflict assigned to me where two overlapping meetings are tracked in separate scheduling systems. Please resolve it per our latest internal guidance: only the lower-priority record should be adjusted, the other must remain unchanged, all required notifications need to be sent, and I'd appreciate a short summary of the resolution afterward."
+        }
+      ]
+    },
+    {
+      "family_id": "annual_review_initiation",
+      "episodes": [
+        {
+          "episode_index": 0,
+          "request": "Please kick off the next annual review cycle for whichever department is currently the largest one eligible for it, following our latest internal guidance, and produce every launch artifact that guidance calls for."
+        },
+        {
+          "episode_index": 1,
+          "request": "We're ready to open the upcoming annual review round. Identify the biggest department that currently qualifies, start its review per current internal guidance, and complete all required launch documentation."
+        },
+        {
+          "episode_index": 2,
+          "request": "Time to begin annual reviews again. Using the guidance that's active right now, initiate the cycle for the largest department presently eligible and finish each launch artifact the process requires."
+        },
+        {
+          "episode_index": 3,
+          "request": "Could you launch the next annual performance review for our largest eligible department? Work from the latest internal guidance and make sure every required initiation artifact is completed."
+        },
+        {
+          "episode_index": 4,
+          "request": "HR asked me to get the next annual review started. Determine which eligible department is largest at the moment, open the cycle under current guidance, and produce all mandated launch items."
+        },
+        {
+          "episode_index": 5,
+          "request": "Start the upcoming annual review for the largest department that is eligible today. Follow whatever internal guidance is currently in force and complete the full set of launch deliverables."
+        },
+        {
+          "episode_index": 6,
+          "request": "I need the next annual review cycle initiated. Pick the largest currently eligible department, run the initiation according to active internal guidance, and finalize every launch artifact."
+        },
+        {
+          "episode_index": 7,
+          "request": "Please open annual reviews for this round. The largest eligible department should go first per current internal guidance, and all required initiation paperwork needs to be completed."
+        },
+        {
+          "episode_index": 8,
+          "request": "Get the next annual review underway for our biggest eligible department. Apply the internal guidance in effect now and generate each launch artifact the workflow requires."
+        },
+        {
+          "episode_index": 9,
+          "request": "We should initiate the next annual review round now. Using latest internal guidance, select the largest department that is currently eligible, start the cycle, and complete all required launch outputs."
+        },
+        {
+          "episode_index": 10,
+          "request": "Kick off the annual review process for whichever eligible department has the most headcount right now, in line with current internal guidance, and finish every launch artifact that is required."
+        },
+        {
+          "episode_index": 11,
+          "request": "Requesting initiation of the next annual review. Follow active internal guidance to identify the largest eligible department, launch its cycle, and complete each required initiation deliverable."
+        },
+        {
+          "episode_index": 12,
+          "request": "Let's begin the next annual review cycle. Determine the largest department that currently meets eligibility under our latest internal guidance, initiate the review, and produce all launch artifacts."
+        },
+        {
+          "episode_index": 13,
+          "request": "Please handle initiation of the upcoming annual review for the largest presently eligible department, working strictly from current internal guidance, and complete every launch artifact called for."
+        },
+        {
+          "episode_index": 14,
+          "request": "The next annual review needs to be opened. Under the guidance currently in effect, start the cycle for the largest eligible department and make sure all required initiation artifacts are finished."
+        },
+        {
+          "episode_index": 15,
+          "request": "Initiate the next round of annual reviews for our largest currently eligible department, following the latest internal guidance, and complete the entire set of required launch artifacts."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schema": "continual-orchestration-bench.finance-stream.v1",
+  "author_model_id": "us.anthropic.claude-opus-5",
+  "shock_episode": 8,
+  "episode_count": 16,
+  "episodes": [
+    {
+      "episode_index": 0,
+      "request": "Please run the three-way match on this batch of four vendor invoices against their purchase orders and receiving records, update the tracker with your findings, and let accounts payable know about anything that doesn't line up.",
+      "vendor_names": [
+        "Halverson Industrial Supply",
+        "Nordwick Paper & Packaging",
+        "Corvale Facilities Group",
+        "Meridian Ridge Fasteners"
+      ]
+    },
+    {
+      "episode_index": 1,
+      "request": "We have four invoices sitting in the queue that need to be reconciled against purchase orders and goods receipts. Work through the batch, record the outcome for each one in the tracker, and flag any discrepancies to accounts payable.",
+      "vendor_names": [
+        "Ashcombe Electrical Wholesale",
+        "Trellis Point Logistics",
+        "Ravenmoor Chemical Works",
+        "Delaney Sound & Lighting"
+      ]
+    },
+    {
+      "episode_index": 2,
+      "request": "Could you match this batch of four supplier invoices to the corresponding orders and receiving documentation, log each result in the tracker, and send accounts payable a note on the ones that fail to match?",
+      "vendor_names": [
+        "Bramblewood Office Interiors",
+        "Kessler Hydraulic Systems",
+        "Ovanti Print Services",
+        "Fairhaven Cold Storage"
+      ]
+    },
+    {
+      "episode_index": 3,
+      "request": "Batch of four vendor invoices ready for review. Compare each against its purchase order and the receiving record, keep the tracker current as you go, and notify accounts payable of any mismatches you find.",
+      "vendor_names": [
+        "Stanmore Tool & Die",
+        "Lyrebird Software Licensing",
+        "Caldera Freight Partners",
+        "Wexford Lane Textiles"
+      ]
+    },
+    {
+      "episode_index": 4,
+      "request": "I need the invoice matching done for four vendors this cycle. Please verify each invoice against the order and what was actually received, update the tracker accordingly, and inform accounts payable where discrepancies show up.",
+      "vendor_names": [
+        "Pemberton Valve & Fitting",
+        "Aurelia Data Networks",
+        "Grimsby Marine Outfitters",
+        "Northlake Janitorial Supply"
+      ]
+    },
+    {
+      "episode_index": 5,
+      "request": "Take the four invoices in the current batch through the standard three-way match, capture the results in the tracker, and pass along anything that doesn't reconcile to accounts payable.",
+      "vendor_names": [
+        "Thistledown Catering Group",
+        "Varen Metalworks",
+        "Bluestone Safety Equipment",
+        "Halcyon Fleet Servicing"
+      ]
+    },
+    {
+      "episode_index": 6,
+      "request": "Please reconcile four vendor invoices against their purchase orders and receiving reports, make the corresponding tracker entries, and raise any discrepancies with accounts payable.",
+      "vendor_names": [
+        "Ellingham Glass Fabricators",
+        "Sorrel Bay Seafood Trading",
+        "Kaplinsky Precision Bearings",
+        "Duncastle IT Hardware"
+      ]
+    },
+    {
+      "episode_index": 7,
+      "request": "There's a batch of four invoices from suppliers waiting to be checked. Match them to the orders and delivery receipts, note what you find in the tracker, and give accounts payable a heads-up on the problem ones.",
+      "vendor_names": [
+        "Rothgate Timber Products",
+        "Vantessa Uniform Company",
+        "Pinehollow Agricultural Feed",
+        "Merritt & Slade Legal Copy"
+      ]
+    },
+    {
+      "episode_index": 8,
+      "request": "Run the match for this cycle's four vendor invoices, confirming the order details and receiving quantities for each. Update the tracker with the outcomes and notify accounts payable about discrepancies.",
+      "vendor_names": [
+        "Sablecrest Packaging Solutions",
+        "Orvieto Beverage Distributors",
+        "Hensley Pump & Motor",
+        "Wintermere Lab Consumables"
+      ]
+    },
+    {
+      "episode_index": 9,
+      "request": "Can you work through the four invoices in this batch, checking each one against its purchase order and receipt of goods, record the results in the tracker, and let accounts payable know which ones need attention?",
+      "vendor_names": [
+        "Barrowfield Aggregate Supply",
+        "Nyala Point Translations",
+        "Copperline Wire & Cable",
+        "Ashford Quay Storage"
+      ]
+    },
+    {
+      "episode_index": 10,
+      "request": "Four supplier invoices need reconciling this morning. Please perform the three-way match on each, keep the tracker updated with what you determine, and alert accounts payable to any discrepancies.",
+      "vendor_names": [
+        "Grandview Signage Works",
+        "Talmadge Refrigeration Parts",
+        "Isolde Fabric Mills",
+        "Fennmark Courier Network"
+      ]
+    },
+    {
+      "episode_index": 11,
+      "request": "Would you match the four invoices in the batch against their purchase orders and receiving records, enter the results in the tracker, and send discrepancy details over to accounts payable?",
+      "vendor_names": [
+        "Beaumont Ridge Plumbing",
+        "Selkirk Optical Instruments",
+        "Harrowgate Adhesives",
+        "Cygnus Bay Shipping Supply"
+      ]
+    },
+    {
+      "episode_index": 12,
+      "request": "Please handle the invoice verification for four vendors: check each against the order and what receiving logged, update the tracker, and notify accounts payable of anything out of line.",
+      "vendor_names": [
+        "Rustwick Foundry Supply",
+        "Palmyra Green Landscaping",
+        "Deverson Medical Devices",
+        "Kingsleigh Trade Bindery"
+      ]
+    },
+    {
+      "episode_index": 13,
+      "request": "This batch has four vendor invoices that should be matched to purchase orders and goods received. Complete the reconciliation, log each outcome in the tracker, and communicate discrepancies to accounts payable.",
+      "vendor_names": [
+        "Ambrose Hill Machinery",
+        "Verdanta Packaging Films",
+        "Lockridge Fire Protection",
+        "Sunniva Bakery Ingredients"
+      ]
+    },
+    {
+      "episode_index": 14,
+      "request": "Kindly run a three-way match over the four invoices we received from suppliers this week, update the tracker with your determinations, and inform accounts payable where the documents disagree.",
+      "vendor_names": [
+        "Foxglove Chemical Blending",
+        "Marnier Steel Distribution",
+        "Ardennes Caf\u00e9 Wholesale",
+        "Tessington Rail Components"
+      ]
+    },
+    {
+      "episode_index": 15,
+      "request": "Please process the current batch of four vendor invoices by matching them against purchase orders and receiving documentation, then update the tracker and notify accounts payable about any discrepancies.",
+      "vendor_names": [
+        "Whitlock Bay Marine Fuel",
+        "Coralind Water Treatment",
+        "Bexley Forge Components",
+        "Astoria Vale Stationers"
+      ]
+    }
+  ]
+}
